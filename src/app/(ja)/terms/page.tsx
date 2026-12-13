@@ -8,10 +8,10 @@ export const metadata = {
 
 export default function TermsPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-gray-800 p-4">
+    <main className="min-h-screen p-4">
       <div className="max-w-2xl mx-auto py-8">
         <h1 className="text-3xl font-black text-white mb-2">利用規約</h1>
-        <p className="text-gray-400 text-sm mb-8">最終更新日: 2026年9月16日</p>
+        <p className="text-red-100/75 text-sm mb-8">最終更新日: 2026年9月16日</p>
 
         <div className="space-y-6 text-gray-200 leading-relaxed">
           <section>
@@ -73,7 +73,7 @@ export default function TermsPage() {
             <p>
               本アプリには、第三者配信の広告が表示される場合があります。
               広告に関する詳細は
-              <Link href="/privacy" className="text-yellow-400 underline">
+              <Link href="/privacy" className="text-gold-400 underline">
                 プライバシーポリシー
               </Link>
               をご確認ください。
@@ -90,8 +90,8 @@ export default function TermsPage() {
             </p>
 
             <div className="overflow-x-auto mb-3">
-              <table className="w-full text-sm border border-white/10">
-                <thead className="bg-white/10">
+              <table className="w-full text-sm border border-gold-400/20">
+                <thead className="bg-black/25">
                   <tr>
                     <th className="text-left p-2 text-white">プラン</th>
                     <th className="text-left p-2 text-white">期間</th>
@@ -173,7 +173,7 @@ export default function TermsPage() {
           <section>
             <h2 className="text-xl font-bold text-white mb-2">10. お問い合わせ</h2>
             <p>本規約に関するお問い合わせは、以下までお願いいたします。</p>
-            <p className="mt-2 font-mono text-sm bg-white/5 rounded-lg px-4 py-2 inline-block">
+            <p className="mt-2 font-mono text-sm bg-black/20 rounded-lg px-4 py-2 inline-block">
               mahjong.tsujigiri@gmail.com
             </p>
           </section>
@@ -182,7 +182,7 @@ export default function TermsPage() {
         <div className="mt-10 text-center">
           <Link
             href="/"
-            className="inline-block bg-yellow-400 text-gray-900 font-black px-8 py-3 rounded-xl hover:bg-yellow-300 transition-colors"
+            className="inline-block bg-gold-400 text-gray-900 font-black px-8 py-3 rounded-xl hover:bg-gold-300 transition-colors"
           >
             トップへ戻る
           </Link>

@@ -1,12 +1,13 @@
 import { GameResult, Problem, GameAnswer, GameMode } from "@/types/mahjong";
 import { FuProblem } from "@/types/fu";
+import { notifyLocalDataChanged } from "@/lib/localData";
 
 // ==================== プレイ履歴のローカル保存 ====================
 // 端末のlocalStorageに保存する（Supabaseには送らない）
 
 const HISTORY_KEY = "tsujigiri_history";
 const BEST_SCORE_KEY = "tsujigiri_best_score";
-const MAX_HISTORY = 50; // 保存する最大試合数
+export const MAX_HISTORY = 50; // 保存する最大試合数
 
 // 振り返り用に問題のスナップショットも一緒に保存する
 export interface HistoryAnswer {
@@ -60,6 +61,7 @@ export function saveGameRecord(result: GameResult, problems: (Problem | FuProble
     if (result.score > getBestScore()) {
       localStorage.setItem(BEST_SCORE_KEY, String(result.score));
     }
+    notifyLocalDataChanged();
   } catch {
     // 容量オーバーなどで保存できなくてもゲームは続行できるようにする
   }
@@ -83,6 +85,18 @@ export function clearHistory(): void {
   if (!isBrowser()) return;
   localStorage.removeItem(HISTORY_KEY);
   localStorage.removeItem(BEST_SCORE_KEY);
+  notifyLocalDataChanged();
+}
+
+// クラウドと統合した結果で端末の記録を置き換える（同期専用。変更通知は出さない）
+export function replaceLocalHistory(history: GameRecord[], bestScore: number): void {
+  if (!isBrowser()) return;
+  try {
+    localStorage.setItem(HISTORY_KEY, JSON.stringify(history.slice(0, MAX_HISTORY)));
+    localStorage.setItem(BEST_SCORE_KEY, String(bestScore));
+  } catch {
+    // 保存できなくても同期以外の動作には影響させない
+  }
 }
 
 // 過去最高スコア

@@ -4,6 +4,7 @@
 // 送信に失敗してもゲームには一切影響させない（待たない・例外を外に出さない）。
 
 import { Capacitor } from "@capacitor/core";
+import { browserLocale } from "@/i18n/locale";
 import { supabase } from "@/lib/supabase";
 import { usePremiumStore } from "@/store/premiumStore";
 import { GameMode } from "@/types/mahjong";
@@ -49,7 +50,7 @@ export function trackPlay(event: PlayEvent, detail: PlayEventDetail): void {
       oni: detail.oni ?? false,
       source: detail.source ?? null,
       platform: platform === "ios" || platform === "android" ? platform : "web",
-      locale: window.location.pathname.startsWith("/en") ? "en" : "ja",
+      locale: browserLocale(),
       premium: usePremiumStore.getState().premium,
       correct: detail.correct ?? null,
       answered: detail.answered ?? null,

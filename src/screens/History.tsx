@@ -50,30 +50,30 @@ export default function HistoryPage() {
   };
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-gray-800 p-4">
+    <main className="min-h-screen p-4">
       <div className="max-w-2xl mx-auto">
         {/* ヘッダー */}
         <div className="text-center mb-6">
           <h1 className="text-3xl font-black text-white">{t("📜 プレイ履歴")}</h1>
-          <p className="text-gray-400 text-sm mt-1">{t("これまでの戦績（この端末に保存）")}</p>
+          <p className="text-red-100/75 text-sm mt-1">{t("これまでの戦績（この端末に保存）")}</p>
         </div>
 
         {/* 最高段位 */}
         {bestScore > 0 && (
-          <div className="bg-yellow-500/10 border border-yellow-500/40 rounded-2xl p-4 mb-6 text-center">
-            <div className="text-xs text-yellow-200 mb-1">{t("過去最高段位")}</div>
-            <div className="text-3xl font-black text-yellow-400">{getRank(bestScore, locale)}</div>
-            <div className="text-gray-400 text-sm mt-1">
-              {t("最高スコア:")}<span className="text-yellow-300 font-bold">{bestScore.toLocaleString()}</span>
+          <div className="bg-gold-400/10 border border-gold-400/40 rounded-2xl p-4 mb-6 text-center">
+            <div className="text-xs text-gold-300 mb-1">{t("過去最高段位")}</div>
+            <div className="text-3xl font-black text-gold-400">{getRank(bestScore, locale)}</div>
+            <div className="text-red-100/75 text-sm mt-1">
+              {t("最高スコア:")}<span className="text-gold-300 font-bold">{bestScore.toLocaleString()}</span>
             </div>
           </div>
         )}
 
         {/* 履歴リスト */}
         {!loaded ? (
-          <div className="text-center text-gray-400 py-12">{t("読み込み中...")}</div>
+          <div className="text-center text-red-100/75 py-12">{t("読み込み中...")}</div>
         ) : records.length === 0 ? (
-          <div className="text-center text-gray-400 py-12">
+          <div className="text-center text-red-100/75 py-12">
             {t("まだプレイ履歴がありません。一戦交えてきましょう！")}</div>
         ) : (
           <div className="space-y-2">
@@ -83,12 +83,12 @@ export default function HistoryPage() {
                 initial={{ x: -20, opacity: 0 }}
                 animate={{ x: 0, opacity: 1 }}
                 transition={{ delay: Math.min(i * 0.03, 0.3) }}
-                className="bg-white/5 rounded-xl overflow-hidden"
+                className="bg-black/20 rounded-xl overflow-hidden"
               >
                 {/* サマリー行（タップで開閉） */}
                 <button
                   onClick={() => setOpenId(openId === rec.id ? null : rec.id)}
-                  className="w-full flex items-center gap-3 px-4 py-3 text-left hover:bg-white/5 transition-colors"
+                  className="w-full flex items-center gap-3 px-4 py-3 text-left hover:bg-black/20 transition-colors"
                 >
                   <span className="text-2xl">
                     {rec.oniMode
@@ -101,15 +101,15 @@ export default function HistoryPage() {
                     <div className="text-white font-bold">
                       {rec.correctCount}{t("正解 /")}{rec.totalAnswered}{t("問 •")}{rec.accuracy}%
                     </div>
-                    <div className="text-gray-400 text-xs">{formatDate(rec.playedAt)}</div>
+                    <div className="text-red-100/75 text-xs">{formatDate(rec.playedAt)}</div>
                   </div>
                   <div className="text-right">
-                    <div className="text-yellow-400 font-black text-lg">
+                    <div className="text-gold-400 font-black text-lg">
                       {rec.score.toLocaleString()}
                     </div>
                     <div className="text-orange-400 text-xs font-bold">{getRank(rec.score, locale)}</div>
                   </div>
-                  <span className="text-gray-500 text-sm">{openId === rec.id ? "▲" : "▼"}</span>
+                  <span className="text-red-100/70 text-sm">{openId === rec.id ? "▲" : "▼"}</span>
                 </button>
 
                 {/* 振り返り（答え合わせ） */}
@@ -124,12 +124,12 @@ export default function HistoryPage() {
                               key={j}
                               className={`rounded-xl p-3 border ${
                                 d.answer.isCorrect
-                                  ? "border-green-500/40 bg-green-500/10"
-                                  : "border-red-500/40 bg-red-500/10"
+                                  ? "border-green-400/60 bg-emerald-950/85"
+                                  : "border-red-300/70 bg-black/30"
                               }`}
                             >
                               <div className="flex items-center gap-2 mb-2">
-                                <span className={`text-lg font-black ${d.answer.isCorrect ? "text-green-400" : "text-red-400"}`}>
+                                <span className={`text-lg font-black ${d.answer.isCorrect ? "text-green-400" : "text-red-300"}`}>
                                   {d.answer.isCorrect ? "○" : "✗"}
                                 </span>
                                 <span className="text-sm font-bold text-gray-300">{t("問題")}{j + 1}</span>
@@ -143,13 +143,13 @@ export default function HistoryPage() {
 
                               <div className="text-xs space-y-0.5 text-gray-300 mb-2">
                                 <div>
-                                  <span className="text-gray-500">{t("正解:")}</span>
+                                  <span className="text-red-100/70">{t("正解:")}</span>
                                   <span className="font-bold text-green-400">
                                     {d.answer.correctFu}{t("符")}</span>
                                 </div>
                                 <div>
-                                  <span className="text-gray-500">{t("あなた:")}</span>
-                                  <span className={`font-bold ${d.answer.isCorrect ? "text-green-400" : "text-red-400"}`}>
+                                  <span className="text-red-100/70">{t("あなた:")}</span>
+                                  <span className={`font-bold ${d.answer.isCorrect ? "text-green-400" : "text-red-300"}`}>
                                     {d.answer.timedOut ? t("時間切れ") : `${d.answer.chosenFu}${t("符")}`}
                                   </span>
                                 </div>
@@ -171,12 +171,12 @@ export default function HistoryPage() {
                               key={j}
                               className={`rounded-xl p-3 border ${
                                 d.answer.isCorrect
-                                  ? "border-green-500/40 bg-green-500/10"
-                                  : "border-red-500/40 bg-red-500/10"
+                                  ? "border-green-400/60 bg-emerald-950/85"
+                                  : "border-red-300/70 bg-black/30"
                               }`}
                             >
                               <div className="flex items-center gap-2 mb-2">
-                                <span className={`text-lg font-black ${d.answer.isCorrect ? "text-green-400" : "text-red-400"}`}>
+                                <span className={`text-lg font-black ${d.answer.isCorrect ? "text-green-400" : "text-red-300"}`}>
                                   {d.answer.isCorrect ? "○" : "✗"}
                                 </span>
                                 <span className="text-sm font-bold text-gray-300">{t("問題")}{j + 1}</span>
@@ -206,7 +206,7 @@ export default function HistoryPage() {
 
                               <div className="text-xs space-y-0.5 text-gray-300">
                                 <div>
-                                  <span className="text-gray-500">{t("正解:")}</span>
+                                  <span className="text-red-100/70">{t("正解:")}</span>
                                   <span className="font-bold text-green-400">
                                     {problem?.correctDiscards
                                       .map((cd) => {
@@ -218,13 +218,13 @@ export default function HistoryPage() {
                                   </span>
                                 </div>
                                 <div>
-                                  <span className="text-gray-500">{t("あなた:")}</span>
-                                  <span className={`font-bold ${d.answer.isCorrect ? "text-green-400" : "text-red-400"}`}>
+                                  <span className="text-red-100/70">{t("あなた:")}</span>
+                                  <span className={`font-bold ${d.answer.isCorrect ? "text-green-400" : "text-red-300"}`}>
                                     {isTimeout || !d.answer.discardedTile ? t("時間切れ") : tileLabel(d.answer.discardedTile, locale)}
                                   </span>
                                 </div>
                                 {problem?.description && (
-                                  <div className="mt-2 text-base leading-relaxed text-gray-200 bg-white/10 rounded-lg px-3 py-2">
+                                  <div className="mt-2 text-base leading-relaxed text-gray-200 bg-black/25 rounded-lg px-3 py-2">
                                     <ProblemExplanation problem={problem} mode={rec.gameMode} />
                                   </div>
                                 )}
@@ -243,13 +243,13 @@ export default function HistoryPage() {
         <div className="mt-8 flex gap-3 justify-center flex-wrap">
           <button
             onClick={() => router.push("/")}
-            className="bg-yellow-400 text-gray-900 font-black px-8 py-3 rounded-xl hover:bg-yellow-300 transition-colors"
+            className="bg-gold-400 text-gray-900 font-black px-8 py-3 rounded-xl hover:bg-gold-300 transition-colors"
           >
             {t("トップへ")}</button>
           {records.length > 0 && (
             <button
               onClick={handleClear}
-              className="bg-white/10 text-gray-400 px-6 py-3 rounded-xl hover:bg-red-500/20 hover:text-red-300 transition-colors text-sm"
+              className="bg-black/25 text-red-100/75 px-6 py-3 rounded-xl hover:bg-red-500/20 hover:text-red-300 transition-colors text-sm"
             >
               {t("履歴を削除")}</button>
           )}

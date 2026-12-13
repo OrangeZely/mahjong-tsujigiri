@@ -27,8 +27,8 @@ export default function PurchaseDebugPanel() {
   if (!show) return null;
 
   return (
-    <div className="mt-6 border border-yellow-500/60 rounded-xl p-3 bg-black/40">
-      <p className="text-yellow-300 text-xs font-bold mb-2">{t("課金の診断結果")}</p>
+    <div className="mt-6 border border-gold-400/60 rounded-xl p-3 bg-black/40">
+      <p className="text-gold-300 text-xs font-bold mb-2">{t("課金の診断結果")}</p>
       <pre className="text-[10px] text-gray-200 whitespace-pre-wrap break-all leading-relaxed">
         {lines.join("\n")}
       </pre>
@@ -37,7 +37,7 @@ export default function PurchaseDebugPanel() {
           setLines([t("診断中…")]);
           diagnosePurchases().then(setLines);
         }}
-        className="mt-2 text-xs text-yellow-300 underline"
+        className="mt-2 text-xs text-gold-300 underline"
       >
         {t("もう一度診断する")}</button>
     </div>

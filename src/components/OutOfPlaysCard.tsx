@@ -54,9 +54,9 @@ export default function OutOfPlaysCard({ mode, onPlayViaAd }: OutOfPlaysCardProp
   };
 
   return (
-    <div className="bg-white/5 border-2 border-red-500/50 rounded-2xl px-6 py-5 max-w-sm mx-auto">
+    <div className="bg-black/20 border-2 border-red-300/70 rounded-2xl px-6 py-5 max-w-sm mx-auto">
       <div className="text-red-300 font-bold">{t("本日のプレイ回数を使い切りました")}</div>
-      <div className="text-gray-400 text-sm mt-1">{t("resetPlays", { limit: DAILY_FREE_PLAYS })}</div>
+      <div className="text-red-100/75 text-sm mt-1">{t("resetPlays", { limit: DAILY_FREE_PLAYS })}</div>
 
       {isNative && <button
         onClick={handleWatchAd}
@@ -66,12 +66,12 @@ export default function OutOfPlaysCard({ mode, onPlayViaAd }: OutOfPlaysCardProp
         {watchingAd ? t("広告を読み込み中...") : t("📺 広告を見てもう1回プレイ")}
       </button>}
       {adFailed && (
-        <p className="text-red-400 text-xs mt-2">{t("広告を表示できませんでした。もう一度お試しください")}</p>
+        <p className="text-red-300 text-xs mt-2">{t("広告を表示できませんでした。もう一度お試しください")}</p>
       )}
 
       <button
         onClick={() => router.push("/premium")}
-        className="mt-3 w-full bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-bold px-6 py-2.5 rounded-xl transition-colors"
+        className="mt-3 w-full bg-gold-400 hover:bg-gold-300 text-gray-900 font-bold px-6 py-2.5 rounded-xl transition-colors"
       >
         {t("プレミアムで無制限にする")}
       </button>

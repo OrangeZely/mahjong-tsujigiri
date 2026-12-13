@@ -8,7 +8,7 @@ export default function AdPrivacyOptions() {
   const [error, setError] = useState(false);
   const {t} = useI18n();
   if (!required) return null;
-  return <div className="bg-gray-900 text-gray-300 text-center px-4 py-3 text-xs">
+  return <div className="bg-black/30 text-gray-300 text-center px-4 py-3 text-xs">
     <button className="underline disabled:opacity-50" disabled={busy} onClick={async () => {
       setBusy(true); setError(false);
       try { await showAdPrivacyOptions(); } catch { setError(true); } finally {setBusy(false);}

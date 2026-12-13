@@ -76,10 +76,23 @@ export const RANKS: Rank[] = [
   { label: "21世紀の辻斬り", labelEn: "Tsujigiri of the 21st Century", minScore: 80000 },
 ];
 
+// 繁體中文・韓国語の段位名。RANKS と同じ順番
+const RANK_LABELS: Record<"zh-Hant" | "ko", string[]> = {
+  "zh-Hant": ["初段", "2段", "3段", "4段", "5段", "6段", "7段", "8段", "9段", "10段", "初級足輕", "中級足輕", "上級足輕", "初級旗本", "中級旗本", "上級旗本", "初級軍師", "中級軍師", "上級軍師", "初級大名", "中級大名", "上級大名", "初級浪人", "中級浪人", "上級浪人", "初級劍客", "中級劍客", "上級劍客", "初級師範", "中級師範", "上級師範", "初級大將", "中級大將", "上級大將", "初級將軍", "中級將軍", "上級將軍", "魔神", "大魔神", "劍豪", "劍帝", "劍神", "劍聖", "大劍豪", "大劍帝", "大劍神", "大劍聖", "真劍豪", "真劍帝", "真劍神", "真劍聖", "超劍豪", "超劍帝", "超劍神", "超劍聖", "超魔神", "超大魔神", "極劍豪", "極劍帝", "極劍神", "極劍聖", "21世紀的辻斬"],
+  ko: ["초단", "2단", "3단", "4단", "5단", "6단", "7단", "8단", "9단", "10단", "초급 아시가루", "중급 아시가루", "상급 아시가루", "초급 하타모토", "중급 하타모토", "상급 하타모토", "초급 군사", "중급 군사", "상급 군사", "초급 다이묘", "중급 다이묘", "상급 다이묘", "초급 낭인", "중급 낭인", "상급 낭인", "초급 검객", "중급 검객", "상급 검객", "초급 사범", "중급 사범", "상급 사범", "초급 대장", "중급 대장", "상급 대장", "초급 쇼군", "중급 쇼군", "상급 쇼군", "마신", "대마신", "검호", "검제", "검신", "검성", "대검호", "대검제", "대검신", "대검성", "진검호", "진검제", "진검신", "진검성", "초검호", "초검제", "초검신", "초검성", "초마신", "초대마신", "극검호", "극검제", "극검신", "극검성", "21세기의 츠지기리"],
+};
+
+function rankLabel(index: number, locale: Locale): string {
+  const r = RANKS[index];
+  if (locale === "ja") return r.label;
+  if (locale === "en") return r.labelEn;
+  return RANK_LABELS[locale][index];
+}
+
 export function getRank(score: number, locale: Locale = "ja"): string {
-  let rank = locale === "en" ? RANKS[0].labelEn : RANKS[0].label;
-  for (const r of RANKS) {
-    if (score >= r.minScore) rank = locale === "en" ? r.labelEn : r.label;
-  }
-  return rank;
+  let index = 0;
+  RANKS.forEach((r, i) => {
+    if (score >= r.minScore) index = i;
+  });
+  return rankLabel(index, locale);
 }

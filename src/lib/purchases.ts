@@ -1,6 +1,7 @@
 import { Capacitor } from "@capacitor/core";
 import { Purchases as PurchasesPlugin } from "@revenuecat/purchases-capacitor";
 import { ensureRevenueCatReady, getApiKeyInfo } from "@/lib/revenuecat";
+import { supabase } from "@/lib/supabase";
 
 // エンタイトルメント（RevenueCatダッシュボードと一致させること）
 export const NO_ADS_ENTITLEMENT = "no_ads"; // 広告非表示（買い切り・サブスクどちらでも付与）
@@ -49,9 +50,25 @@ function toEntitlements(info: CustomerInfoResult | null): Entitlements {
   };
 }
 
-// 現在の購入状態。Web/LINEミニアプリでは購入手段が無いので常に未購入扱い。
+// Web/LINEミニアプリには購入手段が無い。ログイン中なら、アプリで同じアカウントに紐づけた購入を
+// Worker（/api/entitlements → RevenueCat）に問い合わせる。未ログイン・失敗時は未購入扱い。
+async function getWebEntitlements(): Promise<Entitlements> {
+  const { data } = await supabase.auth.getSession();
+  const token = data.session?.access_token;
+  if (!token) return NONE;
+  try {
+    const res = await fetch("/api/entitlements", { headers: { Authorization: `Bearer ${token}` } });
+    if (!res.ok) return NONE;
+    const body = (await res.json()) as Partial<Entitlements>;
+    return { noAds: body.noAds === true, premium: body.premium === true };
+  } catch {
+    return NONE;
+  }
+}
+
+// 現在の購入状態
 export async function getEntitlements(): Promise<Entitlements> {
-  if (!Capacitor.isNativePlatform()) return NONE;
+  if (!Capacitor.isNativePlatform()) return getWebEntitlements();
   // 初期化前に呼ぶと必ず失敗するので、完了を待ってから使う
   if (!(await ensureRevenueCatReady())) {
     console.warn("[Purchases] RevenueCatの初期化が完了していません");
@@ -199,4 +216,25 @@ export async function diagnosePurchases(): Promise<string[]> {
   }
 
   return out;
+}
+
+/**
+ * 購入をログイン中のアカウントに紐づける（RevenueCatの利用者IDをSupabaseのユーザーIDにそろえる）。
+ * ログイン前の匿名の購入は、RevenueCatの移行設定に従ってアカウントへ移る。
+ * userId が null ならログアウト扱いで匿名に戻す。ネイティブ版だけで動く。
+ */
+export async function linkPurchasesToAccount(userId: string | null): Promise<void> {
+  if (!Capacitor.isNativePlatform()) return;
+  if (!(await ensureRevenueCatReady())) return;
+  try {
+    if (userId) {
+      await withTimeout(Purchases.logIn({ appUserID: userId }), 10000, null);
+      return;
+    }
+    // 匿名のまま logOut を呼ぶとエラーになる
+    const anonymous = await withTimeout(Purchases.isAnonymous(), 8000, { isAnonymous: true });
+    if (!anonymous.isAnonymous) await withTimeout(Purchases.logOut(), 10000, null);
+  } catch (e) {
+    console.warn("[Purchases] アカウントとの紐づけに失敗", e);
+  }
 }

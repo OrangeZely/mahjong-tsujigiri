@@ -4,13 +4,16 @@ import { useI18n } from "@/i18n/client";
 import ProblemExplanation from "@/components/ProblemExplanation";
 import React, { useState, useEffect, useRef } from "react";
 import { motion } from "framer-motion";
+import ComboResult from "@/components/ComboResult";
+import { useCombatEffects } from "@/lib/combatPrefs";
 import { GameResult } from "@/types/mahjong";
 import { saveScore, fetchMyRank } from "@/lib/supabase";
 import { useRouter } from "@/i18n/client";
 import { useGameStore } from "@/store/gameStore";
 import { tileLabel } from "@/lib/mahjong";
 import { getRank } from "@/lib/ranks";
-import { getPlayerName, setPlayerName as savePlayerName } from "@/lib/profile";
+import { getPlayerName } from "@/lib/profile";
+import { registerPlayerName } from "@/lib/cloudSync";
 import { recordAnsweredCount, maybeRequestReview } from "@/lib/reviewPrompt";
 import Tile from "@/components/Tile";
 
@@ -21,11 +24,13 @@ interface Props {
 
 export default function ResultModal({ result, onReset }: Props) {
   const { t, locale } = useI18n();
+  const { reduced } = useCombatEffects();
   const [playerName, setPlayerName] = useState("");
   const [editingName, setEditingName] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [myRank, setMyRank] = useState<number | null>(null);
   const [saving, setSaving] = useState(false);
+  const [nameError, setNameError] = useState("");
   const [showDetails, setShowDetails] = useState(false);
   const router = useRouter();
   const problems = useGameStore((s) => s.problems);
@@ -51,11 +56,20 @@ export default function ResultModal({ result, onReset }: Props) {
   }, [result.totalAnswered]);
 
   const handleSave = async () => {
-    if (!playerName.trim()) return;
-    savePlayerName(playerName); // 次回から自動で使う
+    const name = playerName.trim();
+    if (!name) return;
+    const takenMessage = t("「{name}」は他のプレイヤーが使っています。別の名前を登録してください", { name });
     setSaving(true);
+    setNameError("");
+    // 次回から自動で使う。ログイン中ならアカウントに確保する
+    if ((await registerPlayerName(name)) === "taken") {
+      setSaving(false);
+      setNameError(takenMessage);
+      setEditingName(true);
+      return;
+    }
     const [{ error }, rank] = await Promise.all([
-      saveScore(playerName.trim(), result),
+      saveScore(name, result),
       fetchMyRank(result.score),
     ]);
     setSaving(false);
@@ -63,6 +77,10 @@ export default function ResultModal({ result, onReset }: Props) {
       setMyRank(rank);
       setSubmitted(true);
       setEditingName(false);
+    } else if (/row-level security/i.test(error.message)) {
+      // 確認と登録の間に他の人が名前を確保した場合
+      setNameError(takenMessage);
+      setEditingName(true);
     }
   };
 
@@ -73,13 +91,13 @@ export default function ResultModal({ result, onReset }: Props) {
       className="fixed inset-0 bg-black/70 flex items-center justify-center z-50 p-4"
     >
       <motion.div
-        initial={{ scale: 0.8, y: 40 }}
-        animate={{ scale: 1, y: 0 }}
+        initial={reduced ? { opacity: 0 } : { scale: 0.8, y: 40 }}
+        animate={{ scale: 1, y: 0, opacity: 1 }}
         transition={{ type: "spring", stiffness: 300, damping: 25 }}
         className="bg-white rounded-3xl shadow-2xl w-full max-w-md max-h-[90vh] overflow-y-auto"
       >
         {/* ヘッダー */}
-        <div className="bg-gradient-to-r from-indigo-600 to-purple-600 p-6 text-white text-center">
+        <div className="bg-gradient-to-r from-lacquer-900 to-lacquer-700 p-6 text-white text-center">
           <div className="text-4xl mb-1">⚔️</div>
           <h2 className="text-3xl font-black">{t("そこまで！")}</h2>
           {result.oniMode && (
@@ -125,6 +143,16 @@ export default function ResultModal({ result, onReset }: Props) {
             </div>
           </div>
 
+          <ComboResult answers={result.answers} />
+
+          {/* 再挑戦をランキング登録より先に見せる */}
+          <button
+            onClick={() => { void maybeRequestReview(); onReset(); }}
+            className="w-full bg-gold-400 text-gray-900 rounded-xl py-3 font-black text-lg hover:bg-gold-300 transition-colors"
+          >
+            {t("もう一度プレイ 🔄")}
+          </button>
+
           {myRank && (
             <div className="text-center text-indigo-600 font-bold text-lg">
               {t("🏆 あなたの順位:")}<span className="text-2xl">{myRank}{t("位")}</span>
@@ -152,6 +180,7 @@ export default function ResultModal({ result, onReset }: Props) {
                     {t("名前を変更")}</button>
                 </div>
               )}
+              {nameError && <p className="text-center text-sm font-bold text-red-600">{nameError}</p>}
               <button
                 onClick={handleSave}
                 disabled={!playerName.trim() || saving}
@@ -245,16 +274,6 @@ export default function ResultModal({ result, onReset }: Props) {
               })}
             </div>
           )}
-
-          {/* もう一度 */}
-          <button
-            onClick={() => {
-              void maybeRequestReview();
-              onReset();
-            }}
-            className="w-full bg-gray-100 text-gray-700 rounded-xl py-3 font-bold hover:bg-gray-200 transition-colors"
-          >
-            {t("もう一度プレイ 🔄")}</button>
 
           {/* トップに戻る */}
           <button

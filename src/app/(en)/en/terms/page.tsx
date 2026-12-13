@@ -79,4 +79,4 @@ const sections = [
     ]
   }
 ];
-export default function Page() { return <EnglishArticle title="Terms of use" intro="Last updated: September 16, 2026" sections={sections} practice="/en/"><p className="mt-6">The free plan includes {DAILY_FREE_PLAYS} plays per day, resetting at midnight in your device’s local time.</p><p className="mt-4"><Link className="text-yellow-300 underline" href="/en/privacy/">Privacy policy</Link> · <a className="text-yellow-300 underline" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard EULA</a></p></EnglishArticle>; }
+export default function Page() { return <EnglishArticle title="Terms of use" intro="Last updated: September 16, 2026" sections={sections} practice="/en/"><p className="mt-6">The free plan includes {DAILY_FREE_PLAYS} plays per day, resetting at midnight in your device’s local time.</p><p className="mt-4"><Link className="text-gold-300 underline" href="/en/privacy/">Privacy policy</Link> · <a className="text-gold-300 underline" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple standard EULA</a></p></EnglishArticle>; }

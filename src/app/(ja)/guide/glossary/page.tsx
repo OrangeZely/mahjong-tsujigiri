@@ -126,11 +126,11 @@ function TermList({ title, terms }: { title: string; terms: Term[] }) {
         {terms.map((t) => (
           <div
             key={t.word}
-            className="bg-white/5 border border-white/10 rounded-xl p-4"
+            className="bg-black/20 border border-gold-400/20 rounded-xl p-4"
           >
-            <dt className="font-bold text-yellow-300">
+            <dt className="font-bold text-gold-300">
               {t.word}
-              <span className="text-gray-400 text-sm font-normal ml-2">
+              <span className="text-red-100/75 text-sm font-normal ml-2">
                 （{t.kana}）
               </span>
             </dt>
@@ -144,16 +144,16 @@ function TermList({ title, terms }: { title: string; terms: Term[] }) {
 
 export default function GlossaryPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-green-950 p-4">
+    <main className="min-h-screen p-4">
       <div className="max-w-2xl mx-auto py-8">
-        <p className="text-gray-500 text-sm mb-2">
+        <p className="text-red-100/70 text-sm mb-2">
           <Link href="/guide" className="hover:text-gray-300 underline">
             何切るガイド
           </Link>
           {" › 麻雀用語集"}
         </p>
         <h1 className="text-3xl font-black text-white mb-2">麻雀用語集</h1>
-        <p className="text-gray-400 text-sm mb-8">
+        <p className="text-red-100/75 text-sm mb-8">
           何切るの解説を読むときに、ここで意味を確認できます
         </p>
 
@@ -162,7 +162,7 @@ export default function GlossaryPage() {
           <TermList title="待ちの形" terms={WAITS} />
           <TermList title="打ち方に関する用語" terms={PLAY} />
 
-          <section className="bg-white/5 border-2 border-yellow-500/50 rounded-2xl p-5 text-center">
+          <section className="bg-black/20 border-2 border-gold-400/50 rounded-2xl p-5 text-center">
             <h2 className="text-xl font-bold text-white mb-2">
               用語が分かったら実践へ
             </h2>
@@ -171,7 +171,7 @@ export default function GlossaryPage() {
             </p>
             <Link
               href="/"
-              className="inline-block bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black px-8 py-3 rounded-xl transition-colors"
+              className="inline-block bg-gold-400 hover:bg-gold-300 text-gray-900 font-black px-8 py-3 rounded-xl transition-colors"
             >
               何切るを解いてみる ⚔️
             </Link>
@@ -180,13 +180,13 @@ export default function GlossaryPage() {
           <div className="pt-4 flex gap-4">
             <Link
               href="/guide"
-              className="text-gray-500 hover:text-gray-300 text-sm underline transition-colors"
+              className="text-red-100/70 hover:text-gray-300 text-sm underline transition-colors"
             >
               ガイド一覧
             </Link>
             <Link
               href="/guide/hai-koritsu"
-              className="text-gray-500 hover:text-gray-300 text-sm underline transition-colors"
+              className="text-red-100/70 hover:text-gray-300 text-sm underline transition-colors"
             >
               牌効率の基礎
             </Link>

@@ -5,7 +5,10 @@ import { rowToProblem } from "@/lib/mahjong";
 const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || "";
 const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || "";
 
-export const supabase = createClient(supabaseUrl, supabaseKey);
+// Googleログインは PKCE で受け取る（静的書き出しのためサーバーを介さず、ブラウザだけで完結させる）
+export const supabase = createClient(supabaseUrl, supabaseKey, {
+  auth: { flowType: "pkce", detectSessionInUrl: true, persistSession: true },
+});
 
 // スコアを保存
 export async function saveScore(

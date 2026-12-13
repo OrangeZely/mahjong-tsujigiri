@@ -10,12 +10,12 @@ export const metadata: Metadata = {
 
 export default function GuidePage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-green-950 p-4">
+    <main className="min-h-screen p-4">
       <div className="max-w-2xl mx-auto py-8">
         <h1 className="text-3xl font-black text-white mb-2">
           「何切る」とは？ 上達に効く解き方ガイド
         </h1>
-        <p className="text-gray-400 text-sm mb-8">
+        <p className="text-red-100/75 text-sm mb-8">
           麻雀の実力は「1枚の選択」の積み重ねで決まります
         </p>
 
@@ -25,13 +25,13 @@ export default function GuidePage() {
               何切る問題とは
             </h2>
             <p className="mb-3">
-              「何切る」とは、配られた手牌から<strong className="text-yellow-300">どの牌を捨てるのが最善か</strong>を考える問題形式のことです。
+              「何切る」とは、配られた手牌から<strong className="text-gold-300">どの牌を捨てるのが最善か</strong>を考える問題形式のことです。
               麻雀の1局には20回近い打牌の選択があり、その一つひとつが和了率と失点に影響します。
               つまり何切るは、麻雀というゲームを最小単位に切り出した「詰将棋」のようなものです。
             </p>
             <p>
               実戦を何百局も打たなくても、何切るを繰り返せば
-              <strong className="text-yellow-300">判断の型</strong>
+              <strong className="text-gold-300">判断の型</strong>
               が身につきます。1問あたり数秒で解けるため、短時間でも練習量を積めるのが最大の利点です。
             </p>
           </section>
@@ -45,29 +45,29 @@ export default function GuidePage() {
             </p>
 
             <div className="space-y-4">
-              <div className="bg-white/5 border border-white/10 rounded-xl p-4">
+              <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
                 <h3 className="font-bold text-white mb-1">
                   ステップ1: シャンテン数を数える
                 </h3>
                 <p className="text-sm">
                   シャンテン数とは「テンパイまであと何枚の入れ替えが必要か」を示す数字です。
-                  まずは<strong className="text-yellow-300">シャンテン数が増える牌を候補から外します</strong>。
+                  まずは<strong className="text-gold-300">シャンテン数が増える牌を候補から外します</strong>。
                   これだけで選択肢の大半が消え、判断がぐっと楽になります。
                 </p>
               </div>
 
-              <div className="bg-white/5 border border-white/10 rounded-xl p-4">
+              <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
                 <h3 className="font-bold text-white mb-1">
                   ステップ2: 受け入れ枚数を比べる
                 </h3>
                 <p className="text-sm">
                   シャンテン数が同じ候補が残ったら、次は
-                  <strong className="text-yellow-300">どちらが手を進める牌の種類・枚数が多いか</strong>
+                  <strong className="text-gold-300">どちらが手を進める牌の種類・枚数が多いか</strong>
                   で比べます。同じ1シャンテンでも、受け入れが20枚の形と12枚の形では和了率がまったく違います。
                 </p>
               </div>
 
-              <div className="bg-white/5 border border-white/10 rounded-xl p-4">
+              <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
                 <h3 className="font-bold text-white mb-1">
                   ステップ3: 打点と安全度を考える
                 </h3>
@@ -107,51 +107,73 @@ export default function GuidePage() {
             <h2 className="text-xl font-bold text-white mb-3">もっと詳しく</h2>
             <div className="grid gap-3">
               <Link
+                href="/learn"
+                className="block bg-black/20 border border-sky-400/40 rounded-xl p-4 hover:bg-sky-400/10 transition-colors"
+              >
+                <span className="block text-white font-bold">
+                  🔰 初心者レッスン — ルールを基礎から
+                </span>
+                <span className="block text-red-100/75 text-sm mt-1">
+                  牌の種類・アガリの形・役・何切るの基本を、図とクイズで1つずつ学べます
+                </span>
+              </Link>
+              <Link
                 href="/guide/hai-koritsu"
-                className="block bg-white/5 border border-yellow-500/40 rounded-xl p-4 hover:bg-yellow-500/10 transition-colors"
+                className="block bg-black/20 border border-gold-400/40 rounded-xl p-4 hover:bg-gold-400/10 transition-colors"
               >
                 <span className="block text-white font-bold">
                   牌効率の基礎 — シャンテン数と受け入れ枚数
                 </span>
-                <span className="block text-gray-400 text-sm mt-1">
+                <span className="block text-red-100/75 text-sm mt-1">
                   何切るの土台になる考え方を、具体的な形と枚数で解説します
                 </span>
               </Link>
               <Link
                 href="/guide/chinitsu"
-                className="block bg-white/5 border border-red-500/40 rounded-xl p-4 hover:bg-red-500/10 transition-colors"
+                className="block bg-black/20 border border-red-300/70 rounded-xl p-4 hover:bg-black/30 transition-colors"
               >
                 <span className="block text-white font-bold">
                   清一色の攻略 — 多面待ちを見抜く
                 </span>
-                <span className="block text-gray-400 text-sm mt-1">
+                <span className="block text-red-100/75 text-sm mt-1">
                   多くの人が苦手にする清一色を、分解のコツから練習法まで
                 </span>
               </Link>
               <Link
                 href="/guide/glossary"
-                className="block bg-white/5 border border-blue-400/40 rounded-xl p-4 hover:bg-blue-400/10 transition-colors"
+                className="block bg-black/20 border border-blue-400/40 rounded-xl p-4 hover:bg-blue-400/10 transition-colors"
               >
                 <span className="block text-white font-bold">麻雀用語集</span>
-                <span className="block text-gray-400 text-sm mt-1">
+                <span className="block text-red-100/75 text-sm mt-1">
                   シャンテン・リャンメン・フリテンなど、頻出用語をまとめて確認
                 </span>
               </Link>
               <Link
+                href="/score-table"
+                className="block bg-black/20 border border-amber-400/40 rounded-xl p-4 hover:bg-amber-400/10 transition-colors"
+              >
+                <span className="block text-white font-bold">
+                  📊 点数表・符計算表
+                </span>
+                <span className="block text-red-100/75 text-sm mt-1">
+                  子・親、ロン・ツモの点数早見表と、符の数え方を1ページで確認
+                </span>
+              </Link>
+              <Link
                 href="/guide/fu-calculation"
-                className="block bg-white/5 border border-purple-400/40 rounded-xl p-4 hover:bg-purple-400/10 transition-colors"
+                className="block bg-black/20 border border-purple-400/40 rounded-xl p-4 hover:bg-purple-400/10 transition-colors"
               >
                 <span className="block text-white font-bold">
                   符計算の覚え方（クイズ付き）
                 </span>
-                <span className="block text-gray-400 text-sm mt-1">
+                <span className="block text-red-100/75 text-sm mt-1">
                   符の早見表と、完成した手牌で実際に計算して覚える練習クイズ
                 </span>
               </Link>
             </div>
           </section>
 
-          <section className="bg-white/5 border-2 border-yellow-500/50 rounded-2xl p-5 text-center">
+          <section className="bg-black/20 border-2 border-gold-400/50 rounded-2xl p-5 text-center">
             <h2 className="text-xl font-bold text-white mb-2">
               読んだら、すぐ試そう
             </h2>
@@ -160,7 +182,7 @@ export default function GuidePage() {
             </p>
             <Link
               href="/"
-              className="inline-block bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black px-8 py-3 rounded-xl transition-colors"
+              className="inline-block bg-gold-400 hover:bg-gold-300 text-gray-900 font-black px-8 py-3 rounded-xl transition-colors"
             >
               何切るを解いてみる ⚔️
             </Link>
@@ -169,7 +191,7 @@ export default function GuidePage() {
           <div className="pt-4">
             <Link
               href="/"
-              className="text-gray-500 hover:text-gray-300 text-sm underline transition-colors"
+              className="text-red-100/70 hover:text-gray-300 text-sm underline transition-colors"
             >
               トップに戻る
             </Link>

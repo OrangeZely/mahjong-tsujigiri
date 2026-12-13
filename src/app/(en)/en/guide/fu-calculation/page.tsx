@@ -1,3 +1,4 @@
+import Link from "next/link";
 import EnglishArticle from "@/components/EnglishArticle";
 export const metadata = {"title": "How to calculate fu | Mahjong Tsujigiri!", "description": "Practice the hand-shape part of riichi mahjong scoring."};
 const sections = [
@@ -75,4 +76,4 @@ const sections = [
     ]
   }
 ];
-export default function Page() { return <EnglishArticle title="How to calculate fu" intro="Practice the hand-shape part of riichi mahjong scoring." sections={sections} practice="/en/fu-game/"></EnglishArticle>; }
+export default function Page() { return <EnglishArticle title="How to calculate fu" intro="Practice the hand-shape part of riichi mahjong scoring." sections={sections} practice="/en/fu-game/"><nav className="mt-8"><Link className="text-gold-300 underline" href="/en/score-table/">📊 Look up the points in the score table</Link></nav></EnglishArticle>; }

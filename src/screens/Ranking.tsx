@@ -79,12 +79,12 @@ export default function RankingPage() {
   };
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-gray-800 p-4">
+    <main className="min-h-screen p-4">
       <div className="max-w-2xl mx-auto">
         {/* ヘッダー */}
         <div className="text-center mb-6">
           <h1 className="text-3xl font-black text-white">{t("🏆 ランキング")}</h1>
-          <p className="text-gray-400 text-sm mt-1">{t("辻斬り剣客たちの記録")}</p>
+          <p className="text-red-100/75 text-sm mt-1">{t("辻斬り剣客たちの記録")}</p>
         </div>
 
         {/* タブ切替 */}
@@ -95,8 +95,8 @@ export default function RankingPage() {
               onClick={() => goToTab(i)}
               className={`px-4 py-2 rounded-full font-bold text-sm transition-colors ${
                 tab === tabInfo.key
-                  ? "bg-yellow-400 text-gray-900"
-                  : "bg-white/10 text-gray-300 hover:bg-white/20"
+                  ? "bg-gold-400 text-gray-900"
+                  : "bg-black/25 text-gray-300 hover:bg-black/35"
               }`}
             >
               {t(tabInfo.label)}
@@ -114,9 +114,9 @@ export default function RankingPage() {
           className="min-h-[300px]"
         >
         {loading ? (
-          <div className="text-center text-gray-400 py-12">{t("読み込み中...")}</div>
+          <div className="text-center text-red-100/75 py-12">{t("読み込み中...")}</div>
         ) : entries.length === 0 ? (
-          <div className="text-center text-gray-400 py-12">
+          <div className="text-center text-red-100/75 py-12">
             {t("まだ記録がありません。最初の剣客になろう！")}</div>
         ) : (
           <div className="space-y-2">
@@ -128,12 +128,12 @@ export default function RankingPage() {
                 transition={{ delay: i * 0.03 }}
                 className={`flex items-center gap-4 rounded-xl px-4 py-3 ${
                   i === 0
-                    ? "bg-yellow-500/20 border border-yellow-500/40"
+                    ? "bg-gold-400/20 border border-gold-400/40"
                     : i === 1
                     ? "bg-gray-400/20 border border-gray-400/40"
                     : i === 2
                     ? "bg-orange-500/20 border border-orange-500/40"
-                    : "bg-white/5"
+                    : "bg-black/20"
                 }`}
               >
                 {/* 順位 */}
@@ -147,7 +147,7 @@ export default function RankingPage() {
                     <span className="mr-1">{MODE_EMOJI[entry.gameMode] ?? "⚡"}</span>
                     {entry.playerName}
                   </div>
-                  <div className="text-gray-400 text-xs">
+                  <div className="text-red-100/75 text-xs">
                     {entry.correctCount}{t("正解 /")}{entry.totalAnswered}{t("問 •")}{" "}
                     {entry.accuracy}%
                   </div>
@@ -155,7 +155,7 @@ export default function RankingPage() {
 
                 {/* スコア & 格付け */}
                 <div className="text-right">
-                  <div className="text-yellow-400 font-black text-xl">
+                  <div className="text-gold-400 font-black text-xl">
                     {entry.score.toLocaleString()}
                   </div>
                   <div className="text-orange-400 text-xs font-bold">
@@ -172,12 +172,12 @@ export default function RankingPage() {
         <div className="mt-8 flex gap-3 justify-center">
           <button
             onClick={() => router.push("/game")}
-            className="bg-yellow-400 text-gray-900 font-black px-8 py-3 rounded-xl hover:bg-yellow-300 transition-colors"
+            className="bg-gold-400 text-gray-900 font-black px-8 py-3 rounded-xl hover:bg-gold-300 transition-colors"
           >
             {t("プレイする ⚔️")}</button>
           <button
             onClick={() => router.push("/")}
-            className="bg-white/10 text-white px-6 py-3 rounded-xl hover:bg-white/20 transition-colors"
+            className="bg-black/25 text-white px-6 py-3 rounded-xl hover:bg-black/35 transition-colors"
           >
             {t("トップへ")}</button>
         </div>

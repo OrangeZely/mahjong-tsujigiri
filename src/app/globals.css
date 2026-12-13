@@ -8,6 +8,18 @@
   --foreground: #171717;
 }
 
+/* アプリの配色。朱塗り（lacquer）と金（gold）。トップ画像の赤×金の雰囲気に合わせる */
+@theme {
+  --color-lacquer-950: #1c0507;
+  --color-lacquer-900: #33080c;
+  --color-lacquer-800: #520c12;
+  --color-lacquer-700: #7a1119;
+  --color-lacquer-600: #a3161f;
+  --color-gold-300: #f6da8f;
+  --color-gold-400: #e8b84a;
+  --color-gold-500: #c9962c;
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
@@ -36,12 +48,121 @@ body {
   /* 横向きではノッチ・Dynamic Islandが左右に来る */
   padding-left: env(safe-area-inset-left);
   padding-right: env(safe-area-inset-right);
-  /* 余白部分に見えるのはbodyの背景。各画面は上端が gray-900 なので合わせ、帯が浮かないようにする。 */
-  background-color: var(--color-gray-900);
+  /* 背景はグラデーションにせず朱塗りの単色に統一し、ふちに中華フレーム（ChineseFrame）を重ねる。
+     各画面は背景を持たないので、セーフエリアの余白もこの色でつながる。 */
+  background-color: var(--color-lacquer-700);
+}
+
+/* スクロールした内容がステータスバー（時計・Dynamic Island）の下に透けないよう、上端を背景色で塞ぐ。
+   Webでは env() が 0px なので何も表示されない。 */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: env(safe-area-inset-top);
+  background-color: var(--color-lacquer-700);
+  z-index: 60;
+  pointer-events: none;
+}
+
+/* 一番下まで読んだとき、最後の要素が中華フレーム下端の飾りに重ならないよう下に余白を取る */
+body {
+  padding-bottom: 2.5rem;
 }
 
 /* bodyに余白を足した分、画面の高さを詰める。そうしないと 100vh + 余白 になり、
    本来スクロールしない画面が余白の分だけスクロールしてしまう。 */
 .min-h-screen {
-  min-height: calc(100vh - env(safe-area-inset-top));
+  min-height: calc(100vh - env(safe-area-inset-top) - 2.5rem);
+}
+
+/* 斬撃は専用帯の中で完結させ、手牌や回答ボタンを隠さない。 */
+.combat-feedback {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  min-height: 88px;
+  border-radius: 14px;
+  background: #24090d;
+  color: #f6da8f;
+  pointer-events: none;
+}
+.combat-feedback-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 18px;
+  min-height: 85px;
+}
+.combat-copy { min-width: 0; }
+.combat-headline { font-size: 20px; line-height: 1.2; font-weight: 900; }
+.combat-caption { margin-top: 6px; font-size: 12px; line-height: 1.4; color: #f2dbcb; }
+.combat-counter { display: flex; align-items: baseline; gap: 5px; flex-shrink: 0; }
+.combat-number { display: inline-block; font-size: 38px; font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums; }
+.combat-counter-label { font-size: 11px; letter-spacing: .06em; }
+.combat-feedback[data-outcome="incorrect"], .combat-feedback[data-outcome="timeout"] { color: #ffd3cb; }
+.combat-feedback[data-outcome="correct"] .combat-headline { color: #fff0bc; }
+.combat-hit { animation: combat-impact 350ms cubic-bezier(.16,1,.3,1) both; }
+.combat-feedback[data-tier="1"] .combat-number { color: #ffe08a; }
+.combat-feedback[data-tier="2"] .combat-number { color: #ffc25c; text-shadow: 0 0 10px #ff9a3c80; }
+.combat-feedback[data-tier="3"] .combat-number { color: #ff9a5c; text-shadow: 0 0 14px #ff5a3cA0; }
+.combat-feedback[data-tier="4"] .combat-number { color: #fff8df; text-shadow: 0 0 16px #ff5a3c, 0 0 4px #ffe08a; }
+.combat-burst { position: fixed; inset: 0; z-index: 60; width: 100vw; height: 100vh; pointer-events: none; }
+.combat-track { position: absolute; bottom: 0; height: 3px; width: 100%; background: #ffffff12; }
+.combat-track span { display: block; height: 100%; background: #e8b84a; transition: width 220ms ease-out; }
+.combat-strike { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.combat-slash {
+  position: absolute;
+  left: -8%; top: 46%; width: 116%; height: 7px;
+  background: linear-gradient(90deg, transparent, #e8b84a 30%, #fff8df 60%, transparent);
+  clip-path: polygon(0 50%, 88% 0, 100% 50%, 12% 100%);
+  transform-origin: 50% 50%;
+  animation: combat-slash 420ms cubic-bezier(.16,1,.3,1) both;
+}
+.combat-slash-cross { --cut-angle: 13deg; animation-delay: 45ms; }
+.combat-spark {
+  position: absolute; left: 64%; top: 48%; width: 5px; height: 2px;
+  background: #f6da8f; border-radius: 100%;
+  animation: combat-spark 400ms ease-out both;
+}
+@keyframes combat-slash {
+  0% { transform: rotate(var(--cut-angle, -12deg)) scaleX(0); opacity: 0; }
+  20% { transform: rotate(var(--cut-angle, -12deg)) scaleX(1); opacity: .85; }
+  100% { transform: rotate(var(--cut-angle, -12deg)) scaleX(1.12); opacity: 0; }
+}
+@keyframes combat-impact {
+  0% { transform: translateY(5px) scale(.86); }
+  45% { transform: translateY(0) scale(1.06); }
+  100% { transform: translateY(0) scale(1); }
+}
+@keyframes combat-spark {
+  0% { transform: rotate(var(--angle)) translateX(0); opacity: 0; }
+  20% { opacity: .9; }
+  100% { transform: rotate(var(--angle)) translateX(85px); opacity: 0; }
+}
+.combo-result { border-radius: 16px; padding: 18px; background: #24090d; color: #f6da8f; }
+.combo-medals { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 16px; }
+.combo-medal { display: flex; flex-direction: column; align-items: center; gap: 5px; text-align: center; color: #d7c0ba; }
+.combo-seal { display: grid; place-items: center; width: 44px; height: 44px; font-size: 25px; background: #ffffff0d; border-radius: 12px; }
+.combo-medal[data-earned="true"] { color: #f6da8f; animation: combat-impact 420ms both; }
+.combo-medal[data-earned="true"] .combo-seal { background: #e8b84a; color: #33080c; box-shadow: 0 4px 18px #e8b84a25; }
+[data-reduced="true"] .combat-hit, [data-reduced="true"] .combo-medal { animation: none; }
+[data-reduced="true"] .combat-track span { transition: none; }
+@media (prefers-reduced-motion: reduce) {
+  .combat-hit, .combat-slash, .combat-spark, .combo-medal[data-earned="true"] { animation: none; }
+  .combat-strike { display: none; }
+  .combat-track span { transition: none; }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  .combat-feedback { min-height: 52px; }
+  .combat-feedback-content { min-height: 49px; padding: 5px 14px; }
+  .combat-headline { font-size: 16px; }
+  .combat-caption { margin-top: 2px; font-size: 11px; }
+  .combat-number { font-size: 28px; }
 }

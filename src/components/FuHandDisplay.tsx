@@ -30,8 +30,8 @@ export function MentsuGroup({
       <span
         className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${
           isWaitGroup
-            ? "bg-yellow-500/20 text-yellow-300"
-            : "bg-white/10 text-gray-300"
+            ? "bg-gold-400/20 text-gold-300"
+            : "bg-black/25 text-gray-300"
         }`}
       >
         {sets[mentsu.kind][locale]}
@@ -68,7 +68,7 @@ export function PairGroup({
         className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${
           pairFu > 0
             ? "bg-blue-500/20 text-blue-300"
-            : "bg-white/10 text-gray-300"
+            : "bg-black/25 text-gray-300"
         }`}
       >
         {t("雀頭")}{pairReason ? ` (${pairLabel(pair, pairFu, pairReason, locale)})` : ""}
@@ -102,17 +102,17 @@ export function FuContextTags({ problem }: { problem: FuProblem }) {
   const { locale, t } = useI18n();
   return (
     <div className="flex flex-wrap gap-2 text-xs">
-      <span className="bg-white/10 text-white px-2 py-1 rounded-full font-bold">
+      <span className="bg-black/25 text-white px-2 py-1 rounded-full font-bold">
         {problem.winType === "tsumo" ? t("ツモ和了") : t("ロン和了")}
       </span>
-      <span className="bg-white/10 text-white px-2 py-1 rounded-full font-bold">
+      <span className="bg-black/25 text-white px-2 py-1 rounded-full font-bold">
         {problem.isMenzen ? t("面前") : t("鳴きあり")}
       </span>
-      <span className="bg-yellow-500/20 text-yellow-300 px-2 py-1 rounded-full font-bold">
+      <span className="bg-gold-400/20 text-gold-300 px-2 py-1 rounded-full font-bold">
         {t("待ち:")}{waits[problem.waitType][locale]}
       </span>
       {showWindContext && (
-        <span className="bg-white/10 text-white px-2 py-1 rounded-full font-bold">
+        <span className="bg-black/25 text-white px-2 py-1 rounded-full font-bold">
           {t("場風:")}{windLabel(problem.roundWind, locale)} / {t("自風:")}{windLabel(problem.seatWind, locale)}
         </span>
       )}
@@ -128,11 +128,11 @@ export function FuBreakdown({ result }: { result: FuResult }) {
       {result.items.map((item, i) => (
         <div key={i} className="flex justify-between text-sm text-gray-300">
           <span>{fuItemLabel(item, locale)}</span>
-          <span className="text-yellow-300 font-bold">+{item.fu}{t("符")}</span>
+          <span className="text-gold-300 font-bold">+{item.fu}{t("符")}</span>
         </div>
       ))}
-      <div className="border-t border-white/10 mt-2 pt-2 flex justify-between text-sm">
-        <span className="text-gray-400">
+      <div className="border-t border-gold-400/20 mt-2 pt-2 flex justify-between text-sm">
+        <span className="text-red-100/75">
           {t("fuTotal", {fu: result.rawTotal})}
           {result.isPinfuTsumo && t("（平和ツモは20符固定）")}
           {result.isKuipinfuRon && t("（喰い平和ロンは30符固定）")}

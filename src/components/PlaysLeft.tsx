@@ -22,7 +22,7 @@ export default function PlaysLeft() {
   const isEmpty = remaining <= 0;
   return (
     <p
-      className={`mt-3 text-xs ${isEmpty ? "text-red-400" : "text-gray-400"}`}
+      className={`mt-3 text-xs ${isEmpty ? "text-red-300" : "text-red-100/75"}`}
     >
       {isEmpty
         ? t("本日のプレイ回数を使い切りました（明日0時に回復）")

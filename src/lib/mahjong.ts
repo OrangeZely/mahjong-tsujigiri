@@ -20,6 +20,14 @@ export function tileKey(suit: Suit, num: number): string {
 }
 
 export function tileLabel(tile: Tile, locale: Locale = "ja"): string {
+  if (locale === "zh-Hant") {
+    if (tile.suit === "z") return ["", "東", "南", "西", "北", "白", "發", "中"][tile.num];
+    return `${tile.isRed ? "赤" : ""}${tile.num}${ { m: "萬", p: "筒", s: "索" }[tile.suit] }`;
+  }
+  if (locale === "ko") {
+    if (tile.suit === "z") return ["", "동", "남", "서", "북", "백", "발", "중"][tile.num];
+    return `${tile.isRed ? "적" : ""}${tile.num}${ { m: "만", p: "통", s: "삭" }[tile.suit] }`;
+  }
   if (locale === "en") {
     if (tile.suit === "z") return ["", "East", "South", "West", "North", "White Dragon", "Green Dragon", "Red Dragon"][tile.num];
     return `${tile.isRed ? "Red " : ""}${tile.num} ${ { m: "Characters", p: "Circles", s: "Bamboo" }[tile.suit] }`;

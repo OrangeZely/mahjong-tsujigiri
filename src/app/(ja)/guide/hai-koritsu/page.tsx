@@ -10,16 +10,16 @@ export const metadata: Metadata = {
 
 export default function HaiKoritsuPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-green-950 p-4">
+    <main className="min-h-screen p-4">
       <div className="max-w-2xl mx-auto py-8">
-        <p className="text-gray-500 text-sm mb-2">
+        <p className="text-red-100/70 text-sm mb-2">
           <Link href="/guide" className="hover:text-gray-300 underline">
             何切るガイド
           </Link>
           {" › 牌効率の基礎"}
         </p>
         <h1 className="text-3xl font-black text-white mb-2">牌効率の基礎</h1>
-        <p className="text-gray-400 text-sm mb-8">
+        <p className="text-red-100/75 text-sm mb-8">
           シャンテン数と受け入れ枚数がわかれば、何切るの8割は解ける
         </p>
 
@@ -29,9 +29,9 @@ export default function HaiKoritsuPage() {
               牌効率とは何か
             </h2>
             <p>
-              牌効率とは、<strong className="text-yellow-300">できるだけ早く和了形に近づくための打ち方</strong>のことです。
+              牌効率とは、<strong className="text-gold-300">できるだけ早く和了形に近づくための打ち方</strong>のことです。
               麻雀は同じ手牌でも切る牌によって和了率が大きく変わります。
-              牌効率は「どの選択が最も和了に近いか」を、感覚ではなく<strong className="text-yellow-300">枚数という数字</strong>で判断するための道具です。
+              牌効率は「どの選択が最も和了に近いか」を、感覚ではなく<strong className="text-gold-300">枚数という数字</strong>で判断するための道具です。
             </p>
           </section>
 
@@ -40,7 +40,7 @@ export default function HaiKoritsuPage() {
               シャンテン数 — ゴールまでの距離
             </h2>
             <p className="mb-3">
-              シャンテン数は<strong className="text-yellow-300">テンパイまであと何回の入れ替えが必要か</strong>を表します。
+              シャンテン数は<strong className="text-gold-300">テンパイまであと何回の入れ替えが必要か</strong>を表します。
             </p>
             <ul className="list-disc pl-6 space-y-1 mb-3">
               <li>和了形＝<strong className="text-white">-1シャンテン</strong>（和了）</li>
@@ -60,13 +60,13 @@ export default function HaiKoritsuPage() {
             </h2>
             <p className="mb-4">
               シャンテン数が同じ選択肢が並んだら、次は
-              <strong className="text-yellow-300">手が進む牌が何種類・何枚あるか</strong>で比べます。
+              <strong className="text-gold-300">手が進む牌が何種類・何枚あるか</strong>で比べます。
               代表的な待ちの形と枚数は必ず覚えてください。
             </p>
 
             <div className="overflow-x-auto">
-              <table className="w-full text-sm border border-white/10 rounded-lg overflow-hidden">
-                <thead className="bg-white/10">
+              <table className="w-full text-sm border border-gold-400/20 rounded-lg overflow-hidden">
+                <thead className="bg-black/25">
                   <tr>
                     <th className="text-left p-2 text-white">形</th>
                     <th className="text-left p-2 text-white">例</th>
@@ -76,7 +76,7 @@ export default function HaiKoritsuPage() {
                 </thead>
                 <tbody className="divide-y divide-white/10">
                   <tr>
-                    <td className="p-2 font-bold text-yellow-300">両面</td>
+                    <td className="p-2 font-bold text-gold-300">両面</td>
                     <td className="p-2">3・4</td>
                     <td className="p-2">2と5</td>
                     <td className="p-2 font-bold">8枚</td>
@@ -110,7 +110,7 @@ export default function HaiKoritsuPage() {
             </div>
 
             <p className="mt-4">
-              両面が<strong className="text-yellow-300">8枚と圧倒的に広い</strong>ことが一目でわかります。
+              両面が<strong className="text-gold-300">8枚と圧倒的に広い</strong>ことが一目でわかります。
               「迷ったら両面を残す」が基本になるのはこのためです。
               逆に辺張・嵌張は同じ4枚なので、打点や安全度で選んで構いません。
             </p>
@@ -122,7 +122,7 @@ export default function HaiKoritsuPage() {
             </h2>
             <p className="mb-3">
               和了形には面子4つと雀頭1つ、つまり
-              <strong className="text-yellow-300">合計5つのブロック</strong>が必要です。
+              <strong className="text-gold-300">合計5つのブロック</strong>が必要です。
               手牌を見たら、まず「ブロックがいくつあるか」を数えましょう。
             </p>
             <ul className="list-disc pl-6 space-y-2">
@@ -147,15 +147,15 @@ export default function HaiKoritsuPage() {
             </h2>
             <p className="mb-3">
               どこにも繋がっていない1枚（孤立牌）を切るときは、
-              <strong className="text-yellow-300">将来ブロックになりにくいものから</strong>切ります。
+              <strong className="text-gold-300">将来ブロックになりにくいものから</strong>切ります。
             </p>
-            <div className="bg-white/5 border border-white/10 rounded-xl p-4">
+            <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
               <p className="font-bold text-white mb-2">切る順番（弱い順）</p>
               <p className="text-sm">
-                役に関係ない字牌 → <span className="text-gray-400">1・9</span> →{" "}
+                役に関係ない字牌 → <span className="text-red-100/75">1・9</span> →{" "}
                 <span className="text-gray-300">2・8</span> →{" "}
-                <span className="text-yellow-300">3・7</span> →{" "}
-                <span className="text-yellow-300 font-bold">4・5・6</span>
+                <span className="text-gold-300">3・7</span> →{" "}
+                <span className="text-gold-300 font-bold">4・5・6</span>
               </p>
             </div>
             <p className="mt-3 text-sm">
@@ -176,7 +176,7 @@ export default function HaiKoritsuPage() {
             </p>
           </section>
 
-          <section className="bg-white/5 border-2 border-yellow-500/50 rounded-2xl p-5 text-center">
+          <section className="bg-black/20 border-2 border-gold-400/50 rounded-2xl p-5 text-center">
             <h2 className="text-xl font-bold text-white mb-2">
               覚えたての知識を試す
             </h2>
@@ -185,7 +185,7 @@ export default function HaiKoritsuPage() {
             </p>
             <Link
               href="/"
-              className="inline-block bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black px-8 py-3 rounded-xl transition-colors"
+              className="inline-block bg-gold-400 hover:bg-gold-300 text-gray-900 font-black px-8 py-3 rounded-xl transition-colors"
             >
               何切るを解いてみる ⚔️
             </Link>
@@ -194,13 +194,13 @@ export default function HaiKoritsuPage() {
           <div className="pt-4 flex gap-4">
             <Link
               href="/guide"
-              className="text-gray-500 hover:text-gray-300 text-sm underline transition-colors"
+              className="text-red-100/70 hover:text-gray-300 text-sm underline transition-colors"
             >
               ガイド一覧
             </Link>
             <Link
               href="/guide/glossary"
-              className="text-gray-500 hover:text-gray-300 text-sm underline transition-colors"
+              className="text-red-100/70 hover:text-gray-300 text-sm underline transition-colors"
             >
               用語集で確認する
             </Link>

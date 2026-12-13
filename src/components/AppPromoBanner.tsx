@@ -30,7 +30,7 @@ export default function AppPromoBanner() {
       rel="noopener noreferrer"
       whileHover={{ scale: 1.02 }}
       whileTap={{ scale: 0.98 }}
-      className="mt-6 flex items-center gap-3 bg-white/10 border-2 border-yellow-500/60 rounded-2xl px-4 py-3 hover:bg-yellow-500/15 transition-colors"
+      className="mt-6 flex items-center gap-3 bg-black/25 border-2 border-gold-400/60 rounded-2xl px-4 py-3 hover:bg-gold-400/15 transition-colors"
     >
       <span className="text-3xl shrink-0">📱</span>
       <span className="text-left">
@@ -38,7 +38,7 @@ export default function AppPromoBanner() {
         <span className="block text-gray-300 text-xs mt-0.5">
           {t("サクサク動作・段位や履歴もそのまま。App Storeで無料配信中")}</span>
       </span>
-      <span className="ml-auto text-yellow-300 font-bold shrink-0">{t("入手 ›")}</span>
+      <span className="ml-auto text-gold-300 font-bold shrink-0">{t("入手 ›")}</span>
     </motion.a>
   );
 }

@@ -7,10 +7,10 @@ export const metadata = {
 
 export default function PrivacyPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-gray-800 p-4">
+    <main className="min-h-screen p-4">
       <div className="max-w-2xl mx-auto py-8">
         <h1 className="text-3xl font-black text-white mb-2">プライバシーポリシー</h1>
-        <p className="text-gray-400 text-sm mb-8">最終更新日: 2026年9月29日</p>
+        <p className="text-red-100/75 text-sm mb-8">最終更新日: 2026年10月27日</p>
 
         <div className="space-y-6 text-gray-200 leading-relaxed">
           <section>
@@ -39,6 +39,12 @@ export default function PrivacyPage() {
                 プレイヤー名や広告識別子は含みません。
               </li>
               <li>
+                <span className="font-bold">ログインに関する情報（GoogleまたはAppleでログインした場合のみ）</span>：
+                Googleでログインした場合は、Googleが発行する利用者ID、メールアドレス、Googleアカウントの表示名およびプロフィール画像のURLを受け取ります。
+                Appleでサインインした場合は、Appleが発行する利用者IDと、利用者が共有を選んだメールアドレス（Appleの非公開アドレスの場合があります）および名前を受け取ります。
+                あわせて、プレイ履歴（解いた問題と回答を含みます）・最高スコア・修了したレッスン・プレイヤー名をアカウントに保存します。
+              </li>
+              <li>
                 <span className="font-bold">購入に関する情報</span>：
                 購入履歴、サブスクリプションの状態および購入状態を管理するためのアプリ内ユーザーIDを取り扱います。
               </li>
@@ -50,6 +56,7 @@ export default function PrivacyPage() {
             </ul>
             <p className="mt-2">
               本アプリは、氏名・住所・電話番号・メールアドレス・正確な位置情報の入力を求めません。
+              GoogleまたはAppleでログインした場合のみ、上記のとおりメールアドレス等を受け取ります。
             </p>
           </section>
 
@@ -57,6 +64,8 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-bold text-white mb-2">2. 情報の利用目的</h2>
             <ul className="list-disc pl-6 space-y-1">
               <li>ランキング機能の提供（スコアの表示・順位の算出）</li>
+              <li>ログインした利用者の記録を端末間で引き継ぐこと、およびランキングのプレイヤー名をその利用者専用にすること（なりすましの防止）</li>
+              <li>アプリで購入したプレミアムを、同じアカウントでログインした端末（Web版を含む）でも使えるようにすること</li>
               <li>購入、サブスクリプションおよび購入の復元の管理</li>
               <li>広告の配信、効果測定および不正利用の防止</li>
               <li>不具合の調査、パフォーマンスの把握およびアプリ品質の改善</li>
@@ -67,7 +76,8 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-bold text-white mb-2">3. 端末内に保存される情報</h2>
             <p>
-              プレイ履歴（解いた問題と解答の記録）・過去最高スコアなどのデータは利用者の端末内にのみ保存され、外部サーバーには送信されません。
+              プレイ履歴（解いた問題と解答の記録）・過去最高スコアなどのデータは利用者の端末内に保存され、
+              ログインしていない場合は外部サーバーには送信されません。Googleログインを利用している場合のみ、端末間で引き継ぐためにアカウントにも保存します。
               なお、第1項の「プレイの利用状況」は、問題の内容や解答の記録を含まない集計用の情報として別に送信します。
               これらのデータはアプリ内の「プレイ履歴」画面からいつでも削除できます。
             </p>
@@ -86,7 +96,7 @@ export default function PrivacyPage() {
                 href="https://policies.google.com/technologies/ads?hl=ja"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-yellow-400 underline"
+                className="text-gold-400 underline"
               >
                 Google 広告に関するポリシー
               </a>
@@ -98,8 +108,10 @@ export default function PrivacyPage() {
             <h2 className="text-xl font-bold text-white mb-2">5. 第三者サービス</h2>
             <p className="mb-2">本アプリは、以下の第三者サービスを利用しています。</p>
             <ul className="list-disc pl-6 space-y-1">
-              <li>Supabase：ランキングデータおよびプレイの利用状況の保存</li>
-              <li>RevenueCatおよびApple App Store・Google Play：購入、サブスクリプション、購入の復元の管理</li>
+              <li>Supabase：ランキングデータおよびプレイの利用状況の保存、ログイン（Supabase Auth）とアカウントに紐づく記録の保存</li>
+              <li>Google：Googleアカウントによるログイン</li>
+              <li>Apple：Appleでサインイン（iOSアプリのみ）</li>
+              <li>RevenueCatおよびApple App Store・Google Play：購入、サブスクリプション、購入の復元の管理（ログインした場合は、アカウントの利用者IDを購入情報に紐づけます）</li>
               <li>Google AdMob：広告の配信、効果測定および不正利用の防止</li>
             </ul>
             <p className="mt-2">
@@ -118,7 +130,9 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-bold text-white mb-2">7. データの削除</h2>
             <p>
-              ランキングに登録したデータの削除を希望される場合は、下記の連絡先までお問い合わせください。
+              GoogleまたはAppleでログインしている場合は、アカウント画面の「アカウントを削除」から、
+              アカウント・アカウントに保存した記録・そのアカウントで登録したランキングのスコアをいつでも削除できます。
+              ログインせずにランキングに登録したデータの削除を希望される場合は、下記の連絡先までお問い合わせください。
               登録されたプレイヤー名を確認のうえ、速やかに削除いたします。
             </p>
           </section>
@@ -136,7 +150,7 @@ export default function PrivacyPage() {
             <p>
               本ポリシーに関するお問い合わせは、以下までお願いいたします。
             </p>
-            <p className="mt-2 font-mono text-sm bg-white/5 rounded-lg px-4 py-2 inline-block">
+            <p className="mt-2 font-mono text-sm bg-black/20 rounded-lg px-4 py-2 inline-block">
               mahjong.tsujigiri@gmail.com
             </p>
           </section>
@@ -145,7 +159,7 @@ export default function PrivacyPage() {
         <div className="mt-10 text-center">
           <Link
             href="/"
-            className="inline-block bg-yellow-400 text-gray-900 font-black px-8 py-3 rounded-xl hover:bg-yellow-300 transition-colors"
+            className="inline-block bg-gold-400 text-gray-900 font-black px-8 py-3 rounded-xl hover:bg-gold-300 transition-colors"
           >
             トップへ戻る
           </Link>

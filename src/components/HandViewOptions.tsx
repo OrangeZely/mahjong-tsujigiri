@@ -12,22 +12,22 @@ export default function HandViewOptions() {
   return (
     <div className="hidden max-sm:portrait:flex flex-col gap-2 max-w-xs mx-auto mb-5 text-left">
       {!hintDismissed && (
-        <div className="flex items-start gap-3 bg-sky-950/60 border border-sky-500/50 rounded-xl px-3 py-2.5">
+        <div className="flex items-start gap-3 bg-black/25 border border-gold-400/40 rounded-xl px-3 py-2.5">
           <span className="text-2xl leading-none mt-0.5" aria-hidden>📱</span>
           <div className="flex-1 text-sm">
-            <p className="text-sky-100 font-bold">{t("横向きで牌が約2倍の大きさに")}</p>
-            <p className="text-sky-300/80 text-xs mt-0.5">{t("画面の向きのロックはオフに")}</p>
+            <p className="text-white font-bold">{t("横向きで牌が約2倍の大きさに")}</p>
+            <p className="text-red-100/75 text-xs mt-0.5">{t("画面の向きのロックはオフに")}</p>
           </div>
           <button
             onClick={dismissHint}
             aria-label={t("閉じる")}
-            className="text-sky-300/70 hover:text-white text-lg leading-none px-1"
+            className="text-red-100/70 hover:text-white text-lg leading-none px-1"
           >
             ×
           </button>
         </div>
       )}
-      <label className="flex items-center gap-2 cursor-pointer select-none bg-white/5 border border-white/10 rounded-xl px-3 py-2.5">
+      <label className="flex items-center gap-2 cursor-pointer select-none bg-black/20 border border-gold-400/20 rounded-xl px-3 py-2.5">
         <input
           type="checkbox"
           checked={twoRows}

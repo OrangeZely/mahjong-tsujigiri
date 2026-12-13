@@ -16,7 +16,7 @@ export default function PremiumPage() {
   const router = useRouter();
 
   return (
-    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-green-950 p-4">
+    <main className="min-h-screen p-4">
       <motion.div
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
@@ -24,26 +24,26 @@ export default function PremiumPage() {
       >
         <h1 className="text-3xl font-black text-white text-center mb-2">
           {t("プレミアム")}</h1>
-        <p className="text-gray-400 text-sm text-center mb-6">
+        <p className="text-red-100/75 text-sm text-center mb-6">
           {t("もっと解きたい人のためのプラン")}</p>
 
-        <div className="bg-white/5 border border-white/10 rounded-2xl p-5 mb-2">
+        <div className="bg-black/20 border border-gold-400/20 rounded-2xl p-5 mb-2">
           <h2 className="text-white font-bold mb-3">{t("プレミアムでできること")}</h2>
           <ul className="space-y-2 text-sm text-gray-200">
             <li className="flex gap-2">
-              <span className="text-yellow-300 shrink-0">✓</span>
+              <span className="text-gold-300 shrink-0">✓</span>
               <span>
                 <span className="font-bold text-white">{t("プレイ回数が無制限")}</span>
                 {t("freeLimit", {limit: DAILY_FREE_PLAYS})}</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-yellow-300 shrink-0">✓</span>
+              <span className="text-gold-300 shrink-0">✓</span>
               <span>
                 <span className="font-bold text-white">{t("広告が非表示")}</span>
                 {t("になり、テンポよく解けます")}</span>
             </li>
             <li className="flex gap-2">
-              <span className="text-yellow-300 shrink-0">✓</span>
+              <span className="text-gold-300 shrink-0">✓</span>
               <span>
                 <span className="font-bold text-white">{t("毎月あたらしい問題")}</span>
                 {t("が追加されます")}</span>
@@ -59,7 +59,7 @@ export default function PremiumPage() {
         <div className="mt-8 text-center">
           <button
             onClick={() => router.push("/")}
-            className="text-gray-500 hover:text-gray-300 text-sm underline transition-colors"
+            className="text-red-100/70 hover:text-gray-300 text-sm underline transition-colors"
           >
             {t("トップに戻る")}</button>
         </div>

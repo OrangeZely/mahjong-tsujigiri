@@ -10,16 +10,16 @@ export const metadata: Metadata = {
 
 export default function ChinitsuPage() {
   return (
-    <main className="min-h-screen bg-gradient-to-b from-gray-900 to-green-950 p-4">
+    <main className="min-h-screen p-4">
       <div className="max-w-2xl mx-auto py-8">
-        <p className="text-gray-500 text-sm mb-2">
+        <p className="text-red-100/70 text-sm mb-2">
           <Link href="/guide" className="hover:text-gray-300 underline">
             何切るガイド
           </Link>
           {" › 清一色の攻略"}
         </p>
         <h1 className="text-3xl font-black text-white mb-2">清一色の攻略</h1>
-        <p className="text-gray-400 text-sm mb-8">
+        <p className="text-red-100/75 text-sm mb-8">
           苦手な人が多い分、できるようになると大きな武器になります
         </p>
 
@@ -30,7 +30,7 @@ export default function ChinitsuPage() {
             </h2>
             <p className="mb-3">
               清一色は、萬子・筒子・索子のうち
-              <strong className="text-yellow-300">1種類の数牌だけで手牌を揃える</strong>役です。
+              <strong className="text-gold-300">1種類の数牌だけで手牌を揃える</strong>役です。
               字牌も使えません。翻数は<strong className="text-white">門前で6翻、鳴くと5翻</strong>と非常に高く、
               満貫以上がほぼ確定する主力級の役です。
             </p>
@@ -47,7 +47,7 @@ export default function ChinitsuPage() {
             <p className="mb-3">
               普通の手牌は種類が分かれているため、面子の切れ目が自然に見えます。
               ところが清一色は同じ種類の牌が10枚以上並ぶため、
-              <strong className="text-yellow-300">どこで区切るかの候補が一気に増えます</strong>。
+              <strong className="text-gold-300">どこで区切るかの候補が一気に増えます</strong>。
             </p>
             <p>
               結果として「待ちが5種類あるのに3種類しか見えていない」という見落としが起こります。
@@ -62,17 +62,17 @@ export default function ChinitsuPage() {
             </h2>
             <p className="mb-3">
               多面待ちを見抜くコツは、思いつきで区切らず
-              <strong className="text-yellow-300">必ず端から機械的に処理する</strong>ことです。
+              <strong className="text-gold-300">必ず端から機械的に処理する</strong>ことです。
             </p>
             <div className="space-y-3">
-              <div className="bg-white/5 border border-white/10 rounded-xl p-4">
+              <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
                 <h3 className="font-bold text-white mb-1">1. 数字を並べて書く</h3>
                 <p className="text-sm">
                   頭の中で「1が3枚、2が1枚…」と数字の並びに変換します。
                   牌の絵柄で考えるより圧倒的に速くなります。
                 </p>
               </div>
-              <div className="bg-white/5 border border-white/10 rounded-xl p-4">
+              <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
                 <h3 className="font-bold text-white mb-1">
                   2. 左端から3枚ずつ面子を取る
                 </h3>
@@ -81,7 +81,7 @@ export default function ChinitsuPage() {
                   迷ったら両方のパターンを試すのが確実です。
                 </p>
               </div>
-              <div className="bg-white/5 border border-white/10 rounded-xl p-4">
+              <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
                 <h3 className="font-bold text-white mb-1">
                   3. 雀頭の候補をずらして試す
                 </h3>
@@ -99,8 +99,8 @@ export default function ChinitsuPage() {
             </h2>
 
             <div className="space-y-4">
-              <div className="bg-white/5 border border-white/10 rounded-xl p-4">
-                <h3 className="font-bold text-yellow-300 mb-1">
+              <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
+                <h3 className="font-bold text-gold-300 mb-1">
                   2345678 — 三面待ちの基本
                 </h3>
                 <p className="text-sm">
@@ -110,8 +110,8 @@ export default function ChinitsuPage() {
                 </p>
               </div>
 
-              <div className="bg-white/5 border border-white/10 rounded-xl p-4">
-                <h3 className="font-bold text-yellow-300 mb-1">
+              <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
+                <h3 className="font-bold text-gold-300 mb-1">
                   1112345678999 — 九蓮宝燈
                 </h3>
                 <p className="text-sm">
@@ -121,8 +121,8 @@ export default function ChinitsuPage() {
                 </p>
               </div>
 
-              <div className="bg-white/5 border border-white/10 rounded-xl p-4">
-                <h3 className="font-bold text-yellow-300 mb-1">
+              <div className="bg-black/20 border border-gold-400/20 rounded-xl p-4">
+                <h3 className="font-bold text-gold-300 mb-1">
                   刻子が混ざる形に注意
                 </h3>
                 <p className="text-sm">
@@ -160,12 +160,12 @@ export default function ChinitsuPage() {
             </h2>
             <p>
               清一色の多面待ちは、理屈を知っていても
-              <strong className="text-yellow-300">見た瞬間に分かるまで反復しないと実戦で使えません</strong>。
+              <strong className="text-gold-300">見た瞬間に分かるまで反復しないと実戦で使えません</strong>。
               時間制限のある状態で繰り返し解くのが、最も効率のよい練習になります。
             </p>
           </section>
 
-          <section className="bg-white/5 border-2 border-red-500/50 rounded-2xl p-5 text-center">
+          <section className="bg-black/20 border-2 border-red-300/70 rounded-2xl p-5 text-center">
             <h2 className="text-xl font-bold text-white mb-2">
               清一色モードで特訓する
             </h2>
@@ -174,7 +174,7 @@ export default function ChinitsuPage() {
             </p>
             <Link
               href="/"
-              className="inline-block bg-yellow-400 hover:bg-yellow-300 text-gray-900 font-black px-8 py-3 rounded-xl transition-colors"
+              className="inline-block bg-gold-400 hover:bg-gold-300 text-gray-900 font-black px-8 py-3 rounded-xl transition-colors"
             >
               清一色モードに挑戦 ⚔️
             </Link>
@@ -183,13 +183,13 @@ export default function ChinitsuPage() {
           <div className="pt-4 flex gap-4">
             <Link
               href="/guide"
-              className="text-gray-500 hover:text-gray-300 text-sm underline transition-colors"
+              className="text-red-100/70 hover:text-gray-300 text-sm underline transition-colors"
             >
               ガイド一覧
             </Link>
             <Link
               href="/guide/hai-koritsu"
-              className="text-gray-500 hover:text-gray-300 text-sm underline transition-colors"
+              className="text-red-100/70 hover:text-gray-300 text-sm underline transition-colors"
             >
               牌効率の基礎
             </Link>

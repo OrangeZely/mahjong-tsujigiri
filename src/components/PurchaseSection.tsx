@@ -72,12 +72,12 @@ export default function PurchaseSection() {
         <>
           <h2 className="text-center text-white font-bold mb-1">
             {t("プレミアムで制限解除")}</h2>
-          <p className="text-center text-xs text-gray-400 mb-3">
+          <p className="text-center text-xs text-red-100/75 mb-3">
             {t("プレイ無制限・広告なし・毎月新しい問題が追加されます")}<br />
             {t("freeLimit", {limit: DAILY_FREE_PLAYS})}</p>
 
           {/* App Store ガイドライン 3.1.2 で必須の開示事項（Androidでも同内容をプラットフォームに合わせて表示） */}
-          <p className="text-[11px] text-gray-500 leading-relaxed mb-3">
+          <p className="text-[11px] text-red-100/70 leading-relaxed mb-3">
             {t("プレミアムは自動更新される定期購読です。年額プランは1年ごと、月額プランは1ヶ月ごとに、 上記の内容をご利用いただけます。期間終了の24時間前までに解約されない限り自動更新され、 更新料金は")}{isAndroid ? t("Google Playの支払い方法") : "Apple ID"}{t("に請求されます。 解約は")}{isAndroid
               ? t("Google Playストアアプリの「お支払いと定期購入」")
               : t("iOSの「設定」→「サブスクリプション」")}{t("から いつでも行えます。")}</p>
@@ -88,7 +88,7 @@ export default function PurchaseSection() {
                 whileTap={{ scale: 0.98 }}
                 onClick={() => handle("annual")}
                 disabled={purchasing !== null}
-                className="w-full bg-yellow-500/15 border-2 border-yellow-500 text-white font-bold py-3 rounded-xl hover:bg-yellow-500/25 transition-colors disabled:opacity-50"
+                className="w-full bg-gold-400/15 border-2 border-yellow-500 text-white font-bold py-3 rounded-xl hover:bg-gold-400/25 transition-colors disabled:opacity-50"
               >
                 {purchasing === "annual"
                   ? t("処理中…")
@@ -101,7 +101,7 @@ export default function PurchaseSection() {
                 whileTap={{ scale: 0.98 }}
                 onClick={() => handle("monthly")}
                 disabled={purchasing !== null}
-                className="w-full bg-white/10 border-2 border-white/30 text-white font-bold py-3 rounded-xl hover:bg-white/20 transition-colors disabled:opacity-50"
+                className="w-full bg-black/25 border-2 border-white/30 text-white font-bold py-3 rounded-xl hover:bg-black/35 transition-colors disabled:opacity-50"
               >
                 {purchasing === "monthly"
                   ? t("処理中…")
@@ -115,15 +115,15 @@ export default function PurchaseSection() {
           {!hasAnyPrice && (
             <div className="text-center mt-1">
               {pricesLoading ? (
-                <p className="text-xs text-gray-400">{t("購入プランを読み込み中…")}</p>
+                <p className="text-xs text-red-100/75">{t("購入プランを読み込み中…")}</p>
               ) : (
                 <>
-                  <p className="text-xs text-gray-400 mb-2">
+                  <p className="text-xs text-red-100/75 mb-2">
                     {t("購入プランを読み込めませんでした。")}<br />
                     {t("通信環境をご確認のうえ、もう一度お試しください。")}</p>
                   <button
                     onClick={() => reloadPrices()}
-                    className="bg-white/10 border border-white/30 text-white text-sm px-6 py-2 rounded-xl hover:bg-white/20 transition-colors"
+                    className="bg-black/25 border border-white/30 text-white text-sm px-6 py-2 rounded-xl hover:bg-black/35 transition-colors"
                   >
                     {t("再読み込み")}</button>
                 </>
@@ -139,7 +139,7 @@ export default function PurchaseSection() {
           whileTap={{ scale: 0.98 }}
           onClick={() => handle("remove_ads")}
           disabled={purchasing !== null}
-          className="mt-3 w-full bg-white/5 border border-emerald-400/50 text-gray-200 text-sm py-2.5 rounded-xl hover:bg-emerald-400/15 transition-colors disabled:opacity-50"
+          className="mt-3 w-full bg-black/20 border border-emerald-400/50 text-gray-200 text-sm py-2.5 rounded-xl hover:bg-emerald-400/15 transition-colors disabled:opacity-50"
         >
           {purchasing === "remove_ads"
             ? t("処理中…")
@@ -150,7 +150,7 @@ export default function PurchaseSection() {
       <div className="mt-4 flex flex-wrap gap-x-4 gap-y-2 justify-center">
         <button
           onClick={handleRestore}
-          className="text-gray-500 hover:text-gray-300 text-xs underline transition-colors"
+          className="text-red-100/70 hover:text-gray-300 text-xs underline transition-colors"
         >
           {t("購入を復元")}</button>
         {/* App Store ガイドライン 3.1.2(c) が要求する EULA へのリンク（iOSのみ）。
@@ -161,24 +161,24 @@ export default function PurchaseSection() {
             href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-gray-500 hover:text-gray-300 text-xs underline transition-colors"
+            className="text-red-100/70 hover:text-gray-300 text-xs underline transition-colors"
           >
             {t("利用規約（EULA）")}</a>
         )}
         <Link
           href="/terms"
-          className="text-gray-500 hover:text-gray-300 text-xs underline transition-colors"
+          className="text-red-100/70 hover:text-gray-300 text-xs underline transition-colors"
         >
           {t("アプリ利用規約")}</Link>
         <Link
           href="/privacy"
-          className="text-gray-500 hover:text-gray-300 text-xs underline transition-colors"
+          className="text-red-100/70 hover:text-gray-300 text-xs underline transition-colors"
         >
           {t("プライバシーポリシー")}</Link>
       </div>
 
       {message && (
-        <p className="mt-2 text-center text-xs text-gray-400">{message}</p>
+        <p className="mt-2 text-center text-xs text-red-100/75">{message}</p>
       )}
     </div>
   );

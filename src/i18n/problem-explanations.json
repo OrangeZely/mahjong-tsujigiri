@@ -24,7 +24,9 @@
         "p8",
         "p9"
       ],
-      "en": "Discard 5p: wait on 4p, 7p, 8p, 9p (7 copies before accounting for other visible tiles).\nDiscard 8p: wait on 4p, 5p, 6p, 9p (7 copies before accounting for other visible tiles).\nDiscard 9p: wait on 3p, 6p, 7p (8 copies before accounting for other visible tiles).\nDiscard 4p: wait on 3p, 6p, 7p (8 copies before accounting for other visible tiles)."
+      "en": "Discard 5p: wait on 4p, 7p, 8p, 9p (7 copies before accounting for other visible tiles).\nDiscard 8p: wait on 4p, 5p, 6p, 9p (7 copies before accounting for other visible tiles).\nDiscard 9p: wait on 3p, 6p, 7p (8 copies before accounting for other visible tiles).\nDiscard 4p: wait on 3p, 6p, 7p (8 copies before accounting for other visible tiles).",
+      "zh-Hant": "打5筒：聽4、7、8、9筒（未扣除其他可見牌，最多7張）。\n打8筒：聽4、5、6、9筒（未扣除其他可見牌，最多7張）。\n打9筒：聽3、6、7筒（未扣除其他可見牌，最多8張）。\n打4筒：聽3、6、7筒（未扣除其他可見牌，最多8張）。",
+      "ko": "5통 버림: 4·7·8·9통 대기 (다른 보이는 패를 빼기 전 최대 7장).\n8통 버림: 4·5·6·9통 대기 (다른 보이는 패를 빼기 전 최대 7장).\n9통 버림: 3·6·7통 대기 (다른 보이는 패를 빼기 전 최대 8장).\n4통 버림: 3·6·7통 대기 (다른 보이는 패를 빼기 전 최대 8장)."
     },
     "06b88146-a44b-4835-91f3-9b984cd60305": {
       "source": "6切1237(11枚)\n2切369/5(9枚)",
@@ -48,7 +50,9 @@
         "s2",
         "s6"
       ],
-      "en": "Discard 6s: wait on 1s, 2s, 3s, 7s (11 copies before accounting for other visible tiles).\nDiscard 2s: wait on 3s, 5s, 6s, 9s (9 copies before accounting for other visible tiles)."
+      "en": "Discard 6s: wait on 1s, 2s, 3s, 7s (11 copies before accounting for other visible tiles).\nDiscard 2s: wait on 3s, 5s, 6s, 9s (9 copies before accounting for other visible tiles).",
+      "zh-Hant": "打6索：聽1、2、3、7索（未扣除其他可見牌，最多11張）。\n打2索：聽3、5、6、9索（未扣除其他可見牌，最多9張）。",
+      "ko": "6삭 버림: 1·2·3·7삭 대기 (다른 보이는 패를 빼기 전 최대 11장).\n2삭 버림: 3·5·6·9삭 대기 (다른 보이는 패를 빼기 전 최대 9장)."
     },
     "09e3d632-4686-4072-b696-2347de007173": {
       "source": "8切1234（11枚）",
@@ -71,7 +75,9 @@
       "discards": [
         "p8"
       ],
-      "en": "Discard 8p: wait on 1p, 2p, 3p, 4p (11 copies before accounting for other visible tiles)."
+      "en": "Discard 8p: wait on 1p, 2p, 3p, 4p (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打8筒：聽1、2、3、4筒（未扣除其他可見牌，最多11張）。",
+      "ko": "8통 버림: 1·2·3·4통 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "0d754d83-f980-46a9-bd91-474684ccd282": {
       "source": "3切147/69(16枚)",
@@ -94,7 +100,9 @@
       "discards": [
         "s3"
       ],
-      "en": "Discard 3s: wait on 1s, 4s, 6s, 7s, 9s (16 copies before accounting for other visible tiles)."
+      "en": "Discard 3s: wait on 1s, 4s, 6s, 7s, 9s (16 copies before accounting for other visible tiles).",
+      "zh-Hant": "打3索：聽1、4、6、7、9索（未扣除其他可見牌，最多16張）。",
+      "ko": "3삭 버림: 1·4·6·7·9삭 대기 (다른 보이는 패를 빼기 전 최대 16장)."
     },
     "165ebbc6-71aa-4424-bd95-c3cbea8af611": {
       "source": "7切23458(12枚)\n2切147/8(12枚)",
@@ -118,7 +126,9 @@
         "p2",
         "p7"
       ],
-      "en": "Discard 7p: wait on 2p, 3p, 4p, 5p, 8p (12 copies before accounting for other visible tiles).\nDiscard 2p: wait on 1p, 4p, 7p, 8p (12 copies before accounting for other visible tiles)."
+      "en": "Discard 7p: wait on 2p, 3p, 4p, 5p, 8p (12 copies before accounting for other visible tiles).\nDiscard 2p: wait on 1p, 4p, 7p, 8p (12 copies before accounting for other visible tiles).",
+      "zh-Hant": "打7筒：聽2、3、4、5、8筒（未扣除其他可見牌，最多12張）。\n打2筒：聽1、4、7、8筒（未扣除其他可見牌，最多12張）。",
+      "ko": "7통 버림: 2·3·4·5·8통 대기 (다른 보이는 패를 빼기 전 최대 12장).\n2통 버림: 1·4·7·8통 대기 (다른 보이는 패를 빼기 전 최대 12장)."
     },
     "16e74d21-1e90-4294-b65f-f9b29d8ed47c": {
       "source": "3切147/258(17枚)",
@@ -141,7 +151,9 @@
       "discards": [
         "p3"
       ],
-      "en": "Discard 3p: wait on 1p, 2p, 4p, 5p, 7p, 8p (17 copies before accounting for other visible tiles)."
+      "en": "Discard 3p: wait on 1p, 2p, 4p, 5p, 7p, 8p (17 copies before accounting for other visible tiles).",
+      "zh-Hant": "打3筒：聽1、2、4、5、7、8筒（未扣除其他可見牌，最多17張）。",
+      "ko": "3통 버림: 1·2·4·5·7·8통 대기 (다른 보이는 패를 빼기 전 최대 17장)."
     },
     "2102dbea-0b58-42ea-8d26-67f1e60256f8": {
       "source": "2切147/8(12枚)",
@@ -164,7 +176,9 @@
       "discards": [
         "p2"
       ],
-      "en": "Discard 2p: wait on 1p, 4p, 7p, 8p (12 copies before accounting for other visible tiles)."
+      "en": "Discard 2p: wait on 1p, 4p, 7p, 8p (12 copies before accounting for other visible tiles).",
+      "zh-Hant": "打2筒：聽1、4、7、8筒（未扣除其他可見牌，最多12張）。",
+      "ko": "2통 버림: 1·4·7·8통 대기 (다른 보이는 패를 빼기 전 최대 12장)."
     },
     "2237aa48-3d07-4df8-a98d-c82ad7f2f9e0": {
       "source": "4切258/7/9(13枚)\n7切23459(13枚)",
@@ -188,7 +202,9 @@
         "s4",
         "s7"
       ],
-      "en": "Discard 4s: wait on 2s, 5s, 7s, 8s, 9s (13 copies before accounting for other visible tiles).\nDiscard 7s: wait on 2s, 3s, 4s, 5s, 9s (13 copies before accounting for other visible tiles)."
+      "en": "Discard 4s: wait on 2s, 5s, 7s, 8s, 9s (13 copies before accounting for other visible tiles).\nDiscard 7s: wait on 2s, 3s, 4s, 5s, 9s (13 copies before accounting for other visible tiles).",
+      "zh-Hant": "打4索：聽2、5、7、8、9索（未扣除其他可見牌，最多13張）。\n打7索：聽2、3、4、5、9索（未扣除其他可見牌，最多13張）。",
+      "ko": "4삭 버림: 2·5·7·8·9삭 대기 (다른 보이는 패를 빼기 전 최대 13장).\n7삭 버림: 2·3·4·5·9삭 대기 (다른 보이는 패를 빼기 전 최대 13장)."
     },
     "2698d45c-c7a9-4e05-a59e-939b55fa8341": {
       "source": "1切147/369（17枚）　",
@@ -211,7 +227,9 @@
       "discards": [
         "p8"
       ],
-      "en": "Discard 8p: wait on 1p, 3p, 4p, 6p, 7p, 9p (17 copies before accounting for other visible tiles)."
+      "en": "Discard 8p: wait on 1p, 3p, 4p, 6p, 7p, 9p (17 copies before accounting for other visible tiles).",
+      "zh-Hant": "打8筒：聽1、3、4、6、7、9筒（未扣除其他可見牌，最多17張）。",
+      "ko": "8통 버림: 1·3·4·6·7·9통 대기 (다른 보이는 패를 빼기 전 최대 17장)."
     },
     "289b26b3-0753-475c-9b10-2edeebe97fe9": {
       "source": "5切14369(15枚)\n8切147/369(17枚)",
@@ -235,7 +253,9 @@
         "p5",
         "p8"
       ],
-      "en": "Discard 5p: wait on 1p, 3p, 4p, 6p, 9p (15 copies before accounting for other visible tiles).\nDiscard 8p: wait on 1p, 3p, 4p, 6p, 7p, 9p (17 copies before accounting for other visible tiles)."
+      "en": "Discard 5p: wait on 1p, 3p, 4p, 6p, 9p (15 copies before accounting for other visible tiles).\nDiscard 8p: wait on 1p, 3p, 4p, 6p, 7p, 9p (17 copies before accounting for other visible tiles).",
+      "zh-Hant": "打5筒：聽1、3、4、6、9筒（未扣除其他可見牌，最多15張）。\n打8筒：聽1、3、4、6、7、9筒（未扣除其他可見牌，最多17張）。",
+      "ko": "5통 버림: 1·3·4·6·9통 대기 (다른 보이는 패를 빼기 전 최대 15장).\n8통 버림: 1·3·4·6·7·9통 대기 (다른 보이는 패를 빼기 전 최대 17장)."
     },
     "28e4dd14-cb3c-44f4-9a08-a5cc08db3fd0": {
       "source": "2切4569(11枚)\n1切25/69(11枚）",
@@ -259,7 +279,9 @@
         "s1",
         "s2"
       ],
-      "en": "Discard 2s: wait on 4s, 5s, 6s, 9s (11 copies before accounting for other visible tiles).\nDiscard 1s: wait on 2s, 5s, 6s, 9s (11 copies before accounting for other visible tiles)."
+      "en": "Discard 2s: wait on 4s, 5s, 6s, 9s (11 copies before accounting for other visible tiles).\nDiscard 1s: wait on 2s, 5s, 6s, 9s (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打2索：聽4、5、6、9索（未扣除其他可見牌，最多11張）。\n打1索：聽2、5、6、9索（未扣除其他可見牌，最多11張）。",
+      "ko": "2삭 버림: 4·5·6·9삭 대기 (다른 보이는 패를 빼기 전 최대 11장).\n1삭 버림: 2·5·6·9삭 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "29511db0-ead2-4017-98ae-14b62b7d8835": {
       "source": "7切258/36(14枚)",
@@ -282,7 +304,9 @@
       "discards": [
         "s7"
       ],
-      "en": "Discard 7s: wait on 2s, 3s, 5s, 6s, 8s (14 copies before accounting for other visible tiles)."
+      "en": "Discard 7s: wait on 2s, 3s, 5s, 6s, 8s (14 copies before accounting for other visible tiles).",
+      "zh-Hant": "打7索：聽2、3、5、6、8索（未扣除其他可見牌，最多14張）。",
+      "ko": "7삭 버림: 2·3·5·6·8삭 대기 (다른 보이는 패를 빼기 전 최대 14장)."
     },
     "2c86df79-68e2-4711-85d4-d0c4e70f619c": {
       "source": "5切147/2(12枚)\n2切47/58(9枚)",
@@ -306,7 +330,9 @@
         "s2",
         "s5"
       ],
-      "en": "Discard 5s: wait on 1s, 2s, 4s, 7s (12 copies before accounting for other visible tiles).\nDiscard 2s: wait on 4s, 5s, 7s, 8s (9 copies before accounting for other visible tiles)."
+      "en": "Discard 5s: wait on 1s, 2s, 4s, 7s (12 copies before accounting for other visible tiles).\nDiscard 2s: wait on 4s, 5s, 7s, 8s (9 copies before accounting for other visible tiles).",
+      "zh-Hant": "打5索：聽1、2、4、7索（未扣除其他可見牌，最多12張）。\n打2索：聽4、5、7、8索（未扣除其他可見牌，最多9張）。",
+      "ko": "5삭 버림: 1·2·4·7삭 대기 (다른 보이는 패를 빼기 전 최대 12장).\n2삭 버림: 4·5·7·8삭 대기 (다른 보이는 패를 빼기 전 최대 9장)."
     },
     "2ed877e1-8d7d-43e2-8118-19853f3990f9": {
       "source": "5切147/6(11枚)\n2切36/47(10枚)",
@@ -330,7 +356,9 @@
         "s2",
         "s5"
       ],
-      "en": "Discard 5s: wait on 1s, 4s, 6s, 7s (11 copies before accounting for other visible tiles).\nDiscard 2s: wait on 3s, 4s, 6s, 7s (10 copies before accounting for other visible tiles)."
+      "en": "Discard 5s: wait on 1s, 4s, 6s, 7s (11 copies before accounting for other visible tiles).\nDiscard 2s: wait on 3s, 4s, 6s, 7s (10 copies before accounting for other visible tiles).",
+      "zh-Hant": "打5索：聽1、4、6、7索（未扣除其他可見牌，最多11張）。\n打2索：聽3、4、6、7索（未扣除其他可見牌，最多10張）。",
+      "ko": "5삭 버림: 1·4·6·7삭 대기 (다른 보이는 패를 빼기 전 최대 11장).\n2삭 버림: 3·4·6·7삭 대기 (다른 보이는 패를 빼기 전 최대 10장)."
     },
     "32f8c90d-4067-4995-b1b9-33e02433bf6f": {
       "source": "3切258(7枚)\n2切369(7枚)",
@@ -354,7 +382,9 @@
         "s2",
         "s3"
       ],
-      "en": "Discard 3s: wait on 2s, 5s, 8s (7 copies before accounting for other visible tiles).\nDiscard 2s: wait on 3s, 6s, 9s (7 copies before accounting for other visible tiles)."
+      "en": "Discard 3s: wait on 2s, 5s, 8s (7 copies before accounting for other visible tiles).\nDiscard 2s: wait on 3s, 6s, 9s (7 copies before accounting for other visible tiles).",
+      "zh-Hant": "打3索：聽2、5、8索（未扣除其他可見牌，最多7張）。\n打2索：聽3、6、9索（未扣除其他可見牌，最多7張）。",
+      "ko": "3삭 버림: 2·5·8삭 대기 (다른 보이는 패를 빼기 전 최대 7장).\n2삭 버림: 3·6·9삭 대기 (다른 보이는 패를 빼기 전 최대 7장)."
     },
     "34c2620b-f3ee-41fe-9875-e70c9cf4fb13": {
       "source": "7切34569（11枚）",
@@ -377,7 +407,9 @@
       "discards": [
         "s7"
       ],
-      "en": "Discard 7s: wait on 3s, 4s, 5s, 6s, 9s (11 copies before accounting for other visible tiles)."
+      "en": "Discard 7s: wait on 3s, 4s, 5s, 6s, 9s (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打7索：聽3、4、5、6、9索（未扣除其他可見牌，最多11張）。",
+      "ko": "7삭 버림: 3·4·5·6·9삭 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "38848058-a6df-470a-8053-dcc5933c9fe3": {
       "source": "1切56789（10枚）\n7切13456（11枚）",
@@ -401,7 +433,9 @@
         "p1",
         "p7"
       ],
-      "en": "Discard 1p: wait on 5p, 6p, 7p, 8p, 9p (10 copies before accounting for other visible tiles).\nDiscard 7p: wait on 1p, 3p, 4p, 5p, 6p (11 copies before accounting for other visible tiles)."
+      "en": "Discard 1p: wait on 5p, 6p, 7p, 8p, 9p (10 copies before accounting for other visible tiles).\nDiscard 7p: wait on 1p, 3p, 4p, 5p, 6p (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打1筒：聽5、6、7、8、9筒（未扣除其他可見牌，最多10張）。\n打7筒：聽1、3、4、5、6筒（未扣除其他可見牌，最多11張）。",
+      "ko": "1통 버림: 5·6·7·8·9통 대기 (다른 보이는 패를 빼기 전 최대 10장).\n7통 버림: 1·3·4·5·6통 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "39f38c9d-0c72-4b53-b8c6-8ce6f22ee880": {
       "source": "5切146789(16枚)\n2切346789(15枚)",
@@ -425,7 +459,9 @@
         "p2",
         "p5"
       ],
-      "en": "Discard 5p: wait on 1p, 4p, 6p, 7p, 8p, 9p (16 copies before accounting for other visible tiles).\nDiscard 2p: wait on 3p, 4p, 6p, 7p, 8p, 9p (15 copies before accounting for other visible tiles)."
+      "en": "Discard 5p: wait on 1p, 4p, 6p, 7p, 8p, 9p (16 copies before accounting for other visible tiles).\nDiscard 2p: wait on 3p, 4p, 6p, 7p, 8p, 9p (15 copies before accounting for other visible tiles).",
+      "zh-Hant": "打5筒：聽1、4、6、7、8、9筒（未扣除其他可見牌，最多16張）。\n打2筒：聽3、4、6、7、8、9筒（未扣除其他可見牌，最多15張）。",
+      "ko": "5통 버림: 1·4·6·7·8·9통 대기 (다른 보이는 패를 빼기 전 최대 16장).\n2통 버림: 3·4·6·7·8·9통 대기 (다른 보이는 패를 빼기 전 최대 15장)."
     },
     "446e4495-8642-410f-a6f1-8aec3ae84220": {
       "source": "3切258/7(11枚)",
@@ -448,7 +484,9 @@
       "discards": [
         "p3"
       ],
-      "en": "Discard 3p: wait on 2p, 5p, 7p, 8p (11 copies before accounting for other visible tiles)."
+      "en": "Discard 3p: wait on 2p, 5p, 7p, 8p (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打3筒：聽2、5、7、8筒（未扣除其他可見牌，最多11張）。",
+      "ko": "3통 버림: 2·5·7·8통 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "4a80ca62-969c-4873-a933-3d48d02f9277": {
       "source": "2切15679（14枚）",
@@ -471,7 +509,9 @@
       "discards": [
         "s2"
       ],
-      "en": "Discard 2s: wait on 1s, 5s, 6s, 7s, 9s (14 copies before accounting for other visible tiles)."
+      "en": "Discard 2s: wait on 1s, 5s, 6s, 7s, 9s (14 copies before accounting for other visible tiles).",
+      "zh-Hant": "打2索：聽1、5、6、7、9索（未扣除其他可見牌，最多14張）。",
+      "ko": "2삭 버림: 1·5·6·7·9삭 대기 (다른 보이는 패를 빼기 전 최대 14장)."
     },
     "4ace8ddf-dc3f-4995-a728-1b85c948ff39": {
       "source": "9切34578(9枚)",
@@ -494,7 +534,9 @@
       "discards": [
         "p9"
       ],
-      "en": "Discard 9p: wait on 3p, 4p, 5p, 7p, 8p (9 copies before accounting for other visible tiles)."
+      "en": "Discard 9p: wait on 3p, 4p, 5p, 7p, 8p (9 copies before accounting for other visible tiles).",
+      "zh-Hant": "打9筒：聽3、4、5、7、8筒（未扣除其他可見牌，最多9張）。",
+      "ko": "9통 버림: 3·4·5·7·8통 대기 (다른 보이는 패를 빼기 전 최대 9장)."
     },
     "4e340555-b8ae-46e1-9a5e-33f982896fbe": {
       "source": "7切24689(13枚)\n6切2348(11枚)\n3切46789(11枚)",
@@ -519,7 +561,9 @@
         "s6",
         "s7"
       ],
-      "en": "Discard 7s: wait on 2s, 4s, 6s, 8s, 9s (13 copies before accounting for other visible tiles).\nDiscard 6s: wait on 2s, 3s, 4s, 8s (11 copies before accounting for other visible tiles).\nDiscard 3s: wait on 4s, 6s, 7s, 8s, 9s (11 copies before accounting for other visible tiles)."
+      "en": "Discard 7s: wait on 2s, 4s, 6s, 8s, 9s (13 copies before accounting for other visible tiles).\nDiscard 6s: wait on 2s, 3s, 4s, 8s (11 copies before accounting for other visible tiles).\nDiscard 3s: wait on 4s, 6s, 7s, 8s, 9s (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打7索：聽2、4、6、8、9索（未扣除其他可見牌，最多13張）。\n打6索：聽2、3、4、8索（未扣除其他可見牌，最多11張）。\n打3索：聽4、6、7、8、9索（未扣除其他可見牌，最多11張）。",
+      "ko": "7삭 버림: 2·4·6·8·9삭 대기 (다른 보이는 패를 빼기 전 최대 13장).\n6삭 버림: 2·3·4·8삭 대기 (다른 보이는 패를 빼기 전 최대 11장).\n3삭 버림: 4·6·7·8·9삭 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "598f68e2-9f80-4894-a245-edade6401cdf": {
       "source": "7切3456(10枚)",
@@ -542,7 +586,9 @@
       "discards": [
         "p7"
       ],
-      "en": "Discard 7p: wait on 3p, 4p, 5p, 6p (10 copies before accounting for other visible tiles)."
+      "en": "Discard 7p: wait on 3p, 4p, 5p, 6p (10 copies before accounting for other visible tiles).",
+      "zh-Hant": "打7筒：聽3、4、5、6筒（未扣除其他可見牌，最多10張）。",
+      "ko": "7통 버림: 3·4·5·6통 대기 (다른 보이는 패를 빼기 전 최대 10장)."
     },
     "5d9e82a0-a103-4358-bf43-ed74123aaf63": {
       "source": "4切258/36（13枚）\n1切36/58（11枚）",
@@ -565,7 +611,9 @@
       "discards": [
         "s4"
       ],
-      "en": "Discard 4s: wait on 2s, 3s, 5s, 6s, 8s (13 copies before accounting for other visible tiles)."
+      "en": "Discard 4s: wait on 2s, 3s, 5s, 6s, 8s (13 copies before accounting for other visible tiles).",
+      "zh-Hant": "打4索：聽2、3、5、6、8索（未扣除其他可見牌，最多13張）。",
+      "ko": "4삭 버림: 2·3·5·6·8삭 대기 (다른 보이는 패를 빼기 전 최대 13장)."
     },
     "62b98e6e-03f3-4813-8c77-046b3d4963a7": {
       "source": "4切35678（10枚）\n8切147（7枚）",
@@ -588,7 +636,9 @@
       "discards": [
         "p4"
       ],
-      "en": "Discard 4p: wait on 3p, 5p, 6p, 7p, 8p (10 copies before accounting for other visible tiles)."
+      "en": "Discard 4p: wait on 3p, 5p, 6p, 7p, 8p (10 copies before accounting for other visible tiles).",
+      "zh-Hant": "打4筒：聽3、5、6、7、8筒（未扣除其他可見牌，最多10張）。",
+      "ko": "4통 버림: 3·5·6·7·8통 대기 (다른 보이는 패를 빼기 전 최대 10장)."
     },
     "692022bd-1496-468d-9b9b-0cae6ba036d8": {
       "source": "5切369/2(12枚)\n6切23458(12枚)",
@@ -612,7 +662,9 @@
         "s5",
         "s6"
       ],
-      "en": "Discard 5s: wait on 2s, 3s, 6s, 9s (12 copies before accounting for other visible tiles).\nDiscard 6s: wait on 2s, 3s, 4s, 5s, 8s (12 copies before accounting for other visible tiles)."
+      "en": "Discard 5s: wait on 2s, 3s, 6s, 9s (12 copies before accounting for other visible tiles).\nDiscard 6s: wait on 2s, 3s, 4s, 5s, 8s (12 copies before accounting for other visible tiles).",
+      "zh-Hant": "打5索：聽2、3、6、9索（未扣除其他可見牌，最多12張）。\n打6索：聽2、3、4、5、8索（未扣除其他可見牌，最多12張）。",
+      "ko": "5삭 버림: 2·3·6·9삭 대기 (다른 보이는 패를 빼기 전 최대 12장).\n6삭 버림: 2·3·4·5·8삭 대기 (다른 보이는 패를 빼기 전 최대 12장)."
     },
     "69a60bbd-18dc-4a6d-ab18-24e21ad11a63": {
       "source": "7切145(9枚)\n3切147/6(11枚)\n6切1234(9枚)",
@@ -637,7 +689,9 @@
         "p6",
         "p7"
       ],
-      "en": "Discard 7p: wait on 1p, 4p, 5p (9 copies before accounting for other visible tiles).\nDiscard 3p: wait on 1p, 4p, 6p, 7p (11 copies before accounting for other visible tiles).\nDiscard 6p: wait on 1p, 2p, 3p, 4p (9 copies before accounting for other visible tiles)."
+      "en": "Discard 7p: wait on 1p, 4p, 5p (9 copies before accounting for other visible tiles).\nDiscard 3p: wait on 1p, 4p, 6p, 7p (11 copies before accounting for other visible tiles).\nDiscard 6p: wait on 1p, 2p, 3p, 4p (9 copies before accounting for other visible tiles).",
+      "zh-Hant": "打7筒：聽1、4、5筒（未扣除其他可見牌，最多9張）。\n打3筒：聽1、4、6、7筒（未扣除其他可見牌，最多11張）。\n打6筒：聽1、2、3、4筒（未扣除其他可見牌，最多9張）。",
+      "ko": "7통 버림: 1·4·5통 대기 (다른 보이는 패를 빼기 전 최대 9장).\n3통 버림: 1·4·6·7통 대기 (다른 보이는 패를 빼기 전 최대 11장).\n6통 버림: 1·2·3·4통 대기 (다른 보이는 패를 빼기 전 최대 9장)."
     },
     "6dbc9f9f-ede1-44f8-8e75-e21176cad42b": {
       "source": "1切258/6(11枚)\n4切258/6(11枚)",
@@ -661,7 +715,9 @@
         "p1",
         "p4"
       ],
-      "en": "Discard 1p: wait on 2p, 5p, 6p, 8p (11 copies before accounting for other visible tiles).\nDiscard 4p: wait on 2p, 5p, 6p, 8p (11 copies before accounting for other visible tiles)."
+      "en": "Discard 1p: wait on 2p, 5p, 6p, 8p (11 copies before accounting for other visible tiles).\nDiscard 4p: wait on 2p, 5p, 6p, 8p (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打1筒：聽2、5、6、8筒（未扣除其他可見牌，最多11張）。\n打4筒：聽2、5、6、8筒（未扣除其他可見牌，最多11張）。",
+      "ko": "1통 버림: 2·5·6·8통 대기 (다른 보이는 패를 빼기 전 최대 11장).\n4통 버림: 2·5·6·8통 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "71117606-bfce-4be6-9e41-9f3f946a1034": {
       "source": "2切369/58（15枚）",
@@ -684,7 +740,9 @@
       "discards": [
         "s2"
       ],
-      "en": "Discard 2s: wait on 3s, 5s, 6s, 8s, 9s (15 copies before accounting for other visible tiles)."
+      "en": "Discard 2s: wait on 3s, 5s, 6s, 8s, 9s (15 copies before accounting for other visible tiles).",
+      "zh-Hant": "打2索：聽3、5、6、8、9索（未扣除其他可見牌，最多15張）。",
+      "ko": "2삭 버림: 3·5·6·8·9삭 대기 (다른 보이는 패를 빼기 전 최대 15장)."
     },
     "78b057f6-2b16-40cb-9ff9-23f46b4e170c": {
       "source": "9切3658(11枚)",
@@ -707,7 +765,9 @@
       "discards": [
         "p9"
       ],
-      "en": "Discard 9p: wait on 3p, 5p, 6p, 8p (11 copies before accounting for other visible tiles)."
+      "en": "Discard 9p: wait on 3p, 5p, 6p, 8p (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打9筒：聽3、5、6、8筒（未扣除其他可見牌，最多11張）。",
+      "ko": "9통 버림: 3·5·6·8통 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "7f02ab3c-4f66-4024-937d-87e4a623b6cf": {
       "source": "1切3694（11枚）\n2切369/1（10枚）",
@@ -731,7 +791,9 @@
         "p1",
         "p2"
       ],
-      "en": "Discard 1p: wait on 3p, 4p, 6p, 9p (11 copies before accounting for other visible tiles).\nDiscard 2p: wait on 1p, 3p, 6p, 9p (10 copies before accounting for other visible tiles)."
+      "en": "Discard 1p: wait on 3p, 4p, 6p, 9p (11 copies before accounting for other visible tiles).\nDiscard 2p: wait on 1p, 3p, 6p, 9p (10 copies before accounting for other visible tiles).",
+      "zh-Hant": "打1筒：聽3、4、6、9筒（未扣除其他可見牌，最多11張）。\n打2筒：聽1、3、6、9筒（未扣除其他可見牌，最多10張）。",
+      "ko": "1통 버림: 3·4·6·9통 대기 (다른 보이는 패를 빼기 전 최대 11장).\n2통 버림: 1·3·6·9통 대기 (다른 보이는 패를 빼기 전 최대 10장)."
     },
     "83d9bf51-4dab-4d29-a6ee-53c4bd7203f0": {
       "source": "6切1234（9枚）\n3切147/6（11枚）",
@@ -755,7 +817,9 @@
         "s3",
         "s6"
       ],
-      "en": "Discard 6s: wait on 1s, 2s, 3s, 4s (9 copies before accounting for other visible tiles).\nDiscard 3s: wait on 1s, 4s, 6s, 7s (11 copies before accounting for other visible tiles)."
+      "en": "Discard 6s: wait on 1s, 2s, 3s, 4s (9 copies before accounting for other visible tiles).\nDiscard 3s: wait on 1s, 4s, 6s, 7s (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打6索：聽1、2、3、4索（未扣除其他可見牌，最多9張）。\n打3索：聽1、4、6、7索（未扣除其他可見牌，最多11張）。",
+      "ko": "6삭 버림: 1·2·3·4삭 대기 (다른 보이는 패를 빼기 전 최대 9장).\n3삭 버림: 1·4·6·7삭 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "8518e4b0-51ef-481d-bfd3-823ed6296fa2": {
       "source": "6切258/47/9(13枚)",
@@ -778,7 +842,9 @@
       "discards": [
         "s6"
       ],
-      "en": "Discard 6s: wait on 2s, 4s, 5s, 7s, 8s, 9s (13 copies before accounting for other visible tiles)."
+      "en": "Discard 6s: wait on 2s, 4s, 5s, 7s, 8s, 9s (13 copies before accounting for other visible tiles).",
+      "zh-Hant": "打6索：聽2、4、5、7、8、9索（未扣除其他可見牌，最多13張）。",
+      "ko": "6삭 버림: 2·4·5·7·8·9삭 대기 (다른 보이는 패를 빼기 전 최대 13장)."
     },
     "86e26199-9233-4915-a3a9-c4789497558a": {
       "source": "3切14/5(7枚)\n2切345(5枚)\n4切258(7枚)",
@@ -803,7 +869,9 @@
         "p3",
         "p4"
       ],
-      "en": "Discard 3p: wait on 1p, 4p, 5p (7 copies before accounting for other visible tiles).\nDiscard 2p: wait on 3p, 4p, 5p (5 copies before accounting for other visible tiles).\nDiscard 4p: wait on 2p, 5p, 8p (7 copies before accounting for other visible tiles)."
+      "en": "Discard 3p: wait on 1p, 4p, 5p (7 copies before accounting for other visible tiles).\nDiscard 2p: wait on 3p, 4p, 5p (5 copies before accounting for other visible tiles).\nDiscard 4p: wait on 2p, 5p, 8p (7 copies before accounting for other visible tiles).",
+      "zh-Hant": "打3筒：聽1、4、5筒（未扣除其他可見牌，最多7張）。\n打2筒：聽3、4、5筒（未扣除其他可見牌，最多5張）。\n打4筒：聽2、5、8筒（未扣除其他可見牌，最多7張）。",
+      "ko": "3통 버림: 1·4·5통 대기 (다른 보이는 패를 빼기 전 최대 7장).\n2통 버림: 3·4·5통 대기 (다른 보이는 패를 빼기 전 최대 5장).\n4통 버림: 2·5·8통 대기 (다른 보이는 패를 빼기 전 최대 7장)."
     },
     "887fd0b9-0d12-4f43-90c5-01aedad5593f": {
       "source": "5切369/4（11枚）　",
@@ -826,7 +894,9 @@
       "discards": [
         "s5"
       ],
-      "en": "Discard 5s: wait on 3s, 4s, 6s, 9s (11 copies before accounting for other visible tiles)."
+      "en": "Discard 5s: wait on 3s, 4s, 6s, 9s (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打5索：聽3、4、6、9索（未扣除其他可見牌，最多11張）。",
+      "ko": "5삭 버림: 3·4·6·9삭 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "951fc144-37aa-4473-b780-3e2a2c0fbaac": {
       "source": "4切25678(12枚)",
@@ -849,7 +919,9 @@
       "discards": [
         "p4"
       ],
-      "en": "Discard 4p: wait on 2p, 5p, 6p, 7p, 8p (12 copies before accounting for other visible tiles)."
+      "en": "Discard 4p: wait on 2p, 5p, 6p, 7p, 8p (12 copies before accounting for other visible tiles).",
+      "zh-Hant": "打4筒：聽2、5、6、7、8筒（未扣除其他可見牌，最多12張）。",
+      "ko": "4통 버림: 2·5·6·7·8통 대기 (다른 보이는 패를 빼기 전 최대 12장)."
     },
     "95e9af63-4398-495d-be9a-4a0c295b611e": {
       "source": "8切24567(10枚)",
@@ -872,7 +944,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Discard 8s: wait on 2s, 4s, 5s, 6s, 7s (10 copies before accounting for other visible tiles)."
+      "en": "Discard 8s: wait on 2s, 4s, 5s, 6s, 7s (10 copies before accounting for other visible tiles).",
+      "zh-Hant": "打8索：聽2、4、5、6、7索（未扣除其他可見牌，最多10張）。",
+      "ko": "8삭 버림: 2·4·5·6·7삭 대기 (다른 보이는 패를 빼기 전 최대 10장)."
     },
     "a09bf544-0fdf-4d60-9b36-6f87ad5691bb": {
       "source": "9切47/58(9枚)\n6切47/58(9枚)",
@@ -896,7 +970,9 @@
         "s6",
         "s9"
       ],
-      "en": "Discard 9s: wait on 4s, 5s, 7s, 8s (9 copies before accounting for other visible tiles).\nDiscard 6s: wait on 4s, 5s, 7s, 8s (9 copies before accounting for other visible tiles)."
+      "en": "Discard 9s: wait on 4s, 5s, 7s, 8s (9 copies before accounting for other visible tiles).\nDiscard 6s: wait on 4s, 5s, 7s, 8s (9 copies before accounting for other visible tiles).",
+      "zh-Hant": "打9索：聽4、5、7、8索（未扣除其他可見牌，最多9張）。\n打6索：聽4、5、7、8索（未扣除其他可見牌，最多9張）。",
+      "ko": "9삭 버림: 4·5·7·8삭 대기 (다른 보이는 패를 빼기 전 최대 9장).\n6삭 버림: 4·5·7·8삭 대기 (다른 보이는 패를 빼기 전 최대 9장)."
     },
     "a0bedfe6-2524-40b4-8159-dabb5e2c308a": {
       "source": "1切24569(13枚)",
@@ -919,7 +995,9 @@
       "discards": [
         "p1"
       ],
-      "en": "Discard 1p: wait on 2p, 4p, 5p, 6p, 9p (13 copies before accounting for other visible tiles)."
+      "en": "Discard 1p: wait on 2p, 4p, 5p, 6p, 9p (13 copies before accounting for other visible tiles).",
+      "zh-Hant": "打1筒：聽2、4、5、6、9筒（未扣除其他可見牌，最多13張）。",
+      "ko": "1통 버림: 2·4·5·6·9통 대기 (다른 보이는 패를 빼기 전 최대 13장)."
     },
     "a4f01577-d130-48ae-885f-ac1a592a0e38": {
       "source": "5切369/8(12枚)\n8切3456(8枚)",
@@ -943,7 +1021,9 @@
         "p5",
         "p8"
       ],
-      "en": "Discard 5p: wait on 3p, 6p, 8p, 9p (12 copies before accounting for other visible tiles).\nDiscard 8p: wait on 3p, 4p, 5p, 6p (8 copies before accounting for other visible tiles)."
+      "en": "Discard 5p: wait on 3p, 6p, 8p, 9p (12 copies before accounting for other visible tiles).\nDiscard 8p: wait on 3p, 4p, 5p, 6p (8 copies before accounting for other visible tiles).",
+      "zh-Hant": "打5筒：聽3、6、8、9筒（未扣除其他可見牌，最多12張）。\n打8筒：聽3、4、5、6筒（未扣除其他可見牌，最多8張）。",
+      "ko": "5통 버림: 3·6·8·9통 대기 (다른 보이는 패를 빼기 전 최대 12장).\n8통 버림: 3·4·5·6통 대기 (다른 보이는 패를 빼기 전 최대 8장)."
     },
     "adf613b8-2683-4d8c-9b17-1d9313ef3b44": {
       "source": "1切258/69(15枚)\n4切258/69(15枚)",
@@ -967,7 +1047,9 @@
         "m1",
         "m4"
       ],
-      "en": "Discard 1m: wait on 2m, 5m, 6m, 8m, 9m (15 copies before accounting for other visible tiles).\nDiscard 4m: wait on 2m, 5m, 6m, 8m, 9m (15 copies before accounting for other visible tiles)."
+      "en": "Discard 1m: wait on 2m, 5m, 6m, 8m, 9m (15 copies before accounting for other visible tiles).\nDiscard 4m: wait on 2m, 5m, 6m, 8m, 9m (15 copies before accounting for other visible tiles).",
+      "zh-Hant": "打1萬：聽2、5、6、8、9萬（未扣除其他可見牌，最多15張）。\n打4萬：聽2、5、6、8、9萬（未扣除其他可見牌，最多15張）。",
+      "ko": "1만 버림: 2·5·6·8·9만 대기 (다른 보이는 패를 빼기 전 최대 15장).\n4만 버림: 2·5·6·8·9만 대기 (다른 보이는 패를 빼기 전 최대 15장)."
     },
     "b17256f5-ff87-47bc-a6ea-af4c4b38266c": {
       "source": "7切258/3(11枚)",
@@ -990,7 +1072,9 @@
       "discards": [
         "p7"
       ],
-      "en": "Discard 7p: wait on 2p, 3p, 5p, 8p (11 copies before accounting for other visible tiles)."
+      "en": "Discard 7p: wait on 2p, 3p, 5p, 8p (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打7筒：聽2、3、5、8筒（未扣除其他可見牌，最多11張）。",
+      "ko": "7통 버림: 2·3·5·8통 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "b17a650e-58f3-48c2-82bc-eede6ed88548": {
       "source": "3切147/258(17枚)",
@@ -1013,7 +1097,9 @@
       "discards": [
         "s3"
       ],
-      "en": "Discard 3s: wait on 1s, 2s, 4s, 5s, 7s, 8s (17 copies before accounting for other visible tiles)."
+      "en": "Discard 3s: wait on 1s, 2s, 4s, 5s, 7s, 8s (17 copies before accounting for other visible tiles).",
+      "zh-Hant": "打3索：聽1、2、4、5、7、8索（未扣除其他可見牌，最多17張）。",
+      "ko": "3삭 버림: 1·2·4·5·7·8삭 대기 (다른 보이는 패를 빼기 전 최대 17장)."
     },
     "beb32bcd-1079-4ac3-ac1d-fbe067271456": {
       "source": "1s切234679（13枚）　",
@@ -1036,7 +1122,9 @@
       "discards": [
         "s1"
       ],
-      "en": "Discard 1s: wait on 2s, 3s, 4s, 6s, 7s, 9s (13 copies before accounting for other visible tiles)."
+      "en": "Discard 1s: wait on 2s, 3s, 4s, 6s, 7s, 9s (13 copies before accounting for other visible tiles).",
+      "zh-Hant": "打1索：聽2、3、4、6、7、9索（未扣除其他可見牌，最多13張）。",
+      "ko": "1삭 버림: 2·3·4·6·7·9삭 대기 (다른 보이는 패를 빼기 전 최대 13장)."
     },
     "da561c3d-e78a-41fc-8d54-15c8961f9888": {
       "source": "9切147/258(17枚)",
@@ -1059,7 +1147,9 @@
       "discards": [
         "s9"
       ],
-      "en": "Discard 9s: wait on 1s, 2s, 4s, 5s, 7s, 8s (17 copies before accounting for other visible tiles)."
+      "en": "Discard 9s: wait on 1s, 2s, 4s, 5s, 7s, 8s (17 copies before accounting for other visible tiles).",
+      "zh-Hant": "打9索：聽1、2、4、5、7、8索（未扣除其他可見牌，最多17張）。",
+      "ko": "9삭 버림: 1·2·4·5·7·8삭 대기 (다른 보이는 패를 빼기 전 최대 17장)."
     },
     "da567cb0-1e7e-48d6-a827-e241553f5408": {
       "source": "6切1237(12枚)\n2切3567(10枚)",
@@ -1083,7 +1173,9 @@
         "s2",
         "s6"
       ],
-      "en": "Discard 6s: wait on 1s, 2s, 3s, 7s (12 copies before accounting for other visible tiles).\nDiscard 2s: wait on 3s, 5s, 6s, 7s (10 copies before accounting for other visible tiles)."
+      "en": "Discard 6s: wait on 1s, 2s, 3s, 7s (12 copies before accounting for other visible tiles).\nDiscard 2s: wait on 3s, 5s, 6s, 7s (10 copies before accounting for other visible tiles).",
+      "zh-Hant": "打6索：聽1、2、3、7索（未扣除其他可見牌，最多12張）。\n打2索：聽3、5、6、7索（未扣除其他可見牌，最多10張）。",
+      "ko": "6삭 버림: 1·2·3·7삭 대기 (다른 보이는 패를 빼기 전 최대 12장).\n2삭 버림: 3·5·6·7삭 대기 (다른 보이는 패를 빼기 전 최대 10장)."
     },
     "e38601ab-38dc-4e79-a6b5-927eec04b8e1": {
       "source": "9切12347(11枚)\n6切12347(11枚)",
@@ -1107,7 +1199,9 @@
         "p6",
         "p9"
       ],
-      "en": "Discard 9p: wait on 1p, 2p, 3p, 4p, 7p (11 copies before accounting for other visible tiles).\nDiscard 6p: wait on 1p, 2p, 3p, 4p, 7p (11 copies before accounting for other visible tiles)."
+      "en": "Discard 9p: wait on 1p, 2p, 3p, 4p, 7p (11 copies before accounting for other visible tiles).\nDiscard 6p: wait on 1p, 2p, 3p, 4p, 7p (11 copies before accounting for other visible tiles).",
+      "zh-Hant": "打9筒：聽1、2、3、4、7筒（未扣除其他可見牌，最多11張）。\n打6筒：聽1、2、3、4、7筒（未扣除其他可見牌，最多11張）。",
+      "ko": "9통 버림: 1·2·3·4·7통 대기 (다른 보이는 패를 빼기 전 최대 11장).\n6통 버림: 1·2·3·4·7통 대기 (다른 보이는 패를 빼기 전 최대 11장)."
     },
     "e4e49304-fa3f-47a1-be17-dbf3eceec18c": {
       "source": "8切147/3(11枚)\n5切147/3(11枚)\n2切369/1(12枚)",
@@ -1132,7 +1226,9 @@
         "p5",
         "p8"
       ],
-      "en": "Discard 8p: wait on 1p, 3p, 4p, 7p (11 copies before accounting for other visible tiles).\nDiscard 5p: wait on 1p, 3p, 4p, 7p (11 copies before accounting for other visible tiles).\nDiscard 2p: wait on 1p, 3p, 6p, 9p (12 copies before accounting for other visible tiles)."
+      "en": "Discard 8p: wait on 1p, 3p, 4p, 7p (11 copies before accounting for other visible tiles).\nDiscard 5p: wait on 1p, 3p, 4p, 7p (11 copies before accounting for other visible tiles).\nDiscard 2p: wait on 1p, 3p, 6p, 9p (12 copies before accounting for other visible tiles).",
+      "zh-Hant": "打8筒：聽1、3、4、7筒（未扣除其他可見牌，最多11張）。\n打5筒：聽1、3、4、7筒（未扣除其他可見牌，最多11張）。\n打2筒：聽1、3、6、9筒（未扣除其他可見牌，最多12張）。",
+      "ko": "8통 버림: 1·3·4·7통 대기 (다른 보이는 패를 빼기 전 최대 11장).\n5통 버림: 1·3·4·7통 대기 (다른 보이는 패를 빼기 전 최대 11장).\n2통 버림: 1·3·6·9통 대기 (다른 보이는 패를 빼기 전 최대 12장)."
     },
     "ece40e43-b4e0-4286-9c70-0c6bad9ced0b": {
       "source": "7切123469(16枚)",
@@ -1155,7 +1251,9 @@
       "discards": [
         "s7"
       ],
-      "en": "Discard 7s: wait on 1s, 2s, 3s, 4s, 6s, 9s (16 copies before accounting for other visible tiles)."
+      "en": "Discard 7s: wait on 1s, 2s, 3s, 4s, 6s, 9s (16 copies before accounting for other visible tiles).",
+      "zh-Hant": "打7索：聽1、2、3、4、6、9索（未扣除其他可見牌，最多16張）。",
+      "ko": "7삭 버림: 1·2·3·4·6·9삭 대기 (다른 보이는 패를 빼기 전 최대 16장)."
     },
     "f92ca19d-c3fe-4fdd-a732-b901009b2c38": {
       "source": "5切1468(10枚)\n6切1458(11枚)\n8切14569(14枚)",
@@ -1180,7 +1278,9 @@
         "s6",
         "s8"
       ],
-      "en": "Discard 5s: wait on 1s, 4s, 6s, 8s (10 copies before accounting for other visible tiles).\nDiscard 6s: wait on 1s, 4s, 5s, 8s (11 copies before accounting for other visible tiles).\nDiscard 8s: wait on 1s, 4s, 5s, 6s, 9s (14 copies before accounting for other visible tiles)."
+      "en": "Discard 5s: wait on 1s, 4s, 6s, 8s (10 copies before accounting for other visible tiles).\nDiscard 6s: wait on 1s, 4s, 5s, 8s (11 copies before accounting for other visible tiles).\nDiscard 8s: wait on 1s, 4s, 5s, 6s, 9s (14 copies before accounting for other visible tiles).",
+      "zh-Hant": "打5索：聽1、4、6、8索（未扣除其他可見牌，最多10張）。\n打6索：聽1、4、5、8索（未扣除其他可見牌，最多11張）。\n打8索：聽1、4、5、6、9索（未扣除其他可見牌，最多14張）。",
+      "ko": "5삭 버림: 1·4·6·8삭 대기 (다른 보이는 패를 빼기 전 최대 10장).\n6삭 버림: 1·4·5·8삭 대기 (다른 보이는 패를 빼기 전 최대 11장).\n8삭 버림: 1·4·5·6·9삭 대기 (다른 보이는 패를 빼기 전 최대 14장)."
     }
   },
   "problems_casual": {
@@ -1205,7 +1305,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Discarding 6p or 8s gives a flexible one-shanten hand. Imagine the final wait after drawing 2m or 5m. Discard 8s to secure All Simples while retaining the chance of Twin Sequences if 5p arrives first; the original analysis rates this choice highest in expected value."
+      "en": "Discarding 6p or 8s gives a flexible one-shanten hand. Imagine the final wait after drawing 2m or 5m. Discard 8s to secure All Simples while retaining the chance of Twin Sequences if 5p arrives first; the original analysis rates this choice highest in expected value.",
+      "zh-Hant": "打6p或8s都能形成完全一向聽。想像摸到2m或5m後最終的聽牌形。打8s能確定斷么九，若先摸到5p還保留一盃口的機會；原始分析認為這個打法的期望值最高。",
+      "ko": "6p나 8s를 버리면 완전 일향청이 됩니다. 2m이나 5m을 쯔모한 뒤의 최종 대기를 떠올려 보세요. 8s를 버리면 탕야오가 확정되고, 5p가 먼저 오면 이페코 가능성도 남습니다. 원래 분석에서는 이 선택의 기대값이 가장 높습니다."
     },
     "05689c60-de25-4440-a232-5b8e496412d5": {
       "source": "受け入れ最大だぱん。テンパイ確率、アガリ確率、期待値、すべての数値で最大となるぱん。「マンズから切り出すと、3m-6mか5m-8mのどちらかの受けが消える」を理由にマンズには触らない典型的な例だぱん。",
@@ -1228,7 +1330,9 @@
       "discards": [
         "p3"
       ],
-      "en": "Discard 3p for the widest improvement options. Breaking the Characters shape loses either the 3m/6m or 5m/8m acceptance. The original analysis favors this discard for reaching ready, winning, and expected value."
+      "en": "Discard 3p for the widest improvement options. Breaking the Characters shape loses either the 3m/6m or 5m/8m acceptance. The original analysis favors this discard for reaching ready, winning, and expected value.",
+      "zh-Hant": "打3p，進張最廣。拆萬子的形狀會失去3m/6m或5m/8m其中一邊的進張。原始分析認為這個打法在聽牌率、和牌率與期望值上都最好。",
+      "ko": "3p를 버려 유효패를 가장 넓게 가져갑니다. 만수 형태를 깨면 3m/6m이나 5m/8m 중 한쪽 유효패를 잃습니다. 원래 분석에서는 텐파이, 화료, 기대값 모두 이 버림이 가장 좋습니다."
     },
     "075dbdbc-9834-4a9b-954e-970f3876537b": {
       "source": "9mトイツは絶対にリャンメン変化しないので、一番ピンフになりやすい形に受けるぱんよ。打4pで4p6p8pのリャンカンに受けるのが一番ピンフになりやすいぱん。",
@@ -1251,7 +1355,9 @@
       "discards": [
         "p4"
       ],
-      "en": "The 9m pair cannot become a two-sided shape. Discard 4p to retain 4p6p8p as a double closed-wait shape and maximize the chance of finishing with Pinfu."
+      "en": "The 9m pair cannot become a two-sided shape. Discard 4p to retain 4p6p8p as a double closed-wait shape and maximize the chance of finishing with Pinfu.",
+      "zh-Hant": "9m對子無法變成兩面。打4p，保留4p6p8p的雙嵌張形，讓平和完成的機會最大。",
+      "ko": "9m 또이츠는 양면이 될 수 없습니다. 4p를 버려 4p6p8p 더블 간짱 형태를 남기고, 핑후로 완성할 확률을 최대로 합니다."
     },
     "0899f1de-5f8e-41f4-9b84-ba9c96d27ed9": {
       "source": "打1pで完全一向聴だぱん。一通は無くなるが、多くのツモでピンフになるぱん。打7sにはピンフー通という最高形があるぱんが、ピンフー通が完成する確率は低いぱん。",
@@ -1274,7 +1380,9 @@
       "discards": [
         "p1"
       ],
-      "en": "Discard 1p for a flexible one-shanten hand. This gives up Full Straight but allows Pinfu on many draws. Discarding 7s can produce the ideal Pinfu plus Full Straight, but that narrow best case is less likely."
+      "en": "Discard 1p for a flexible one-shanten hand. This gives up Full Straight but allows Pinfu on many draws. Discarding 7s can produce the ideal Pinfu plus Full Straight, but that narrow best case is less likely.",
+      "zh-Hant": "打1p形成完全一向聽。這樣會放棄一氣通貫，但多數進張都能做成平和。打7s雖可能做出平和加一氣通貫的理想形，但這種狹窄的最佳情況機率較低。",
+      "ko": "1p를 버려 완전 일향청을 만듭니다. 일기통관은 포기하지만 많은 쯔모에서 핑후가 됩니다. 7s를 버리면 핑후+일기통관의 이상형이 나올 수 있지만, 그 좁은 최선의 경우는 확률이 낮습니다."
     },
     "08e57967-f884-4dbd-b571-4fd5c9977c7d": {
       "source": "唯一の雀頭である8pトイツを固定して、4sと4mのくっつきを狙うぱん。ソーズは2s~6s、マンズは1m~6mでテンパイが取れるぱん(※ただし、愚形を多く含むぱん）。",
@@ -1297,7 +1405,9 @@
       "discards": [
         "p9"
       ],
-      "en": "Fix 8p8p as the pair and discard 9p. Look for tiles connecting to 4s or 4m: 2s–6s and 1m–6m can bring the hand to ready, although several of the resulting waits are poor."
+      "en": "Fix 8p8p as the pair and discard 9p. Look for tiles connecting to 4s or 4m: 2s–6s and 1m–6m can bring the hand to ready, although several of the resulting waits are poor.",
+      "zh-Hant": "把8p8p定為雀頭，打9p。找能接上4s或4m的牌：2s–6s與1m–6m都能讓手牌聽牌，不過其中幾種聽牌形狀較差。",
+      "ko": "8p8p를 머리로 정하고 9p를 버립니다. 4s나 4m에 이어지는 패를 노리세요. 2s–6s와 1m–6m이면 텐파이할 수 있지만, 그중 몇몇 대기는 좋지 않습니다."
     },
     "08f1ef2a-1f39-45f0-aaec-b8d8f7931d1c": {
       "source": "受け入れ最大だぱん。この形はできるだけテンパイまで壊さないようにするのがコツだぱん。",
@@ -1320,7 +1430,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Discard 8m for the widest acceptance. Try to preserve this flexible shape until you reach ready."
+      "en": "Discard 8m for the widest acceptance. Try to preserve this flexible shape until you reach ready.",
+      "zh-Hant": "打8m，進張最廣。儘量保持這個有彈性的形狀直到聽牌。",
+      "ko": "8m을 버려 유효패를 가장 넓게 가져갑니다. 텐파이할 때까지 이 유연한 형태를 지키도록 하세요."
     },
     "0ac31b7d-c30b-418b-9f1a-da8cf5a3b291": {
       "source": "ピンズが『リャンメンカンチャン』の形に見えた人は注意するぱん。8mと8pはどちらも不要牌だぱんが、より不要な8pから切るぱん。9m引きで下記のような、さらに広い1シャンテンに変化できるぱんよ。🐼",
@@ -1343,7 +1455,9 @@
       "discards": [
         "p8"
       ],
-      "en": "The Circles shape may look like a combined two-sided and closed-wait shape, but 8p is less useful here than 8m. Keep 8m: drawing 9m can create a wider one-shanten hand."
+      "en": "The Circles shape may look like a combined two-sided and closed-wait shape, but 8p is less useful here than 8m. Keep 8m: drawing 9m can create a wider one-shanten hand.",
+      "zh-Hant": "筒子看起來像兩面加嵌張的複合形，但這裡8p不如8m有用。留8m：摸到9m能形成更廣的一向聽。",
+      "ko": "통수가 양면+간짱의 복합형처럼 보이지만, 여기서는 8p가 8m보다 쓸모가 적습니다. 8m을 남기세요. 9m을 쯔모하면 더 넓은 일향청이 됩니다."
     },
     "0d9f9a16-7ae6-41e0-bf78-a2107419d145": {
       "source": "萬子と索子で2面子と１雀頭ができるとして、筒子で２面子をつくるぱん。rp引きの聴牌を考えると7pから切るぱん。",
@@ -1366,7 +1480,9 @@
       "discards": [
         "p7"
       ],
-      "en": "Plan for two sets in Circles while Characters and Bamboo provide two sets and the pair. Discard 7p, considering the ready shape you can reach by drawing a red 5p."
+      "en": "Plan for two sets in Circles while Characters and Bamboo provide two sets and the pair. Discard 7p, considering the ready shape you can reach by drawing a red 5p.",
+      "zh-Hant": "讓萬子與索子組成兩組面子與雀頭，筒子負責兩組面子。考慮摸到赤5p時能形成的聽牌形，打7p。",
+      "ko": "만수와 삭수로 몸통 2개와 머리를, 통수로 몸통 2개를 만들 계획입니다. 적5p를 쯔모했을 때의 텐파이 형태를 생각해 7p를 버립니다."
     },
     "0e5c0816-22a8-4fe4-ac07-30e2553ce9b3": {
       "source": "赤5sが出る一盃口は狙わないぱんよ。打8sと打8mの受け入れ枚数は同じだが、最終形として残ったときに差が出る（※6mを自分で使っている）ぱん！🐼",
@@ -1389,7 +1505,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Discard 8s. Discarding 8m accepts the same number of tiles, but the eventual waits differ because you already use 6m. Do not force Twin Sequences at the cost of discarding a red 5s."
+      "en": "Discard 8s. Discarding 8m accepts the same number of tiles, but the eventual waits differ because you already use 6m. Do not force Twin Sequences at the cost of discarding a red 5s.",
+      "zh-Hant": "打8s。打8m的進張張數相同，但因為已經用到6m，最終的聽牌會不同。不要為了硬做一盃口而打掉赤5s。",
+      "ko": "8s를 버립니다. 8m을 버려도 유효패 수는 같지만, 이미 6m을 쓰고 있어 최종 대기가 달라집니다. 이페코를 억지로 노리느라 적5s를 버리지는 마세요."
     },
     "106a896a-fced-4a8f-80a0-87a5e8e9a799": {
       "source": "7m,4p,7sの浮き牌比較だぱん。7sは3面待ちの可能性があるので残すぱん。7mと4pは最終形として残ったときに、端寄りの待ちになる方が浮き牌として優秀ぱん。シャンポン待ちになったときに、1pが4pのスジになる点も良いぱんね！🐼",
@@ -1412,7 +1530,9 @@
       "discards": [
         "p4"
       ],
-      "en": "Compare the isolated 7m, 4p, and 7s. Keep 7s for its three-sided-wait potential. Between 7m and 4p, favor the tile that leads to a wait nearer the edge of a suit. The 1p pair can also make the related 4p double-pair wait less obvious to opponents. Discard 4p."
+      "en": "Compare the isolated 7m, 4p, and 7s. Keep 7s for its three-sided-wait potential. Between 7m and 4p, favor the tile that leads to a wait nearer the edge of a suit. The 1p pair can also make the related 4p double-pair wait less obvious to opponents. Discard 4p.",
+      "zh-Hant": "比較孤張7m、4p與7s。7s有形成三面聽的潛力，要留下。7m與4p之間，選擇聽牌會靠近花色邊緣的那張。1p對子也能讓相關的4p雙碰聽較不容易被對手看穿。打4p。",
+      "ko": "고립패 7m, 4p, 7s를 비교합니다. 7s는 삼면 대기 가능성이 있으니 남깁니다. 7m과 4p 중에서는 무늬의 끝 쪽 대기로 이어지는 패를 우선합니다. 1p 또이츠가 있어 관련된 4p 샤보 대기를 상대가 읽기 어려워지기도 합니다. 4p를 버립니다."
     },
     "109fcee7-212d-4fd1-b7ee-3a29b4b4b66e": {
       "source": "アガリ形は4メンツ1雀頭！強い5ブロックを作るんだぱん！🐼",
@@ -1435,7 +1555,9 @@
       "discards": [
         "s7"
       ],
-      "en": "A standard winning hand needs four sets and one pair. Keep the strongest five blocks and discard 7s."
+      "en": "A standard winning hand needs four sets and one pair. Keep the strongest five blocks and discard 7s.",
+      "zh-Hant": "一般的和牌形需要四組面子與一組雀頭。留下最強的五塊，打7s。",
+      "ko": "일반 화료형에는 몸통 4개와 머리 1개가 필요합니다. 가장 강한 5블록을 남기고 7s를 버립니다."
     },
     "12abf41f-c169-4f3a-a6a3-eaff39713897": {
       "source": "『二度受け』を嫌わない例だぱん。「ドラ受け」「タンヤオ」「三色」と二度受けになっている部分が強すぎるぱん。2p3p外しと3m4m外しでは4枚もの差が出るものの、4枚差を埋めるだけのメリットがあるぱん。2pと3pは、内側で危険な3pから切るのが良さそうだぱん。",
@@ -1458,7 +1580,9 @@
       "discards": [
         "p3"
       ],
-      "en": "This is a case where overlapping acceptance is worth keeping: dora, All Simples, and Mixed Sequences potential make the Characters blocks valuable. Dropping 2p3p loses four improving copies compared with dropping 3m4m, but preserves enough value to justify it. Start with the more central 3p."
+      "en": "This is a case where overlapping acceptance is worth keeping: dora, All Simples, and Mixed Sequences potential make the Characters blocks valuable. Dropping 2p3p loses four improving copies compared with dropping 3m4m, but preserves enough value to justify it. Start with the more central 3p.",
+      "zh-Hant": "這是值得保留重疊進張的例子：寶牌、斷么九與三色同順的可能讓萬子的搭子很有價值。拆2p3p比拆3m4m少4張進張，但保留的價值足以彌補。先打比較中間的3p。",
+      "ko": "겹치는 유효패를 남길 가치가 있는 경우입니다. 도라, 탕야오, 삼색동순 가능성 때문에 만수 블록이 가치가 큽니다. 2p3p를 정리하면 3m4m을 정리할 때보다 유효패가 4장 줄지만, 그만큼의 가치를 지킵니다. 더 가운데인 3p부터 버립니다."
     },
     "17fbf4ba-a48a-4fc7-bba5-c333456901b2": {
       "source": "ブロックは足りているものの、1p2pのペンチャンが不満だぱん。今欲しいのは「ペンチャンと交換できるリャンメンターツ」なので、リャンメンターツができやすい牌を残すぱん。3sを残すより、7sを残した方がリャンメンを作りやすいぱん🐼",
@@ -1481,7 +1605,9 @@
       "discards": [
         "s3"
       ],
-      "en": "You have enough blocks, but the 1p2p edge shape is weak. Keep isolated tiles that can form a two-sided replacement for it. The isolated 7s is better at creating that replacement than the extra 3s, so discard 3s."
+      "en": "You have enough blocks, but the 1p2p edge shape is weak. Keep isolated tiles that can form a two-sided replacement for it. The isolated 7s is better at creating that replacement than the extra 3s, so discard 3s.",
+      "zh-Hant": "搭子數已經足夠，但1p2p邊張很弱。保留能取代它、形成兩面的孤張。孤張7s比多出來的3s更容易做出替代的搭子，所以打3s。",
+      "ko": "블록 수는 충분하지만 1p2p 변짱이 약합니다. 이를 대신할 양면을 만들 수 있는 고립패를 남기세요. 고립된 7s가 남는 3s보다 대체 블록을 만들기 좋으므로 3s를 버립니다."
     },
     "1e3fe387-038d-4605-99ba-04940b25ca38": {
       "source": "打8mで完全1シャンテンだぱん。ドラ6sをトイツ固定する打5sは、4p-7p引きでドラこそ出ないぱんがシャンポン待ち（4枚待ち）になってしまうぱん。",
@@ -1504,7 +1630,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Discard 8m for a flexible one-shanten shape. Fixing the dora 6s pair by discarding 5s retains the dora on a 4p/7p draw, but can leave only a four-copy double-pair wait."
+      "en": "Discard 8m for a flexible one-shanten shape. Fixing the dora 6s pair by discarding 5s retains the dora on a 4p/7p draw, but can leave only a four-copy double-pair wait.",
+      "zh-Hant": "打8m形成完全一向聽。打5s把寶牌6s定為雀頭的話，摸到4p/7p時能保留寶牌，但可能只剩4張的雙碰聽。",
+      "ko": "8m을 버려 완전 일향청을 만듭니다. 5s를 버려 도라 6s를 머리로 정하면 4p/7p를 쯔모했을 때 도라를 지킬 수 있지만, 4장짜리 샤보 대기만 남을 수 있습니다."
     },
     "209b1798-44db-43ff-95a0-c630db3f5b4c": {
       "source": "打8mとしても7mの受け入れを失っていないことが大きいぱん。萬子の形はいわゆる二度受けの形だぱん。",
@@ -1527,7 +1655,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Discard 8m. The overlapping Characters shape still accepts 7m, so this discard does not lose that useful draw."
+      "en": "Discard 8m. The overlapping Characters shape still accepts 7m, so this discard does not lose that useful draw.",
+      "zh-Hant": "打8m。重疊的萬子形狀仍然能接7m，所以這個打法不會失去這張有用的進張。",
+      "ko": "8m을 버립니다. 겹친 만수 형태가 여전히 7m을 받으므로, 이 버림으로 그 유효패를 잃지 않습니다."
     },
     "20d36f83-caee-457a-95e7-9875f728760f": {
       "source": "『リャンメンカンチャン亜種』。ソーズをそのまま残せば、カン3sをツモってもピンフテンパイとなるぱん。打8mと打2sは受け入れ枚数的には同じなので使い分けるぱん！平面上はピンフが確定できる打8mが正解となるぱん。",
@@ -1550,7 +1680,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Preserve the Bamboo shape: even drawing the closed-wait 3s can lead to Pinfu ready. Discarding 8m and 2s accepts the same number of tiles, but 8m best preserves Pinfu in this hand-only comparison."
+      "en": "Preserve the Bamboo shape: even drawing the closed-wait 3s can lead to Pinfu ready. Discarding 8m and 2s accepts the same number of tiles, but 8m best preserves Pinfu in this hand-only comparison.",
+      "zh-Hant": "保留索子的形狀：就算摸到嵌張的3s也能做成平和聽牌。打8m與打2s的進張相同，但只比較手牌時，8m最能保住平和。",
+      "ko": "삭수 형태를 지키세요. 간짱인 3s를 쯔모해도 핑후 텐파이로 이어집니다. 8m과 2s는 유효패 수가 같지만, 손패만 비교하면 8m이 핑후를 가장 잘 지킵니다."
     },
     "24d62aec-633b-4158-8aa6-cb243039aebb": {
       "source": "端寄りの8sトイツ雀頭固定の、6pと4mのくっつきと考えるぱん。8s8s9sを残して7sを引けばドラ絡みの6p-9p待ちテンパイが取れるぱんが、ドラ9pでアガれるとは限らないぱん。",
@@ -1573,7 +1705,9 @@
       "discards": [
         "s9"
       ],
-      "en": "Fix the near-terminal 8s pair and discard 9s, looking for connections to 6p and 4m. Keeping 8s8s9s allows a 7s draw to create a 6p/9p wait involving the dora, but does not guarantee winning on that dora."
+      "en": "Fix the near-terminal 8s pair and discard 9s, looking for connections to 6p and 4m. Keeping 8s8s9s allows a 7s draw to create a 6p/9p wait involving the dora, but does not guarantee winning on that dora.",
+      "zh-Hant": "把靠近么九的8s對子定為雀頭，打9s，找能接上6p與4m的牌。留下8s8s9s的話，摸到7s能形成含寶牌的6p/9p聽，但不保證能用寶牌和牌。",
+      "ko": "노두패에 가까운 8s 또이츠를 머리로 정하고 9s를 버려, 6p와 4m에 이어지는 패를 노립니다. 8s8s9s를 남기면 7s 쯔모로 도라가 걸린 6p/9p 대기가 되지만, 그 도라로 화료한다는 보장은 없습니다."
     },
     "257144d9-9005-43fa-a73b-b0d7649c017d": {
       "source": "受け入れを最大にする3sを打つぱん。ツモ2sで一盃口のおまけがつくぱん。",
@@ -1596,7 +1730,9 @@
       "discards": [
         "s3"
       ],
-      "en": "Discard 3s to maximize acceptance. Drawing 2s first can also add Twin Sequences."
+      "en": "Discard 3s to maximize acceptance. Drawing 2s first can also add Twin Sequences.",
+      "zh-Hant": "打3s讓進張最多。若先摸到2s，還能加上一盃口。",
+      "ko": "3s를 버려 유효패를 최대로 합니다. 2s가 먼저 오면 이페코도 붙습니다."
     },
     "2735d4a9-b61d-4a6f-b06f-ec2c4b7d9b66": {
       "source": "ドラポンを逃さず、ドラポンができたときに良い待ちを残したいぱん。打6sが受け入れ最大かつ強い形だぱん。打2sで2s4s6sのリャンカンに構えてしまうと、ドラポンでテンパイが取れないので注意するぱん！🐼",
@@ -1619,7 +1755,9 @@
       "discards": [
         "s6"
       ],
-      "en": "Keep the option of calling Pon on the dora while preserving a good final wait. Discard 6s for a wide, strong shape. Discarding 2s to form 2s4s6s would prevent that dora Pon from immediately making the hand ready."
+      "en": "Keep the option of calling Pon on the dora while preserving a good final wait. Discard 6s for a wide, strong shape. Discarding 2s to form 2s4s6s would prevent that dora Pon from immediately making the hand ready.",
+      "zh-Hant": "保留碰寶牌的選項，同時維持好的最終聽牌。打6s，形成廣又強的形狀。若打2s做成2s4s6s，碰寶牌後就不能馬上聽牌。",
+      "ko": "도라를 퐁할 선택지를 남기면서 좋은 최종 대기를 지킵니다. 6s를 버려 넓고 강한 형태를 만드세요. 2s를 버려 2s4s6s를 만들면 도라를 퐁해도 바로 텐파이가 되지 않습니다."
     },
     "27f022cf-137b-4388-a4f2-aa700dd530b8": {
       "source": "ピンズを2p3pのリャンメン、ソーズを5s7s9sのリャンカンに構えるぱん。ツモ8sで5sが出てしまうが、それでもピンフになるので十分だぱん。その後のツモ7sや9sは雀頭を変更するぱん。",
@@ -1642,7 +1780,9 @@
       "discards": [
         "p3"
       ],
-      "en": "Discard 3p, retaining 2p3p as a two-sided block and 5s7s9s as a double closed-wait block. Drawing 8s discards 5s but still gives Pinfu. A later 7s or 9s draw can change the pair."
+      "en": "Discard 3p, retaining 2p3p as a two-sided block and 5s7s9s as a double closed-wait block. Drawing 8s discards 5s but still gives Pinfu. A later 7s or 9s draw can change the pair.",
+      "zh-Hant": "打3p，保留2p3p的兩面與5s7s9s的雙嵌張。摸到8s時打5s，仍然是平和。之後摸到7s或9s可以換雀頭。",
+      "ko": "3p를 버려 2p3p 양면과 5s7s9s 더블 간짱을 남깁니다. 8s를 쯔모하면 5s를 버려도 핑후입니다. 나중에 7s나 9s가 오면 머리를 바꿀 수 있습니다."
     },
     "28aa24fc-9c8f-43c7-b2c2-8bffe137ce22": {
       "source": "アガリ形は4メンツ1雀頭の5ブロックだぱんが、今回の手は6ブロックでメンツオーバーだぱん。「リャンメン＞カンチャン＞ペンチャン」だぱんよ！🐼",
@@ -1666,7 +1806,9 @@
         "m8",
         "m9"
       ],
-      "en": "There are six blocks, one more than a standard hand needs. Remove the weak 8m9m edge block. As a basic shape comparison, two-sided blocks are stronger than closed blocks, which are stronger than edge blocks."
+      "en": "There are six blocks, one more than a standard hand needs. Remove the weak 8m9m edge block. As a basic shape comparison, two-sided blocks are stronger than closed blocks, which are stronger than edge blocks.",
+      "zh-Hant": "有六塊，比一般手牌需要的多一塊。拆掉弱的8m9m邊張。基本的形狀強弱是：兩面強於嵌張，嵌張強於邊張。",
+      "ko": "블록이 6개로, 일반 손패에 필요한 것보다 하나 많습니다. 약한 8m9m 변짱을 정리하세요. 기본적으로 양면이 간짱보다, 간짱이 변짱보다 강합니다."
     },
     "2b6a22ca-b76c-4137-817f-78edb224d776": {
       "source": "打4pとすれば必ず両面聴牌になり、3色も狙える形になるぱん。",
@@ -1689,7 +1831,9 @@
       "discards": [
         "p4"
       ],
-      "en": "Discard 4p to preserve routes to two-sided ready and the possibility of Mixed Sequences."
+      "en": "Discard 4p to preserve routes to two-sided ready and the possibility of Mixed Sequences.",
+      "zh-Hant": "打4p，保留兩面聽牌的路線與三色同順的可能。",
+      "ko": "4p를 버려 양면 텐파이로 가는 길과 삼색동순 가능성을 남깁니다."
     },
     "2bcd54c7-39d4-45dd-9508-730b64e681d9": {
       "source": "打8mか打5sが完全一向聴で受け入れ最大だぱん。ドラ6sを対子固定する打5sが期待値最大だぱん。その後のツモ4sは、1sと入れ替えてタンヤオを目指すぱん！🐼",
@@ -1712,7 +1856,9 @@
       "discards": [
         "s5"
       ],
-      "en": "Discarding 8m or 5s gives the widest flexible one-shanten shape. Prefer 5s to fix the dora 6s pair. If 4s arrives later, it can replace 1s to pursue All Simples."
+      "en": "Discarding 8m or 5s gives the widest flexible one-shanten shape. Prefer 5s to fix the dora 6s pair. If 4s arrives later, it can replace 1s to pursue All Simples.",
+      "zh-Hant": "打8m或5s能形成最廣的完全一向聽。優先打5s，把寶牌6s定為雀頭。之後摸到4s可以換掉1s，追求斷么九。",
+      "ko": "8m이나 5s를 버리면 가장 넓은 완전 일향청이 됩니다. 5s를 버려 도라 6s를 머리로 정하는 쪽을 우선하세요. 나중에 4s가 오면 1s와 바꿔 탕야오를 노릴 수 있습니다."
     },
     "2d4a183e-d7d9-40bf-ae00-22a19177569c": {
       "source": "打5pで4p5pのリャンメン固定とする手もあるが、「4トイツでチートイツ2シャンテン」であることや、5m-8m引きで完全1シャンテンに取れることから、2s4sのカンチャン落としがオススメだぱん！🐼",
@@ -1735,7 +1881,9 @@
       "discards": [
         "s2"
       ],
-      "en": "You could discard 5p to fix 4p5p, but four pairs also leave Seven Pairs two-shanten away. Drop the 2s4s closed block, beginning with 2s, and retain the chance of a flexible one-shanten shape on 5m or 8m."
+      "en": "You could discard 5p to fix 4p5p, but four pairs also leave Seven Pairs two-shanten away. Drop the 2s4s closed block, beginning with 2s, and retain the chance of a flexible one-shanten shape on 5m or 8m.",
+      "zh-Hant": "可以打5p把4p5p定下來，但有四組對子時，七對子也只差兩向聽。拆2s4s嵌張，先打2s，保留摸到5m或8m時形成完全一向聽的機會。",
+      "ko": "5p를 버려 4p5p를 확정할 수도 있지만, 또이츠가 4개라 치또이츠도 이향청입니다. 2s4s 간짱을 2s부터 정리하고, 5m이나 8m으로 완전 일향청이 될 가능성을 남기세요."
     },
     "2d679587-5cde-47d8-8d1f-fe9b6d0dafbf": {
       "source": "打8mが完全一向聴で受け入れ最大だぱん。この構えなら、必ずリャンメン待ちの聴牌が取れるぱん！🐼",
@@ -1758,7 +1906,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Discard 8m for maximum acceptance in a flexible one-shanten shape. This preserves a two-sided wait when the hand becomes ready."
+      "en": "Discard 8m for maximum acceptance in a flexible one-shanten shape. This preserves a two-sided wait when the hand becomes ready.",
+      "zh-Hant": "打8m，在完全一向聽中進張最多。聽牌時也能保留兩面聽。",
+      "ko": "8m을 버려 완전 일향청에서 유효패를 최대로 합니다. 텐파이했을 때 양면 대기를 지킬 수 있습니다."
     },
     "31171d94-ba11-4fad-aaa5-40bfacb75883": {
       "source": "受け入れ枚数、三色の受け入れともに2p切りが優秀ぱん。ドラ1の立直でも十分だぱん。",
@@ -1781,7 +1931,9 @@
       "discards": [
         "p2"
       ],
-      "en": "Discard 2p. This choice has strong acceptance and keeps Mixed Sequences potential. Riichi with one dora is already a useful outcome."
+      "en": "Discard 2p. This choice has strong acceptance and keeps Mixed Sequences potential. Riichi with one dora is already a useful outcome.",
+      "zh-Hant": "打2p。這個打法進張多，又保留三色同順的可能。立直加一張寶牌已經是不錯的結果。",
+      "ko": "2p를 버립니다. 유효패가 많고 삼색동순 가능성도 남습니다. 리치에 도라 1장만으로도 충분히 좋은 결과입니다."
     },
     "31533e05-6d57-4a13-be89-14a4ab487505": {
       "source": "6ブロックでメンツオーバーだぱん...トイツ4つはチートイツ2シャンテンなので、トイツを崩さないことが大事ぱん。トイツに絡まない2s4sのカンチャンを落とすが、赤5sに備え2sからぱん。🐼",
@@ -1804,7 +1956,9 @@
       "discards": [
         "s2"
       ],
-      "en": "There are six blocks and four pairs. Keep the pairs to retain the Seven Pairs route. Drop the 2s4s closed block, starting with 2s so you can still use a red 5s."
+      "en": "There are six blocks and four pairs. Keep the pairs to retain the Seven Pairs route. Drop the 2s4s closed block, starting with 2s so you can still use a red 5s.",
+      "zh-Hant": "有六塊與四組對子。保留對子以維持七對子路線。拆2s4s嵌張，先打2s，這樣還能用到赤5s。",
+      "ko": "블록 6개에 또이츠가 4개입니다. 또이츠를 남겨 치또이츠 루트를 지키세요. 2s4s 간짱을 2s부터 정리하면 적5s를 계속 쓸 수 있습니다."
     },
     "3abb1982-49d6-4c7c-a779-559098099b4b": {
       "source": "形、 枚数、打点要素など、いろんな要素が絡んだ手牌だぱんね...ここでは6s7s8sをメンツ固定する打9sが期待値最大となるぱん。三色のできやすさだけでなく、テンパイ形でも有利だぱん！🐼",
@@ -1827,7 +1981,9 @@
       "discards": [
         "s9"
       ],
-      "en": "Several factors matter here: shape, acceptance, and hand value. Discard 9s to fix 6s7s8s as a set. The original analysis favors this both for Mixed Sequences potential and for the eventual ready shape."
+      "en": "Several factors matter here: shape, acceptance, and hand value. Discard 9s to fix 6s7s8s as a set. The original analysis favors this both for Mixed Sequences potential and for the eventual ready shape.",
+      "zh-Hant": "這裡要考慮的有形狀、進張與打點。打9s把6s7s8s定為面子。原始分析認為這樣對三色同順的可能與最終的聽牌形都比較好。",
+      "ko": "형태, 유효패, 타점을 모두 따져야 합니다. 9s를 버려 6s7s8s를 몸통으로 확정합니다. 원래 분석에서는 삼색동순 가능성과 최종 텐파이 형태 모두 이쪽이 낫습니다."
     },
     "3c15270d-ef15-4b77-af5e-aecce60bb119": {
       "source": "2m5m6m7m7m８mは『リャンメンカンチャン』と呼ばれる形だぱん。打3m,7s,8sの3つが同枚数という面白い形になっているぱん。8s縦引きなどのピンフが崩れるテンパイ形が無くなる打8sがお得となるぱん。",
@@ -1850,7 +2006,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Discard 8s. Discarding 3m, 7s, or 8s accepts the same number of tiles, but discarding 8s removes ready paths that would break Pinfu, such as pairing the extra 8s. Preserve the combined two-sided/closed-wait Characters shape."
+      "en": "Discard 8s. Discarding 3m, 7s, or 8s accepts the same number of tiles, but discarding 8s removes ready paths that would break Pinfu, such as pairing the extra 8s. Preserve the combined two-sided/closed-wait Characters shape.",
+      "zh-Hant": "打8s。打3m、7s或8s的進張張數相同，但打8s能去掉會破壞平和的聽牌路線，例如多出的8s成對。保留萬子兩面加嵌張的複合形。",
+      "ko": "8s를 버립니다. 3m, 7s, 8s 모두 유효패 수는 같지만, 8s를 버리면 남는 8s가 또이츠가 되는 것처럼 핑후를 깨는 텐파이 경로가 없어집니다. 만수의 양면+간짱 복합형을 지키세요."
     },
     "3fd68f65-7856-4c30-93ab-2057afde1d45": {
       "source": "リャンメンテンパイのなりやすさで考えると良いぱん。7mと6s7s8s9sが2種でリャンメンテンパイになるのに対し、4p5p6p8pはツモ7pでしかリャンメンテンパイにならないぱん🐼",
@@ -1873,7 +2031,9 @@
       "discards": [
         "p8"
       ],
-      "en": "Think about how easily each isolated tile or extended set produces two-sided ready. The 7m and 6s7s8s9s shapes offer more such improvements than 4p5p6p8p, which needs 7p. Discard 8p."
+      "en": "Think about how easily each isolated tile or extended set produces two-sided ready. The 7m and 6s7s8s9s shapes offer more such improvements than 4p5p6p8p, which needs 7p. Discard 8p.",
+      "zh-Hant": "想想每個孤張或延伸的面子，能多容易做成兩面聽牌。7m與6s7s8s9s比需要7p的4p5p6p8p有更多這類進張。打8p。",
+      "ko": "각 고립패나 늘어난 몸통이 얼마나 쉽게 양면 텐파이로 이어지는지 생각해 보세요. 7m과 6s7s8s9s는 7p가 필요한 4p5p6p8p보다 그런 유효패가 많습니다. 8p를 버립니다."
     },
     "42bb1334-460b-410f-8e95-2a2468b3d197": {
       "source": "8mと1sどちらも不要牌に見えるが、1sを残せばツモ2sで1s2s3s4sとつながり 1s-4s待ちノベタンリーチが打てるぱん。これは雀頭が無いときに有効なテクニックだぱん。形だけを考えれば打3pもアリなのだぱんが、こちらは好形変化のタネなので残しておきたいぱんね。🐼",
@@ -1896,7 +2056,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Discard 8m and keep 1s: drawing 2s connects 1s2s3s4s, allowing a two-sided pair wait on 1s/4s when there is no fixed pair. Retain 3p as a seed for better shape changes."
+      "en": "Discard 8m and keep 1s: drawing 2s connects 1s2s3s4s, allowing a two-sided pair wait on 1s/4s when there is no fixed pair. Retain 3p as a seed for better shape changes.",
+      "zh-Hant": "打8m、留1s：摸到2s會連成1s2s3s4s，沒有固定雀頭時可以形成1s/4s的單騎兩面聽（延伸單騎）。保留3p作為改良形狀的種子。",
+      "ko": "8m을 버리고 1s를 남깁니다. 2s를 쯔모하면 1s2s3s4s로 이어져, 머리가 정해지지 않았을 때 1s/4s 노베탄 대기가 됩니다. 3p는 형태를 개선할 씨앗으로 남기세요."
     },
     "42f70700-68be-49e8-8791-7a4e3e198311": {
       "source": "打4sでのリャンメン固定は柔軟だぱんが、5mが遊び牌となるぱん。5mを残しても手放しで喜べるツモは5mと6mぐらいだぱん。ツモ2mからの変化を考えると、慌てて4s5sの形で固定する意味は薄そうだぱん。",
@@ -1919,7 +2081,9 @@
       "discards": [
         "m5"
       ],
-      "en": "Discard 5m. Keeping it offers relatively few especially strong draws, mainly another 5m or 6m. There is no need to rush into fixing 4s5s as a two-sided block; consider the changes available after drawing 2m."
+      "en": "Discard 5m. Keeping it offers relatively few especially strong draws, mainly another 5m or 6m. There is no need to rush into fixing 4s5s as a two-sided block; consider the changes available after drawing 2m.",
+      "zh-Hant": "打5m。留下它的話，特別好的進張相對少，主要只有再一張5m或6m。不必急著把4s5s定為兩面，考慮摸到2m後可能的變化。",
+      "ko": "5m을 버립니다. 남겨도 특히 좋은 유효패는 5m이나 6m 정도로 적습니다. 4s5s를 서둘러 양면으로 확정할 필요는 없으니, 2m을 쯔모한 뒤의 변화를 생각해 보세요."
     },
     "43b24d7d-6023-4434-befd-1c7dd5a72669": {
       "source": "索子と筒子のくっつきを期待したいぱん。8mを残すと一通が残るぱん。",
@@ -1942,7 +2106,9 @@
       "discards": [
         "m1"
       ],
-      "en": "Discard 1m and look for connections in Circles and Bamboo. Keeping 8m preserves the possibility of Full Straight."
+      "en": "Discard 1m and look for connections in Circles and Bamboo. Keeping 8m preserves the possibility of Full Straight.",
+      "zh-Hant": "打1m，找筒子與索子的連接。留下8m可保留一氣通貫的可能。",
+      "ko": "1m을 버리고 통수와 삭수의 연결을 노립니다. 8m을 남기면 일기통관 가능성이 남습니다."
     },
     "4421c275-28de-44bf-9110-74242dc3fb61": {
       "source": "6ブロックでメンツオーバーなので、一番弱いブロックを落とせば良いぱんが、「弱いターツが選べない」「三色が見える」「3ヘッド」などの理由から、6ブロック維持の打4pがオススメだぱん。",
@@ -1965,7 +2131,9 @@
       "discards": [
         "p4"
       ],
-      "en": "This six-block hand is an exception to immediately dropping an entire block. No weak block stands out, Mixed Sequences remains possible, and there are three pair candidates. Discard 4p while keeping all six blocks for now."
+      "en": "This six-block hand is an exception to immediately dropping an entire block. No weak block stands out, Mixed Sequences remains possible, and there are three pair candidates. Discard 4p while keeping all six blocks for now.",
+      "zh-Hant": "這手六塊牌是「不立刻拆掉一整塊」的例外。沒有明顯較弱的塊，三色同順仍有可能，而且有三組雀頭候補。打4p，暫時保留全部六塊。",
+      "ko": "이 6블록 손패는 '블록 하나를 바로 정리한다'의 예외입니다. 특별히 약한 블록이 없고, 삼색동순 가능성이 있으며, 머리 후보도 3개입니다. 4p를 버리고 일단 6블록을 모두 남기세요."
     },
     "44fd3528-2956-4eda-9ba4-7cf9736d022d": {
       "source": "6ブロックでメンツオーバーだぱん。「リャンメン＞カンチャン＞ペンチャン」のルールに従い、一番弱いペンチャンターツを落とすぱん。🐼",
@@ -1989,7 +2157,9 @@
         "p8",
         "p9"
       ],
-      "en": "There are six blocks. Remove the weakest one, the 8p9p edge block, instead of damaging a two-sided or closed block."
+      "en": "There are six blocks. Remove the weakest one, the 8p9p edge block, instead of damaging a two-sided or closed block.",
+      "zh-Hant": "有六塊。拆掉最弱的8p9p邊張，而不是破壞兩面或嵌張。",
+      "ko": "블록이 6개입니다. 양면이나 간짱을 깨지 말고, 가장 약한 8p9p 변짱을 정리하세요."
     },
     "48cfcd61-7f60-4af3-a750-43d08ddeb3a3": {
       "source": "3メンツと雀頭が確保された形なので、欲しいのはリャンメンターツだぱん。6s7s8s9sは形の上で\nは4連形だぱんが、8sを引いた6s7s8s8s9sの形が弱すぎるなど、リャンメン作りには不向きだぱん。打9sでの6s7s8sメンツ固定がオススメだぱん！🐼",
@@ -2012,7 +2182,9 @@
       "discards": [
         "s9"
       ],
-      "en": "Three sets and a pair are already secured; the missing piece is a two-sided incomplete sequence. Although 6s7s8s9s is four consecutive tiles, some improvements such as drawing 8s are awkward. Discard 9s to fix 6s7s8s as a set."
+      "en": "Three sets and a pair are already secured; the missing piece is a two-sided incomplete sequence. Although 6s7s8s9s is four consecutive tiles, some improvements such as drawing 8s are awkward. Discard 9s to fix 6s7s8s as a set.",
+      "zh-Hant": "已經有三組面子與雀頭，缺的是一個兩面搭子。6s7s8s9s雖然是四張連續，但有些進張（例如摸到8s）並不好用。打9s把6s7s8s定為面子。",
+      "ko": "몸통 3개와 머리는 이미 갖췄고, 부족한 것은 양면 블록 하나입니다. 6s7s8s9s는 4장이 이어져 있지만, 8s 쯔모처럼 애매한 유효패도 있습니다. 9s를 버려 6s7s8s를 몸통으로 확정합니다."
     },
     "4ca6b25f-7214-46f4-b4ec-7a74afc44efd": {
       "source": "打7mか打7sで完全一向聴だぱん。2p-5pを引いたら「どの待ちになるか?」で考えると良いぱんね。ソーズは先に6sを引いたときしか一盃口にならないのがポイント(※ソーズ待ちテンパイは、6s-9s待ちに受けるため）ぱん。🐼",
@@ -2035,7 +2207,9 @@
       "discards": [
         "s7"
       ],
-      "en": "Discarding 7m or 7s gives flexible one-shanten. Compare the final waits after drawing 2p or 5p. The Bamboo shape gains Twin Sequences only if 6s arrives first, because Bamboo-ready hands otherwise favor the 6s/9s wait. Discard 7s."
+      "en": "Discarding 7m or 7s gives flexible one-shanten. Compare the final waits after drawing 2p or 5p. The Bamboo shape gains Twin Sequences only if 6s arrives first, because Bamboo-ready hands otherwise favor the 6s/9s wait. Discard 7s.",
+      "zh-Hant": "打7m或7s都是完全一向聽。比較摸到2p或5p後的最終聽牌。索子的形狀只有先摸到6s才會有一盃口，因為索子聽牌時通常是6s/9s聽比較好。打7s。",
+      "ko": "7m이나 7s를 버리면 완전 일향청입니다. 2p나 5p를 쯔모한 뒤의 최종 대기를 비교하세요. 삭수 형태는 6s가 먼저 와야 이페코가 붙습니다. 삭수로 텐파이하면 보통 6s/9s 대기가 낫기 때문입니다. 7s를 버립니다."
     },
     "5126d061-d117-4261-89e5-f364ea0f9308": {
       "source": "打7pが受け入れ最大だぱんが、枚数差の割に愚形テンパイ率が高いぱん。打5mと打5sは裏目対応で差が出るぱん。",
@@ -2058,7 +2232,9 @@
       "discards": [
         "s5"
       ],
-      "en": "Discarding 7p maximizes immediate acceptance but often produces a poor wait. Compare discarding 5m and 5s by how well the hand can recover after an otherwise missed draw; the preferred answer is 5s."
+      "en": "Discarding 7p maximizes immediate acceptance but often produces a poor wait. Compare discarding 5m and 5s by how well the hand can recover after an otherwise missed draw; the preferred answer is 5s.",
+      "zh-Hant": "打7p當下進張最多，但最後常是差的聽牌。比較打5m與打5s：看沒摸到好牌時手牌能多容易恢復；比較好的答案是打5s。",
+      "ko": "7p를 버리면 당장의 유효패는 가장 많지만, 대기가 나빠지기 쉽습니다. 5m과 5s 버림을 비교할 때는 좋은 패가 오지 않았을 때 얼마나 회복하기 쉬운지를 보세요. 더 나은 답은 5s입니다."
     },
     "5457e298-061a-4ab2-bfcc-47e6d7c1139b": {
       "source": "5pと8p、どちらも不要だが、3s4s5s5s6sか5m6mの部分で雀頭候補ができたときをイメージして5pから切るぱん🐼",
@@ -2081,7 +2257,9 @@
       "discards": [
         "p5"
       ],
-      "en": "Both 5p and 8p are expendable. Discard 5p first, considering what happens when the Characters shape or 5s6s develops a pair candidate."
+      "en": "Both 5p and 8p are expendable. Discard 5p first, considering what happens when the Characters shape or 5s6s develops a pair candidate.",
+      "zh-Hant": "5p和8p都可以打。考慮萬子形狀或5s6s出現雀頭候補時的情況，先打5p。",
+      "ko": "5p와 8p 모두 버려도 됩니다. 만수 형태나 5s6s에서 머리 후보가 생기는 경우를 생각해 5p부터 버립니다."
     },
     "54de1e31-31f2-4a0e-a38e-cb65d5e50c07": {
       "source": "打8pか打7sで完全一向聴だぱん。9p,9sでタンヤオが崩れるのは同じだぱん。6p,6sでタンヤオが確定するのも同じだぱん。イーペーコーの分だけ打8pの方がお得だぱん。4sが来たときに7sと入れ替えて広くするのを忘れないようにするぱん。",
@@ -2104,7 +2282,9 @@
       "discards": [
         "p8"
       ],
-      "en": "Discarding 8p or 7s gives flexible one-shanten. Both have similar All Simples prospects, but keeping the Bamboo shape adds Twin Sequences potential. Discard 8p. If 4s arrives, consider replacing 7s to widen the hand."
+      "en": "Discarding 8p or 7s gives flexible one-shanten. Both have similar All Simples prospects, but keeping the Bamboo shape adds Twin Sequences potential. Discard 8p. If 4s arrives, consider replacing 7s to widen the hand.",
+      "zh-Hant": "打8p或7s都是完全一向聽。兩者做成斷么九的機會差不多，但留下索子的形狀還有一盃口的可能。打8p。若摸到4s，可以考慮換掉7s讓手牌更廣。",
+      "ko": "8p나 7s를 버리면 완전 일향청입니다. 탕야오 가능성은 비슷하지만, 삭수 형태를 남기면 이페코 가능성이 더해집니다. 8p를 버립니다. 4s가 오면 7s와 바꿔 손패를 넓히는 것을 고려하세요."
     },
     "561247b3-1040-4ed1-a1e3-46ca88159167": {
       "source": "良形受け入れを考えると萬子は5種(2m4m5m7m8m)、筒子は４種(4p5p7p8p)、索子は2種(5s7s)だから索子の亜リャンメンを払うぱん。",
@@ -2127,7 +2307,9 @@
       "discards": [
         "s6"
       ],
-      "en": "Compare favorable-shape improvements: the Characters block has five tile types, Circles has four, and Bamboo has only two. Discard 6s from the weaker Bamboo sequence-plus-pair shape."
+      "en": "Compare favorable-shape improvements: the Characters block has five tile types, Circles has four, and Bamboo has only two. Discard 6s from the weaker Bamboo sequence-plus-pair shape.",
+      "zh-Hant": "比較能形成好形的進張：萬子搭子有五種、筒子有四種，索子只有兩種。從較弱的索子「順子＋對子」形打出6s。",
+      "ko": "좋은 형태로 이어지는 유효패를 비교하세요. 만수 블록은 5종류, 통수는 4종류, 삭수는 2종류뿐입니다. 약한 삭수의 '슌쯔+또이츠' 형태에서 6s를 버립니다."
     },
     "5817ca89-4beb-4bb3-a2a6-fe95ef3debb9": {
       "source": "2ヘッドに受けない例外形だぱん。打2p,4p,6pの受け入れは同じだぱん。2へッドで進めると「役無しドラ無しテンパイ」が濃厚となってしまうぱん。変化も期待できないので、ここは一番ピンフになりやすいように受けるのが良さそうだぱん！",
@@ -2150,7 +2332,9 @@
       "discards": [
         "p4"
       ],
-      "en": "This is an exception to preserving two pair candidates. Discarding 2p, 4p, or 6p has equal acceptance, but keeping two pairs is likely to produce ready without a yaku or dora. Discard 4p to favor Pinfu."
+      "en": "This is an exception to preserving two pair candidates. Discarding 2p, 4p, or 6p has equal acceptance, but keeping two pairs is likely to produce ready without a yaku or dora. Discard 4p to favor Pinfu.",
+      "zh-Hant": "這是保留兩組雀頭候補的例外。打2p、4p或6p的進張都一樣，但留著兩組對子很可能聽成沒有役也沒有寶牌的牌。打4p，以平和為目標。",
+      "ko": "머리 후보 2개를 남기는 원칙의 예외입니다. 2p, 4p, 6p 중 무엇을 버려도 유효패는 같지만, 또이츠 2개를 남기면 역도 도라도 없는 텐파이가 되기 쉽습니다. 핑후를 노려 4p를 버립니다."
     },
     "5d201371-449f-46e8-a906-ea1487900681": {
       "source": "端寄りの亜リャンメン（1s1s2s3s） と孤立した4mの比較だぱん。ここでは4mをくっつきのための牌として残した方が有利となるぱん。ただし、亜リャンメンが1s1s2s3sのような端寄りのケースに限るぱん。",
@@ -2173,7 +2357,9 @@
       "discards": [
         "s1"
       ],
-      "en": "Compare the near-terminal 1s1s2s3s shape with the isolated 4m. Here it is better to keep 4m for connections and discard 1s. This conclusion is specific to a sequence-plus-pair shape near the edge of a suit."
+      "en": "Compare the near-terminal 1s1s2s3s shape with the isolated 4m. Here it is better to keep 4m for connections and discard 1s. This conclusion is specific to a sequence-plus-pair shape near the edge of a suit.",
+      "zh-Hant": "比較靠邊的1s1s2s3s與孤張4m。這裡留4m找連接、打1s比較好。這個結論只適用於靠近花色邊緣的「順子＋對子」形。",
+      "ko": "노두패에 가까운 1s1s2s3s와 고립된 4m을 비교합니다. 여기서는 4m을 남겨 연결을 노리고 1s를 버리는 편이 낫습니다. 이 결론은 무늬 끝 근처의 '슌쯔+또이츠' 형태에만 해당합니다."
     },
     "5e320f7a-2513-495f-b9c0-663cd6abd50e": {
       "source": "1s2s2s3s4s6sはリャンメンカンチャンが端についた形で、3sと5sの受け入れがあるぱん。ソーズで2ブロック、マンズで2ブロック確保できそうなので、残り1ブロックはピンズで確保したいぱん。3pと7pの孤立牌はどちらもくっつきの牌として優秀なので両方残すぱん！🐼",
@@ -2196,7 +2382,9 @@
       "discards": [
         "m9"
       ],
-      "en": "The Bamboo shape accepts 3s and 5s and can supply two blocks. Characters can also supply two. Keep both isolated Circles tiles as strong seeds for the remaining block and discard 9m."
+      "en": "The Bamboo shape accepts 3s and 5s and can supply two blocks. Characters can also supply two. Keep both isolated Circles tiles as strong seeds for the remaining block and discard 9m.",
+      "zh-Hant": "索子形狀能接3s與5s，可以組成兩塊；萬子也能組成兩塊。把兩張筒子孤張都留著，作為最後一塊的好種子，打9m。",
+      "ko": "삭수 형태는 3s와 5s를 받으며 블록 2개가 될 수 있습니다. 만수도 2개가 됩니다. 통수 고립패 2장은 마지막 블록의 좋은 씨앗으로 모두 남기고 9m을 버립니다."
     },
     "5f1b91e1-25aa-49d2-b0aa-c9abeafb0a3b": {
       "source": "打8pと打5mの受け入れ枚数は同じだぱん。先に6mを引いたときにイーペーコーがつく分、打8pがお得だぱん。",
@@ -2219,7 +2407,9 @@
       "discards": [
         "p8"
       ],
-      "en": "Discarding 8p or 5m accepts the same number of tiles. Keep the Characters shape: drawing 6m first can add Twin Sequences. Discard 8p."
+      "en": "Discarding 8p or 5m accepts the same number of tiles. Keep the Characters shape: drawing 6m first can add Twin Sequences. Discard 8p.",
+      "zh-Hant": "打8p或5m的進張張數相同。保留萬子形狀：先摸到6m還能加上一盃口。打8p。",
+      "ko": "8p와 5m은 유효패 수가 같습니다. 만수 형태를 남기세요. 6m이 먼저 오면 이페코가 붙습니다. 8p를 버립니다."
     },
     "6066a439-56c5-40bc-8c58-d410454a0311": {
       "source": "受け入れ最大は打3pだぱんが、最終形がカンチャンになりやすい目先の受け入れ枚数よりも最終形を重視する打6sがオススメだぱん。なお、6pや7pが来たときに567三色が見えるようになるので、準備しておくぱん。",
@@ -2242,7 +2432,9 @@
       "discards": [
         "s6"
       ],
-      "en": "Discarding 3p maximizes immediate acceptance but often leaves a closed wait. Prefer 6s for the quality of the final wait. Be ready to reconsider Mixed Sequences in 5–6–7 if 6p or 7p arrives."
+      "en": "Discarding 3p maximizes immediate acceptance but often leaves a closed wait. Prefer 6s for the quality of the final wait. Be ready to reconsider Mixed Sequences in 5–6–7 if 6p or 7p arrives.",
+      "zh-Hant": "打3p當下進張最多，但常會留下嵌張聽。重視最終聽牌的品質，打6s比較好。若摸到6p或7p，要準備重新考慮5–6–7的三色同順。",
+      "ko": "3p를 버리면 당장의 유효패는 가장 많지만 간짱 대기가 남기 쉽습니다. 최종 대기의 질을 생각하면 6s가 낫습니다. 6p나 7p가 오면 5–6–7 삼색동순을 다시 검토하세요."
     },
     "60cec172-2ac1-4f51-a8ba-580459313518": {
       "source": "受け入れ最大に受ける打8sがオススメだぱん。打8pには、ツモ6sで最高形があるぱんが、打8sに対し18枚損で厳しいぱん...",
@@ -2265,7 +2457,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Discard 8s for maximum acceptance. Discarding 8p has an attractive best case after drawing 6s, but gives up 18 improving copies compared with 8s in the original analysis."
+      "en": "Discard 8s for maximum acceptance. Discarding 8p has an attractive best case after drawing 6s, but gives up 18 improving copies compared with 8s in the original analysis.",
+      "zh-Hant": "打8s讓進張最多。打8p在摸到6s後的最佳情況很誘人，但原始分析中比打8s少了18張進張。",
+      "ko": "8s를 버려 유효패를 최대로 합니다. 8p를 버리면 6s 쯔모 후의 최선의 경우가 매력적이지만, 원래 분석에서는 8s보다 유효패가 18장 적습니다."
     },
     "61b86879-d8c6-4621-8c5b-8e59ead7585c": {
       "source": "1sと中の浮き牌比較ぱんよ。打点十分ながらも手役の確保が難しいぱめ、役牌中の重なりの価値が高いぱん。有っても無くても2s3sが裏目にならない1sは価値が低いぱん。",
@@ -2288,7 +2482,9 @@
       "discards": [
         "s1"
       ],
-      "en": "Compare isolated 1s and Red Dragon. The hand has enough value but needs a reliable yaku, so pairing Red Dragon is valuable. The 1s adds little because the hand can still use 2s and 3s without it. Discard 1s."
+      "en": "Compare isolated 1s and Red Dragon. The hand has enough value but needs a reliable yaku, so pairing Red Dragon is valuable. The 1s adds little because the hand can still use 2s and 3s without it. Discard 1s.",
+      "zh-Hant": "比較孤張1s與中。這手牌打點足夠，但需要確實的役，所以中成對很有價值。1s的作用不大，因為沒有它也能用2s與3s。打1s。",
+      "ko": "고립된 1s와 중을 비교합니다. 타점은 충분하지만 확실한 역이 필요하므로, 중이 또이츠가 되는 것이 가치가 큽니다. 1s가 없어도 2s와 3s를 쓸 수 있어 1s의 역할은 작습니다. 1s를 버립니다."
     },
     "635bebc7-17dc-453b-9d36-cd7741cfb137": {
       "source": "6ブロックでメンツオーバーなので、一番弱いブロックを落とすぱん。変化が少ないペンチャンターツ落としが基本だぱん。",
@@ -2312,7 +2508,9 @@
         "p1",
         "p2"
       ],
-      "en": "There are six blocks. Remove the weakest block, 1p2p. An edge block has few ways to improve, so it is usually the first block to drop."
+      "en": "There are six blocks. Remove the weakest block, 1p2p. An edge block has few ways to improve, so it is usually the first block to drop.",
+      "zh-Hant": "有六塊。拆掉最弱的1p2p。邊張能改良的方式很少，通常是最先拆的一塊。",
+      "ko": "블록이 6개입니다. 가장 약한 1p2p를 정리하세요. 변짱은 개선할 방법이 적어 보통 가장 먼저 정리하는 블록입니다."
     },
     "64b07ef3-95ed-42bf-a8ca-2027e13705ec": {
       "source": "ドラ9sを雀頭にした下記のテンパイ形が最高形だぱん。\n2m3m4m2p2p2p7p8p6s7s8s9s9s\nこの形をイメージして逆算で打1mだぱん。",
@@ -2335,7 +2533,9 @@
       "discards": [
         "m1"
       ],
-      "en": "Imagine the ideal ready hand with the dora 9s pair: 2m3m4m / 2p2p2p / 7p8p / 6s7s8s / 9s9s. Work backward from that shape and discard 1m."
+      "en": "Imagine the ideal ready hand with the dora 9s pair: 2m3m4m / 2p2p2p / 7p8p / 6s7s8s / 9s9s. Work backward from that shape and discard 1m.",
+      "zh-Hant": "想像以寶牌9s為雀頭的理想聽牌：2m3m4m / 2p2p2p / 7p8p / 6s7s8s / 9s9s。從這個形狀倒推，打1m。",
+      "ko": "도라 9s를 머리로 한 이상적인 텐파이를 떠올려 보세요: 2m3m4m / 2p2p2p / 7p8p / 6s7s8s / 9s9s. 그 형태에서 거꾸로 생각해 1m을 버립니다."
     },
     "6587cdb8-d144-490d-8877-a8beceb14b9b": {
       "source": "5p6p7pの面子を抜いて考えてみるぱん。2p2p3pと5p5p7pの比較で完全イーシャンテンになる打7pを選ぶぱん。",
@@ -2358,7 +2558,9 @@
       "discards": [
         "p7"
       ],
-      "en": "Set aside a completed 5p6p7p and compare the remaining 2p2p3p and 5p5p7p shapes. Discard 7p for flexible one-shanten."
+      "en": "Set aside a completed 5p6p7p and compare the remaining 2p2p3p and 5p5p7p shapes. Discard 7p for flexible one-shanten.",
+      "zh-Hant": "先把完成的5p6p7p放一邊，比較剩下的2p2p3p與5p5p7p。打7p形成完全一向聽。",
+      "ko": "완성된 5p6p7p를 떼어 놓고, 남은 2p2p3p와 5p5p7p를 비교합니다. 7p를 버려 완전 일향청을 만듭니다."
     },
     "66c7eb83-f8c7-452c-9f05-48d356f4d54b": {
       "source": "絶好の3pツモでピンズ2メンツが確定したので、3m,7m,6pのくっつきテンパイ狙いだぱん。123の三色があるので3mは残すぱん。7mと6pの比較はツモ5pで3面待ちになる6pを残すぱん。ツモ1pと来てもカン5p待ちのテンパイが取れるぱん。",
@@ -2381,7 +2583,9 @@
       "discards": [
         "m7"
       ],
-      "en": "The Circles shape supplies two sets, so compare connections to 3m, 7m, and 6p. Keep 3m for Mixed Sequences in 1–2–3, and 6p for a three-sided wait after drawing 5p. Discard 7m. Drawing 1p can still allow a closed 5p wait."
+      "en": "The Circles shape supplies two sets, so compare connections to 3m, 7m, and 6p. Keep 3m for Mixed Sequences in 1–2–3, and 6p for a three-sided wait after drawing 5p. Discard 7m. Drawing 1p can still allow a closed 5p wait.",
+      "zh-Hant": "筒子能組成兩組面子，所以比較3m、7m與6p的連接。留3m以保留1–2–3的三色同順，留6p以便摸到5p後形成三面聽。打7m。摸到1p時仍可能聽嵌張5p。",
+      "ko": "통수로 몸통 2개가 되므로 3m, 7m, 6p의 연결을 비교합니다. 1–2–3 삼색동순을 위해 3m을, 5p 쯔모 후 삼면 대기를 위해 6p를 남깁니다. 7m을 버립니다. 1p를 쯔모해도 5p 간짱 대기는 가능합니다."
     },
     "690080d3-1c7c-4cb9-b114-4d8657d195b5": {
       "source": "7p8p8pをリャンメンと雀頭のどちらにでも使えるように構えるぱん。マンズとソーズは、テンパイ時の形で比較すると良いぱん。「タンヤオ」や「イーペーコー」、「ツモ8mが弱すぎる」などの点から打9mがお得だぱん。",
@@ -2404,7 +2608,9 @@
       "discards": [
         "m9"
       ],
-      "en": "Keep 7p8p8p flexible so it can provide either a two-sided block or the pair. Compare Characters and Bamboo by their final waits, All Simples, and Twin Sequences potential. Discard 9m; drawing 8m into the retained Characters shape would otherwise be weak."
+      "en": "Keep 7p8p8p flexible so it can provide either a two-sided block or the pair. Compare Characters and Bamboo by their final waits, All Simples, and Twin Sequences potential. Discard 9m; drawing 8m into the retained Characters shape would otherwise be weak.",
+      "zh-Hant": "讓7p8p8p保持彈性，可以當兩面搭子也可以當雀頭。用最終聽牌、斷么九與一盃口的可能比較萬子與索子。打9m；否則摸到8m進入保留的萬子形狀會很弱。",
+      "ko": "7p8p8p는 양면 블록도 머리도 될 수 있게 유연하게 남깁니다. 만수와 삭수를 최종 대기, 탕야오, 이페코 가능성으로 비교하세요. 9m을 버립니다. 그렇지 않으면 남긴 만수 형태에 8m이 들어왔을 때 약해집니다."
     },
     "6c7ae3dc-b33e-45a9-882c-57df0096b384": {
       "source": "打8pか打5sが受け入れ最大だぱん。ドラ6sを固定する打5sがオススメだぱん。現状の形は決して良くないぱんが、ツモ4sからの喰いタンや、ツモ2m-5mからの完全シャンテンなど、優秀な変化が多いぱん！",
@@ -2427,7 +2633,9 @@
       "discards": [
         "s5"
       ],
-      "en": "Discarding 8p or 5s maximizes acceptance. Prefer 5s to fix the dora 6s pair. The current shape has weaknesses, but useful changes include open All Simples after 4s and flexible one-shanten after 2m or 5m."
+      "en": "Discarding 8p or 5s maximizes acceptance. Prefer 5s to fix the dora 6s pair. The current shape has weaknesses, but useful changes include open All Simples after 4s and flexible one-shanten after 2m or 5m.",
+      "zh-Hant": "打8p或5s的進張最多。優先打5s，把寶牌6s定為雀頭。目前形狀有弱點，但摸到4s可做副露斷么九，摸到2m或5m可形成完全一向聽。",
+      "ko": "8p나 5s를 버리면 유효패가 가장 많습니다. 5s를 버려 도라 6s를 머리로 정하는 쪽을 우선하세요. 지금 형태에는 약점이 있지만, 4s가 오면 쿠이탕, 2m이나 5m이 오면 완전 일향청으로 바뀝니다."
     },
     "6db3cb0b-e30a-4173-956d-4d2f2748c5db": {
       "source": "ドラポンができれば1-7sのリャンメン待ちが約束された形だぱん。形が決まっているので、ピンズは1ブロックで十分だぱん。🐼",
@@ -2450,7 +2658,9 @@
       "discards": [
         "p9"
       ],
-      "en": "Discard 9p. Calling Pon on the dora can produce ready on 4s/7s, so the Circles tiles only need to supply one block. Keep the structure that supports that plan."
+      "en": "Discard 9p. Calling Pon on the dora can produce ready on 4s/7s, so the Circles tiles only need to supply one block. Keep the structure that supports that plan.",
+      "zh-Hant": "打9p。碰寶牌就能聽4s/7s，所以筒子只需要組成一塊。保留支撐這個計畫的結構。",
+      "ko": "9p를 버립니다. 도라를 퐁하면 4s/7s 대기로 텐파이할 수 있으므로, 통수는 블록 하나만 만들면 됩니다. 그 계획을 받쳐 주는 구조를 남기세요."
     },
     "6de6d2cf-cd3b-43a2-9279-d79faa4dffa2": {
       "source": "変化面ではマンズを残した方が有利だぱんが、打8mで678の三色を狙ってみるぱん。決して三色になりやすい形ではないが、ツモ6p,6sだけでなく、ツモ3p,4s,5sでも三色含みの1シャンテンに変化するぱん。",
@@ -2473,7 +2683,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Keeping the Characters shape offers flexibility, but discarding 8m preserves Mixed Sequences in 6–7–8. Besides 6p and 6s, draws such as 3p, 4s, and 5s can create one-shanten shapes with that possibility."
+      "en": "Keeping the Characters shape offers flexibility, but discarding 8m preserves Mixed Sequences in 6–7–8. Besides 6p and 6s, draws such as 3p, 4s, and 5s can create one-shanten shapes with that possibility.",
+      "zh-Hant": "留萬子形狀較有彈性，但打8m能保留6–7–8的三色同順。除了6p與6s，摸到3p、4s、5s等也能形成帶有這個可能的一向聽。",
+      "ko": "만수 형태를 남기면 유연하지만, 8m을 버리면 6–7–8 삼색동순이 남습니다. 6p와 6s 말고도 3p, 4s, 5s 등을 쯔모하면 그 가능성이 있는 일향청이 됩니다."
     },
     "6f9ae442-5bd3-42b6-9a00-c41120ac498d": {
       "source": "メンタンピンの打点上昇が偉いので8p9pを落とすぱん。",
@@ -2497,7 +2709,9 @@
         "p8",
         "p9"
       ],
-      "en": "Drop 8p9p. Preserve the route to a closed hand with Riichi, All Simples, and Pinfu rather than sacrificing that value for the extra block."
+      "en": "Drop 8p9p. Preserve the route to a closed hand with Riichi, All Simples, and Pinfu rather than sacrificing that value for the extra block.",
+      "zh-Hant": "拆8p9p。與其為了多一塊而犧牲打點，不如保留門前立直、斷么九、平和的路線。",
+      "ko": "8p9p를 정리하세요. 블록 하나를 더 얻으려고 가치를 버리기보다, 멘젠 리치·탕야오·핑후로 가는 길을 지킵니다."
     },
     "749fdd6a-c73c-4348-b6cc-e4441a730234": {
       "source": "打2p,8p,4sの受け入れ枚数は同じだぱん。ピンフになりやすいようにピンズは2p4p6p8pのまま残しておくぱん！",
@@ -2520,7 +2734,9 @@
       "discards": [
         "s4"
       ],
-      "en": "Discarding 2p, 8p, or 4s accepts the same number of tiles. Keep 2p4p6p8p intact to make Pinfu more likely, and discard 4s."
+      "en": "Discarding 2p, 8p, or 4s accepts the same number of tiles. Keep 2p4p6p8p intact to make Pinfu more likely, and discard 4s.",
+      "zh-Hant": "打2p、8p或4s的進張張數相同。保留完整的2p4p6p8p讓平和更容易成立，打4s。",
+      "ko": "2p, 8p, 4s는 유효패 수가 같습니다. 2p4p6p8p를 그대로 남겨 핑후가 되기 쉽게 하고 4s를 버립니다."
     },
     "75393c36-cde1-4495-8dec-9af2372237dc": {
       "source": "rp使いたいのはわかるぱんが、聴牌枚数を一番多くするぱん。",
@@ -2543,7 +2759,9 @@
       "discards": [
         "m9"
       ],
-      "en": "A red 5p is tempting to keep, but maximize the number of draws that reach ready. Discard 9m."
+      "en": "A red 5p is tempting to keep, but maximize the number of draws that reach ready. Discard 9m.",
+      "zh-Hant": "赤5p很想留，但要讓能聽牌的進張最多。打9m。",
+      "ko": "적5p를 남기고 싶어지지만, 텐파이로 이어지는 쯔모 수를 최대로 하세요. 9m을 버립니다."
     },
     "82cd04c5-48ac-4ae7-96e5-af60c44f1670": {
       "source": "5s切りで3s-6s-9s,4s-7sの5面待ちに受けての即リーチが正解だぱん。8s切りはピンフ確定だぱんが、単純なリャンメン（3s-6s）待ちで10枚損だぱん。",
@@ -2566,7 +2784,9 @@
       "discards": [
         "s5"
       ],
-      "en": "Discard 5s and declare Riichi on the five tile types 3s, 4s, 6s, 7s, and 9s. Discarding 8s guarantees Pinfu but leaves only 3s/6s, losing ten available winning copies in the original analysis."
+      "en": "Discard 5s and declare Riichi on the five tile types 3s, 4s, 6s, 7s, and 9s. Discarding 8s guarantees Pinfu but leaves only 3s/6s, losing ten available winning copies in the original analysis.",
+      "zh-Hant": "打5s，聽3s、4s、6s、7s、9s五種牌並立直。打8s雖能確定平和，但只聽3s/6s，原始分析中少了10張和了牌。",
+      "ko": "5s를 버리고 3s, 4s, 6s, 7s, 9s 5종류 대기로 리치합니다. 8s를 버리면 핑후는 확정되지만 3s/6s 대기만 남아, 원래 분석에서는 화료패가 10장 줄어듭니다."
     },
     "85531f0c-f4ee-4d34-8340-a32a0d0589ed": {
       "source": "7m8m8mをリャンメンと雀頭のどちらにでも使えるように構えるぱん。この構えなら多くのソーズツモでリャンメンテンパイが取れるぱん。",
@@ -2589,7 +2809,9 @@
       "discards": [
         "p4"
       ],
-      "en": "Discard 4p. Keep 7m8m8m flexible as either a two-sided block or the pair; many Bamboo draws then lead to a two-sided ready hand."
+      "en": "Discard 4p. Keep 7m8m8m flexible as either a two-sided block or the pair; many Bamboo draws then lead to a two-sided ready hand.",
+      "zh-Hant": "打4p。讓7m8m8m保持彈性，可當兩面搭子或雀頭；這樣許多索子的進張都能形成兩面聽牌。",
+      "ko": "4p를 버립니다. 7m8m8m을 양면 블록이나 머리로 쓸 수 있게 유연하게 남기면, 많은 삭수 쯔모가 양면 텐파이로 이어집니다."
     },
     "8626db82-7851-4991-ae89-94607fc133dd": {
       "source": "3m,7m,3pの3択だぱん。3mは、1s-4sを引いて2sが雀頭候補から外れたときの形を想定すると残したいぱん。7m残しは、5m引きで3m5m7mのリャンカン、678の三色変化などが見込めるぱん。3p残しは、ツモ4pでリャンメンができても5pが二度受けになってしまうぱん。",
@@ -2612,7 +2834,9 @@
       "discards": [
         "p3"
       ],
-      "en": "Compare 3m, 7m, and 3p. Keep 3m for cases where drawing 1s or 4s means 2s is no longer the pair. Keep 7m for a 3m5m7m shape after 5m and possible 6–7–8 Mixed Sequences. Discard 3p: even a 4p connection creates overlapping acceptance for 5p."
+      "en": "Compare 3m, 7m, and 3p. Keep 3m for cases where drawing 1s or 4s means 2s is no longer the pair. Keep 7m for a 3m5m7m shape after 5m and possible 6–7–8 Mixed Sequences. Discard 3p: even a 4p connection creates overlapping acceptance for 5p.",
+      "zh-Hant": "比較3m、7m與3p。留3m，以防摸到1s或4s後2s不再是雀頭。留7m，摸到5m可成3m5m7m，也有6–7–8三色同順的可能。打3p：即使接上4p，也只會形成與5p重疊的進張。",
+      "ko": "3m, 7m, 3p를 비교합니다. 1s나 4s를 쯔모해 2s가 더 이상 머리가 아닐 때를 대비해 3m을 남깁니다. 7m은 5m 쯔모로 3m5m7m이 되고 6–7–8 삼색동순 가능성도 있어 남깁니다. 3p를 버립니다. 4p와 이어져도 5p와 겹치는 유효패밖에 안 됩니다."
     },
     "86898e3a-c543-4ebe-937b-60c7829e6080": {
       "source": "5ブロックが確保されているから「無くても良い牌」を探すんだぱん！🐼",
@@ -2635,7 +2859,9 @@
       "discards": [
         "s2"
       ],
-      "en": "Five blocks are already available. Find the tile the hand can do without: 2s."
+      "en": "Five blocks are already available. Find the tile the hand can do without: 2s.",
+      "zh-Hant": "五塊已經齊了。找出手牌不需要的那張：2s。",
+      "ko": "5블록은 이미 갖춰졌습니다. 손패에 필요 없는 패를 찾으세요: 2s입니다."
     },
     "88d6e6cd-577f-4467-8058-2c722aa510aa": {
       "source": "打7m,2p,9pの3択だぱん。ピンズはカン3pとカン8pの受けがある『離れリャンカン』と呼ばれる形だぱん。ピンズから仕掛けて中後付けテンパイを取る前提なら打7mが良いぱん。",
@@ -2658,7 +2884,9 @@
       "discards": [
         "m7"
       ],
-      "en": "Choose among 7m, 2p, and 9p. The Circles tiles can accept both 3p and 8p through separated closed-wait shapes. If the plan is to call in Circles and then use Red Dragon as the yaku, discard 7m."
+      "en": "Choose among 7m, 2p, and 9p. The Circles tiles can accept both 3p and 8p through separated closed-wait shapes. If the plan is to call in Circles and then use Red Dragon as the yaku, discard 7m.",
+      "zh-Hant": "在7m、2p與9p中選。筒子可以靠分開的嵌張形同時接3p與8p。如果計畫是鳴筒子、再用中當役，就打7m。",
+      "ko": "7m, 2p, 9p 중에서 고릅니다. 통수는 떨어진 간짱 형태로 3p와 8p를 모두 받을 수 있습니다. 통수를 울고 중을 역으로 쓸 계획이라면 7m을 버립니다."
     },
     "8d08baaf-ec20-4aed-ac6a-89ce6ca3d4ba": {
       "source": "2ヘッドを意識して打つぱん。2ヘッドに構えるには打7sか打5pだぱんが、ここでは打7sが正解ぱんね。ポイントは赤牌ぱん。打7sとすれば、5pと5sの両方の赤牌に対応できて、また「端寄りのリャンメンは強い」という視点でも打7sが有利だぱん。🐼",
@@ -2681,7 +2909,9 @@
       "discards": [
         "s7"
       ],
-      "en": "Keep two pair candidates. Discarding 7s rather than 5p accommodates both red 5p and red 5s and keeps the more favorable near-edge two-sided wait."
+      "en": "Keep two pair candidates. Discarding 7s rather than 5p accommodates both red 5p and red 5s and keeps the more favorable near-edge two-sided wait.",
+      "zh-Hant": "保留兩組雀頭候補。打7s而不是5p，可以同時容納赤5p與赤5s，並保留較有利的靠邊兩面聽。",
+      "ko": "머리 후보 2개를 남기세요. 5p 대신 7s를 버리면 적5p와 적5s를 모두 살릴 수 있고, 더 유리한 끝 쪽 양면 대기도 남습니다."
     },
     "91004a9f-afbd-41c2-91e7-eeda05c85c1d": {
       "source": "ちょうど5ブロックで切る牌がないパンね。ここではトイツの数（雀頭候補）に注目して、3つある雀頭候補を2つにしておくぱん。4s切りが受け入れ最大だぱん。🐼",
@@ -2704,7 +2934,9 @@
       "discards": [
         "s4"
       ],
-      "en": "With exactly five blocks, compare the number of pair candidates. Reduce three candidates to two by discarding 4s; this maximizes acceptance."
+      "en": "With exactly five blocks, compare the number of pair candidates. Reduce three candidates to two by discarding 4s; this maximizes acceptance.",
+      "zh-Hant": "剛好五塊時，比較雀頭候補的數量。打4s，把三組候補減為兩組，進張最多。",
+      "ko": "블록이 딱 5개일 때는 머리 후보의 수를 비교합니다. 4s를 버려 후보 3개를 2개로 줄이면 유효패가 최대가 됩니다."
     },
     "91635b43-0019-47c9-af00-1acf8bb32fe7": {
       "source": "4sを切って受け入れを最大に構えるぱん。",
@@ -2727,7 +2959,9 @@
       "discards": [
         "s4"
       ],
-      "en": "Discard 4s to maximize improving draws."
+      "en": "Discard 4s to maximize improving draws.",
+      "zh-Hant": "打4s讓改良的進張最多。",
+      "ko": "4s를 버려 개선되는 쯔모를 최대로 합니다."
     },
     "93fb4842-1b8c-4062-9a35-31c24c33c158": {
       "source": "ブロックが足りないので、7m,3p,7pからの選択だぱん。雀頭候補は十分なので、欲しいのはリャンメンターツだぱん。アンコ側（そば）はリャンメンターツが作りづらいので打3pがオススメだぱん。3pを残してのツモ1pは最悪、ツモ4pも決して良い形ではないぱん。🐼",
@@ -2750,7 +2984,9 @@
       "discards": [
         "p3"
       ],
-      "en": "The hand needs another block, so compare 7m, 3p, and 7p. You already have enough pair candidates and want a two-sided shape. The 3p next to the concealed 2p triplet is poor at making one; even 1p and 4p draws are awkward. Discard 3p."
+      "en": "The hand needs another block, so compare 7m, 3p, and 7p. You already have enough pair candidates and want a two-sided shape. The 3p next to the concealed 2p triplet is poor at making one; even 1p and 4p draws are awkward. Discard 3p.",
+      "zh-Hant": "手牌還需要一塊，所以比較7m、3p與7p。雀頭候補已經夠了，需要的是兩面形。暗刻2p旁的3p很難做出兩面，連摸到1p或4p都不好用。打3p。",
+      "ko": "블록이 하나 더 필요하므로 7m, 3p, 7p를 비교합니다. 머리 후보는 충분하고 필요한 것은 양면 형태입니다. 2p 암각 옆의 3p는 양면을 만들기 어렵고, 1p나 4p를 쯔모해도 애매합니다. 3p를 버립니다."
     },
     "96a2971e-20de-4052-9669-e557191075ba": {
       "source": "素直に受け入れ最大に受ける打8mが期待値最大となるぱん。打8pには、ツモ6mで最高形があるぱんが、打8mに対し18枚損で厳しいぱん...",
@@ -2773,7 +3009,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Discard 8m for maximum acceptance and the highest expected value in the original analysis. Keeping it by discarding 8p has an attractive best case after 6m but gives up 18 improving copies."
+      "en": "Discard 8m for maximum acceptance and the highest expected value in the original analysis. Keeping it by discarding 8p has an attractive best case after 6m but gives up 18 improving copies.",
+      "zh-Hant": "打8m，進張最多，原始分析中期望值也最高。留8m改打8p的話，摸到6m後的最佳情況很誘人，但少了18張進張。",
+      "ko": "8m을 버리면 유효패가 최대이고, 원래 분석에서 기대값도 가장 높습니다. 8m을 남기고 8p를 버리면 6m 쯔모 후의 최선의 경우는 매력적이지만 유효패가 18장 줄어듭니다."
     },
     "988be077-c09d-4050-b107-1e73fc2c0207": {
       "source": "欲しいのは雀頭だぱん。変則3面待ちがある3mは優先して残すぱん。7mと2pは、自分で2pを2枚使っているため、単純に7mの方が重なる確率が高いぱん。さらにツモ8mで三色含みの形に変化するぱん。🐼",
@@ -2796,7 +3034,9 @@
       "discards": [
         "p2"
       ],
-      "en": "The hand needs a pair. Keep 3m for an irregular three-sided wait. Between 7m and 2p, another 7m is more available because two 2p are already in your hand. Keeping 7m also allows a Mixed Sequences change on 8m. Discard 2p."
+      "en": "The hand needs a pair. Keep 3m for an irregular three-sided wait. Between 7m and 2p, another 7m is more available because two 2p are already in your hand. Keeping 7m also allows a Mixed Sequences change on 8m. Discard 2p.",
+      "zh-Hant": "手牌需要雀頭。留3m以形成變則三面聽。7m與2p之間，因為手上已有兩張2p，再一張7m比較容易摸到。留7m還能在摸到8m時轉向三色同順。打2p。",
+      "ko": "손패에 머리가 필요합니다. 변칙 삼면 대기를 위해 3m을 남깁니다. 7m과 2p 중에서는 손에 2p가 이미 2장 있으므로 7m이 남은 장수가 많습니다. 7m을 남기면 8m 쯔모로 삼색동순으로 바꿀 수도 있습니다. 2p를 버립니다."
     },
     "9a4aead2-207c-4ef1-9b14-5807d0020763": {
       "source": "打4sは打1mに対し7枚損だぱんが、チャンタや一盃口といった打点面で有利な形が多いぱん。1mや9pのチーで高めチャンタのテンパイを取ることができるぱん。",
@@ -2819,7 +3059,9 @@
       "discards": [
         "s4"
       ],
-      "en": "Discard 4s. This loses seven improving copies compared with discarding 1m, but retains valuable Common Ends and Twin Sequences possibilities. Calling Chii on 1m or 9p can create ready with a Common Ends possibility."
+      "en": "Discard 4s. This loses seven improving copies compared with discarding 1m, but retains valuable Common Ends and Twin Sequences possibilities. Calling Chii on 1m or 9p can create ready with a Common Ends possibility.",
+      "zh-Hant": "打4s。比打1m少7張進張，但保留了有價值的混全帶么九與一盃口的可能。吃1m或9p可以聽牌，並保有混全帶么九的可能。",
+      "ko": "4s를 버립니다. 1m을 버릴 때보다 유효패가 7장 줄지만, 가치 있는 찬타와 이페코 가능성이 남습니다. 1m이나 9p를 치하면 찬타 가능성을 가진 텐파이가 됩니다."
     },
     "9b8b6483-26ef-43ec-923c-2826b7a2c982": {
       "source": "打1pで『完全1シャンテン』。ポイントは雀頭候補を2つ用意することぱん！",
@@ -2842,7 +3084,9 @@
       "discards": [
         "p1"
       ],
-      "en": "Discard 1p for flexible one-shanten. The key is keeping two pair candidates."
+      "en": "Discard 1p for flexible one-shanten. The key is keeping two pair candidates.",
+      "zh-Hant": "打1p形成完全一向聽。關鍵是保留兩組雀頭候補。",
+      "ko": "1p를 버려 완전 일향청을 만듭니다. 머리 후보 2개를 남기는 것이 핵심입니다."
     },
     "9cbbf300-bcbc-4dfe-a4ca-ac8ff3a2a127": {
       "source": "「6sと8sチーからのテンパイ形」を優先して、ソーズをすべて残したくなるぱんが、麻雀の基本は「リーチをかけてツモる」ことだぱん！ここでは「鳴きやすさ」よりも「メンゼンでリーチを打てる広さ」が大事だぱん🐼",
@@ -2865,7 +3109,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Discard 8s to favor the wider closed Riichi route. Keeping every Bamboo tile may make calls on 6s or 8s attractive, but ease of calling is not the only consideration; preserve strong closed-hand acceptance."
+      "en": "Discard 8s to favor the wider closed Riichi route. Keeping every Bamboo tile may make calls on 6s or 8s attractive, but ease of calling is not the only consideration; preserve strong closed-hand acceptance.",
+      "zh-Hant": "打8s，選擇較廣的門前立直路線。保留所有索子雖然讓鳴6s或8s很吸引人，但好鳴不是唯一的考量；要保留強的門前進張。",
+      "ko": "8s를 버려 더 넓은 멘젠 리치 경로를 택합니다. 삭수를 모두 남기면 6s나 8s를 울기 좋아 보이지만, 울기 쉬운 것만이 기준은 아닙니다. 멘젠의 강한 유효패를 지키세요."
     },
     "9cc3bbe5-466d-4ca6-b830-83216a94ef41": {
       "source": "6ブロックでメンツオーバーなので、一番弱いブロックを落とすぱん。3pはドラだぱん。7pトイツは変化が優秀なブロックなので残すぱん。残ったソーズ2s4sとマンズ2m4mのカンチャン同士の比較だぱんが、ソーズはツモ5s時に3面待ちになる分だけ強いぱん。",
@@ -2888,7 +3134,9 @@
       "discards": [
         "m2"
       ],
-      "en": "There are six blocks. Keep the dora 3p pair and the flexible 7p pair. Of the two closed blocks, 2s4s can combine with 6s7s8s for a three-sided wait after 5s. Remove the weaker 2m4m block, beginning with 2m."
+      "en": "There are six blocks. Keep the dora 3p pair and the flexible 7p pair. Of the two closed blocks, 2s4s can combine with 6s7s8s for a three-sided wait after 5s. Remove the weaker 2m4m block, beginning with 2m.",
+      "zh-Hant": "有六塊。保留寶牌3p對子與有彈性的7p對子。兩個嵌張中，2s4s在摸到5s後能與6s7s8s組成三面聽。拆較弱的2m4m，先打2m。",
+      "ko": "블록이 6개입니다. 도라 3p 또이츠와 유연한 7p 또이츠는 남깁니다. 두 간짱 중 2s4s는 5s 쯔모 후 6s7s8s와 합쳐 삼면 대기가 됩니다. 약한 2m4m을 2m부터 정리하세요."
     },
     "9fff6476-a5b3-404c-8d2f-c3e87714c935": {
       "source": "リャンメンテンパイのなりやすさ、リャンメンテンパイになったときの形で考えると良いぱん。6s7s8s9sは5sと7sの2種でリャンメンテンパイ、4p5p6p8pはツモ7pで3面待ちテンパイになるぱん！🐼",
@@ -2911,7 +3159,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Discard 8m. The Bamboo extension offers two types of draws to reach two-sided ready, while drawing 7p into 4p5p6p8p creates a three-sided wait. Keep both of those possibilities."
+      "en": "Discard 8m. The Bamboo extension offers two types of draws to reach two-sided ready, while drawing 7p into 4p5p6p8p creates a three-sided wait. Keep both of those possibilities.",
+      "zh-Hant": "打8m。索子的延伸形有兩種進張能形成兩面聽牌，而4p5p6p8p摸到7p能形成三面聽。兩種可能都要保留。",
+      "ko": "8m을 버립니다. 삭수의 늘어난 형태는 양면 텐파이로 이어지는 쯔모가 2종류이고, 4p5p6p8p는 7p 쯔모로 삼면 대기가 됩니다. 두 가능성을 모두 남기세요."
     },
     "a70aedd0-449d-4baa-9715-b66b40984857": {
       "source": "良形立直をしたいので、索子5s8sの縦の重なりも見るぱん。",
@@ -2934,7 +3184,9 @@
       "discards": [
         "m5"
       ],
-      "en": "Discard the ordinary 5m while retaining the red 5m. Aim for Riichi on a good wait and keep the possibility of pairing either end of 5s6s7s8s."
+      "en": "Discard the ordinary 5m while retaining the red 5m. Aim for Riichi on a good wait and keep the possibility of pairing either end of 5s6s7s8s.",
+      "zh-Hant": "打一般的5m、保留赤5m。目標是以好的聽牌立直，並保留5s6s7s8s兩端任一張成對的可能。",
+      "ko": "일반 5m을 버리고 적5m은 남깁니다. 좋은 대기로 리치하는 것을 목표로, 5s6s7s8s 양 끝 중 어느 쪽이든 또이츠가 될 가능성을 남기세요."
     },
     "a7cd5b42-1d3b-4716-9348-0ffff7243290": {
       "source": "「最終形を意識してターツ選択」をする例だぱん。打7pと打8sの受け入れ枚数は同じだぱんが、2p縦引きなどでテンパイした場合に、3面待ちになる打7pが有利だぱん。",
@@ -2957,7 +3209,9 @@
       "discards": [
         "p7"
       ],
-      "en": "Compare final waits, not just immediate acceptance. Discarding 7p and 8s accepts the same number of tiles, but discarding 7p can lead to a three-sided wait when draws such as another 2p bring the hand to ready."
+      "en": "Compare final waits, not just immediate acceptance. Discarding 7p and 8s accepts the same number of tiles, but discarding 7p can lead to a three-sided wait when draws such as another 2p bring the hand to ready.",
+      "zh-Hant": "比較最終聽牌，而不只是當下的進張。打7p與打8s的進張相同，但打7p時，摸到另一張2p等牌聽牌，可能形成三面聽。",
+      "ko": "당장의 유효패만이 아니라 최종 대기를 비교하세요. 7p와 8s는 유효패 수가 같지만, 7p를 버리면 2p 등으로 텐파이했을 때 삼면 대기가 될 수 있습니다."
     },
     "a862fc0e-f262-40f4-b881-5c46b50e02c0": {
       "source": "「リャンメン＞カンチャン＞ペンチャン」のルールに従うんだぱん！一番弱い8m9mのペンチャンターツを落とすぱんよ！🐼",
@@ -2980,7 +3234,9 @@
       "discards": [
         "m9"
       ],
-      "en": "Follow the basic preference for two-sided blocks over closed blocks over edge blocks. Start dropping the weakest 8m9m edge block with 9m."
+      "en": "Follow the basic preference for two-sided blocks over closed blocks over edge blocks. Start dropping the weakest 8m9m edge block with 9m.",
+      "zh-Hant": "遵循基本優先順序：兩面勝於嵌張，嵌張勝於邊張。從最弱的8m9m邊張開始，先打9m。",
+      "ko": "양면 > 간짱 > 변짱이라는 기본 우선순위를 따르세요. 가장 약한 8m9m 변짱을 9m부터 정리합니다."
     },
     "aaa84677-2289-453b-831f-c6e18071cea7": {
       "source": "8p切りがもっとも手広いが、2p切りの789三色を見たいぱん。",
@@ -3003,7 +3259,9 @@
       "discards": [
         "p2"
       ],
-      "en": "Discarding 8p is widest immediately, but discard 2p here to retain Mixed Sequences in 7–8–9."
+      "en": "Discarding 8p is widest immediately, but discard 2p here to retain Mixed Sequences in 7–8–9.",
+      "zh-Hant": "打8p當下最廣，但這裡打2p以保留7–8–9的三色同順。",
+      "ko": "8p를 버리면 당장은 가장 넓지만, 여기서는 2p를 버려 7–8–9 삼색동순을 남깁니다."
     },
     "ac783f4a-14ff-4d54-a38f-bfe42925d331": {
       "source": "7m8m8mをリャンメンと雀頭のどちらにでも使えるように構えるぱん。4連形と亜リャンメンは、4連形を残した方がリャンメンテンパイになりやすいぱん。",
@@ -3026,7 +3284,9 @@
       "discards": [
         "s3"
       ],
-      "en": "Keep 7m8m8m flexible as either the pair or a two-sided block. A four-tile consecutive shape is more likely to produce two-sided ready than the Bamboo sequence-plus-pair shape here. Discard 3s."
+      "en": "Keep 7m8m8m flexible as either the pair or a two-sided block. A four-tile consecutive shape is more likely to produce two-sided ready than the Bamboo sequence-plus-pair shape here. Discard 3s.",
+      "zh-Hant": "讓7m8m8m保持彈性，可當雀頭或兩面搭子。這裡四張連續的形狀，比索子的「順子＋對子」形更容易形成兩面聽牌。打3s。",
+      "ko": "7m8m8m은 머리나 양면 블록으로 쓸 수 있게 유연하게 남깁니다. 여기서는 4장 연속 형태가 삭수의 '슌쯔+또이츠' 형태보다 양면 텐파이로 이어지기 쉽습니다. 3s를 버립니다."
     },
     "b06a571e-fd39-4b6a-ba30-7d285a933643": {
       "source": "両面聴牌を目指すことを考えると打1pのほうが良さそうだぱん。",
@@ -3049,7 +3309,9 @@
       "discards": [
         "p1"
       ],
-      "en": "Discard 1p to favor a two-sided ready hand."
+      "en": "Discard 1p to favor a two-sided ready hand.",
+      "zh-Hant": "打1p，以兩面聽牌為目標。",
+      "ko": "1p를 버려 양면 텐파이를 노립니다."
     },
     "b17582df-2bf1-44fa-8d75-27811b3681eb": {
       "source": "4sに3sと5sがくっついても3色は確定しないぱん。それなら一通を狙いつつ聴牌枚数を最大に構えるぱん。",
@@ -3072,7 +3334,9 @@
       "discards": [
         "s4"
       ],
-      "en": "Even if 3s or 5s connects to the isolated 4s, Mixed Sequences is not guaranteed. Discard 4s, retaining Full Straight potential while maximizing draws to ready."
+      "en": "Even if 3s or 5s connects to the isolated 4s, Mixed Sequences is not guaranteed. Discard 4s, retaining Full Straight potential while maximizing draws to ready.",
+      "zh-Hant": "即使3s或5s接上孤張4s，也不保證三色同順。打4s，保留一氣通貫的可能，同時讓聽牌的進張最多。",
+      "ko": "3s나 5s가 고립된 4s에 이어져도 삼색동순이 보장되지는 않습니다. 4s를 버려 일기통관 가능성을 남기면서 텐파이로 가는 쯔모를 최대로 합니다."
     },
     "b1b3af40-aded-474e-ae03-04f878678502": {
       "source": "筒子5p6p7pを抜いて考えてみるぱん。索子の雀頭を固定した方が手広いぱん。",
@@ -3095,7 +3359,9 @@
       "discards": [
         "s4"
       ],
-      "en": "Set aside 5p6p7p and inspect the remaining shape. Fixing the Bamboo pair gives wider acceptance, so discard 4s."
+      "en": "Set aside 5p6p7p and inspect the remaining shape. Fixing the Bamboo pair gives wider acceptance, so discard 4s.",
+      "zh-Hant": "先把5p6p7p放一邊，看剩下的形狀。把索子對子定為雀頭進張較廣，所以打4s。",
+      "ko": "5p6p7p를 떼어 놓고 남은 형태를 보세요. 삭수 또이츠를 머리로 정하면 유효패가 넓어지므로 4s를 버립니다."
     },
     "b363741c-d6dd-4e20-8fcf-4afc59f89b06": {
       "source": "強い部分は固定し、弱い部分はフォロー牌を残しておくぱん。6p6p8pは弱い部分なので、3枚セットで残しておくぱん。ピンズ引きテンパイなら5m-8mのリャンメン待ちでリーチが打てるぱん。",
@@ -3118,7 +3384,9 @@
       "discards": [
         "m6"
       ],
-      "en": "Fix the strong part of the hand and keep support around the weaker part. Retain all of 6p6p8p and discard 6m. If a Circles draw brings the hand to ready, the Characters can supply a 5m/8m Riichi wait."
+      "en": "Fix the strong part of the hand and keep support around the weaker part. Retain all of 6p6p8p and discard 6m. If a Circles draw brings the hand to ready, the Characters can supply a 5m/8m Riichi wait.",
+      "zh-Hant": "把手牌強的部分定下來，在弱的部分周圍保留支援。6p6p8p全部留著，打6m。如果摸到筒子聽牌，萬子能形成5m/8m的立直聽。",
+      "ko": "손패의 강한 부분은 확정하고, 약한 부분 주변에는 받침을 남깁니다. 6p6p8p를 모두 남기고 6m을 버립니다. 통수 쯔모로 텐파이하면 만수로 5m/8m 대기 리치가 됩니다."
     },
     "b4d8e499-e02a-4cb7-bf5f-b98017ef08f5": {
       "source": "6ブロックでメンツオーバーなので、一番弱いブロックを落とすぱん。テンパイまではヘッド候補が2つあると良いぱん！",
@@ -3141,7 +3409,9 @@
       "discards": [
         "p2"
       ],
-      "en": "There are six blocks. Remove the weakest 2p4p block, starting with 2p. Preserve two possible pairs until the hand is ready."
+      "en": "There are six blocks. Remove the weakest 2p4p block, starting with 2p. Preserve two possible pairs until the hand is ready.",
+      "zh-Hant": "有六塊。拆掉最弱的2p4p，先打2p。在聽牌前保留兩組可能的雀頭。",
+      "ko": "블록이 6개입니다. 가장 약한 2p4p를 2p부터 정리하세요. 텐파이할 때까지 머리 후보 2개를 남깁니다."
     },
     "b54429ab-45ee-4abe-aaf8-c45f1e9fedd9": {
       "source": "シャンポン待ちになった時に役牌の7zと端の9pで待ちたいので8pを切りたいぱん。",
@@ -3164,7 +3434,9 @@
       "discards": [
         "p8"
       ],
-      "en": "Discard 8p so a double-pair wait can use Red Dragon and the terminal 9p, rather than the less attractive 8p."
+      "en": "Discard 8p so a double-pair wait can use Red Dragon and the terminal 9p, rather than the less attractive 8p.",
+      "zh-Hant": "打8p，讓雙碰聽可以用中與么九牌9p，而不是比較不吸引人的8p。",
+      "ko": "8p를 버려, 샤보 대기를 덜 매력적인 8p 대신 중과 노두패 9p로 만들 수 있게 합니다."
     },
     "b5b65a43-25a2-419e-adae-73445a9f79f7": {
       "source": "ダブドラ赤5mが孤立時。赤5mを横伸びでも縦重なりでも使えるように構えるぱん。それには7p8p8pとセットで残すと良いぱん。ツモ4mや6mで横伸びすれば8pを雀頭にし、ツモ5mの縦重なりで雀頭になれば6p-9pのリャンメン待ちでテンパイが取れるぱん。",
@@ -3187,7 +3459,9 @@
       "discards": [
         "s1"
       ],
-      "en": "Discard 1s. Keep the valuable isolated 5m together with 7p8p8p so you can use it either in a sequence or as the pair. Drawing 4m or 6m can use 8p as the pair; pairing 5m instead leaves a 6p/9p wait."
+      "en": "Discard 1s. Keep the valuable isolated 5m together with 7p8p8p so you can use it either in a sequence or as the pair. Drawing 4m or 6m can use 8p as the pair; pairing 5m instead leaves a 6p/9p wait.",
+      "zh-Hant": "打1s。把有價值的孤張5m與7p8p8p一起留著，讓它可以用在順子或當雀頭。摸到4m或6m可以用8p當雀頭；5m成對則會變成6p/9p聽。",
+      "ko": "1s를 버립니다. 가치 있는 고립패 5m을 7p8p8p와 함께 남겨 슌쯔에도 머리에도 쓸 수 있게 합니다. 4m이나 6m을 쯔모하면 8p를 머리로 쓸 수 있고, 5m이 또이츠가 되면 6p/9p 대기가 됩니다."
     },
     "b79c01a4-8f61-480d-94ed-16eb20c01660": {
       "source": "1m3m4m5m5m6mの形は『リャンメンカンチャン』と呼ばれる形で、4m-7mのリャンメンとカン2mの受けがあるぱん🐼",
@@ -3210,7 +3484,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Discard 8s. The Characters shape combines a two-sided 4m/7m acceptance with a closed 2m acceptance, so keep it intact."
+      "en": "Discard 8s. The Characters shape combines a two-sided 4m/7m acceptance with a closed 2m acceptance, so keep it intact.",
+      "zh-Hant": "打8s。萬子形狀同時有4m/7m的兩面進張與2m的嵌張進張，要完整保留。",
+      "ko": "8s를 버립니다. 만수 형태는 4m/7m 양면 유효패와 2m 간짱 유효패를 함께 가지고 있으니 그대로 남기세요."
     },
     "b7cd4e7c-fe86-4189-81c6-72d2e1cbe442": {
       "source": "筒子で作れる両面ターツは5p6pの4p-7p受けだけ。9pを切ってツモ8pでも聴牌を取れるようにするぱん。",
@@ -3233,7 +3509,9 @@
       "discards": [
         "p9"
       ],
-      "en": "The Circles block’s two-sided acceptance comes from 5p6p waiting on 4p/7p. Discard 9p to retain the ability to reach ready by drawing 8p too."
+      "en": "The Circles block’s two-sided acceptance comes from 5p6p waiting on 4p/7p. Discard 9p to retain the ability to reach ready by drawing 8p too.",
+      "zh-Hant": "筒子搭子的兩面進張來自5p6p聽4p/7p。打9p，保留摸到8p也能聽牌的能力。",
+      "ko": "통수 블록의 양면 유효패는 5p6p의 4p/7p 대기에서 나옵니다. 9p를 버려 8p 쯔모로도 텐파이할 수 있게 남깁니다."
     },
     "b7fcc119-61a5-497b-bdb5-718dbc8b8b34": {
       "source": "一番手広いのは打7sだが、1pを切ってタンヤオや一盃口の道を残したいぱん。",
@@ -3256,7 +3534,9 @@
       "discards": [
         "p1"
       ],
-      "en": "Discarding 7s gives the widest immediate acceptance, but discard 1p here to retain All Simples and Twin Sequences possibilities."
+      "en": "Discarding 7s gives the widest immediate acceptance, but discard 1p here to retain All Simples and Twin Sequences possibilities.",
+      "zh-Hant": "打7s當下進張最廣，但這裡打1p以保留斷么九與一盃口的可能。",
+      "ko": "7s를 버리면 당장의 유효패가 가장 넓지만, 여기서는 1p를 버려 탕야오와 이페코 가능성을 남깁니다."
     },
     "ba0ce902-86d1-4717-bfff-9bf91007c556": {
       "source": "3s4s4s4s5s6sから切り出すと、2s-5sか4s-7sのどちらかの受けが消えるぱん。単独のリャンメンを作る打4pが正解だぱん🐼",
@@ -3279,7 +3559,9 @@
       "discards": [
         "p4"
       ],
-      "en": "Cutting into 3s4s4s4s5s6s loses either 2s/5s or 4s/7s acceptance. Discard 4p to retain an independent two-sided 3p4p block instead."
+      "en": "Cutting into 3s4s4s4s5s6s loses either 2s/5s or 4s/7s acceptance. Discard 4p to retain an independent two-sided 3p4p block instead.",
+      "zh-Hant": "拆3s4s4s4s5s6s會失去2s/5s或4s/7s其中一邊的進張。改打4p，保留獨立的3p4p兩面搭子。",
+      "ko": "3s4s4s4s5s6s를 깨면 2s/5s나 4s/7s 중 한쪽 유효패를 잃습니다. 대신 4p를 버려 독립된 3p4p 양면 블록을 남깁니다."
     },
     "ba4a8ad5-f906-4a13-8a84-47431bab6017": {
       "source": "打7mが受け入れ最大 （32枚）だぱん。単騎待ちになることもあるぱんが、8割弱の確率でリャンメンもしくは亜リャンメンの聴牌に取れるぱん。🐼",
@@ -3302,7 +3584,9 @@
       "discards": [
         "s7"
       ],
-      "en": "Discard 7s to maximize acceptance while preserving several routes to a good ready shape. Keep the Characters and Circles two-sided connections intact."
+      "en": "Discard 7s to maximize acceptance while preserving several routes to a good ready shape. Keep the Characters and Circles two-sided connections intact.",
+      "zh-Hant": "打7s，進張最多，同時保留多條通往好聽牌的路線。萬子與筒子的兩面連接都要完整保留。",
+      "ko": "7s를 버려 유효패를 최대로 하면서 좋은 텐파이로 가는 여러 길을 남깁니다. 만수와 통수의 양면 연결은 그대로 지키세요."
     },
     "be5fa686-116b-45bd-ab1c-a0e43c5c410e": {
       "source": "萬子は二度受けの形だが、筒子のカンチャンの形よりは残すぱん。強い形でリーチを打ちたいぱんね。",
@@ -3325,7 +3609,9 @@
       "discards": [
         "p7"
       ],
-      "en": "The Characters shape has overlapping acceptance, but it is still worth keeping over the weaker Circles closed shape. Discard 7p and aim for Riichi with a stronger final wait."
+      "en": "The Characters shape has overlapping acceptance, but it is still worth keeping over the weaker Circles closed shape. Discard 7p and aim for Riichi with a stronger final wait.",
+      "zh-Hant": "萬子形狀的進張有重疊，但仍比較弱的筒子嵌張值得保留。打7p，以更強的最終聽牌立直為目標。",
+      "ko": "만수 형태는 유효패가 겹치지만, 약한 통수 간짱보다는 남길 가치가 있습니다. 7p를 버리고 더 강한 최종 대기로 리치를 노립니다."
     },
     "c1c96214-58ca-4e31-a3d1-65e89d94bd28": {
       "source": "タンヤオと三色を目指すぱん。うっかり打7pは5sで聴牌を逃すから気を付けるぱん。",
@@ -3348,7 +3634,9 @@
       "discards": [
         "s9"
       ],
-      "en": "Discard 9s to pursue All Simples and Mixed Sequences. Do not casually discard 7p: doing so would miss ready on a 5s draw."
+      "en": "Discard 9s to pursue All Simples and Mixed Sequences. Do not casually discard 7p: doing so would miss ready on a 5s draw.",
+      "zh-Hant": "打9s，追求斷么九與三色同順。不要隨手打7p：那樣會錯過摸到5s時的聽牌。",
+      "ko": "9s를 버려 탕야오와 삼색동순을 노립니다. 7p를 가볍게 버리지 마세요. 그러면 5s 쯔모 때 텐파이를 놓칩니다."
     },
     "c3aeb969-3ba4-42ad-8778-76a113e423e0": {
       "source": "ドラ2で打点十分の勝負手だぱん。7p8p8pと2s3s4s5sをセットで残すのが広さと好形率のバランスが良いぱん。この構えならソーズは1s~7sまでが有効で、1s~6sならリャンメン待ちテンパイが取れるぱん。",
@@ -3371,7 +3659,9 @@
       "discards": [
         "m6"
       ],
-      "en": "With two dora, the hand already has enough value. Discard 6m and retain 7p8p8p alongside 2s3s4s5s for a balance of acceptance and good waits. Bamboo draws from 1s through 7s improve the hand; 1s through 6s can produce two-sided ready."
+      "en": "With two dora, the hand already has enough value. Discard 6m and retain 7p8p8p alongside 2s3s4s5s for a balance of acceptance and good waits. Bamboo draws from 1s through 7s improve the hand; 1s through 6s can produce two-sided ready.",
+      "zh-Hant": "有兩張寶牌，打點已經足夠。打6m，保留7p8p8p與2s3s4s5s，兼顧進張與好的聽牌。摸到1s到7s都能改良手牌；1s到6s能形成兩面聽牌。",
+      "ko": "도라가 2장이라 타점은 이미 충분합니다. 6m을 버리고 7p8p8p와 2s3s4s5s를 남겨 유효패와 좋은 대기를 함께 챙깁니다. 1s~7s 삭수 쯔모가 손패를 개선하고, 1s~6s면 양면 텐파이가 됩니다."
     },
     "c567132d-990f-4450-9e4f-9f128f70fe57": {
       "source": "打8sが受け入れ最大だぱん。他のメリットを加味しても、「4枚損」「親番」「ツモ赤5mでもテンパイできる」など、5mを先切りする価値は低いぱん。",
@@ -3394,7 +3684,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Discard 8s for maximum acceptance. Discarding 5m early loses four improving copies, and the hand can still reach ready after drawing a red 5m. The original analysis gives little reason to make that sacrifice, especially as dealer."
+      "en": "Discard 8s for maximum acceptance. Discarding 5m early loses four improving copies, and the hand can still reach ready after drawing a red 5m. The original analysis gives little reason to make that sacrifice, especially as dealer.",
+      "zh-Hant": "打8s讓進張最多。太早打5m會少4張進張，而且摸到赤5m後仍能聽牌。原始分析認為沒什麼理由這樣犧牲，尤其是莊家的時候。",
+      "ko": "8s를 버려 유효패를 최대로 합니다. 5m을 일찍 버리면 유효패가 4장 줄고, 적5m을 쯔모해도 텐파이할 수 있습니다. 원래 분석에서는 특히 친일 때 그런 희생을 할 이유가 거의 없습니다."
     },
     "cf2fd289-e54c-4e33-84e4-ffbfbcab8a38": {
       "source": "６ブロックなのでどこかを崩す。1s2sを落としてタンヤオを目指そう",
@@ -3418,7 +3710,9 @@
         "s1",
         "s2"
       ],
-      "en": "There are six blocks. Remove 1s2s and pursue All Simples."
+      "en": "There are six blocks. Remove 1s2s and pursue All Simples.",
+      "zh-Hant": "有六塊。拆掉1s2s，追求斷么九。",
+      "ko": "블록이 6개입니다. 1s2s를 정리하고 탕야오를 노립니다."
     },
     "d0e053b4-b689-43c2-b46c-f15a8d59ba35": {
       "source": "受け入れ最大で切るので4sか4mになるぱん。この２つは良形変化の枚数を数えるぱん。4m切りは2種類(3s4s)、4s切りは3種類(1m3m4m)の違いがあるぱん。",
@@ -3441,7 +3735,9 @@
       "discards": [
         "s4"
       ],
-      "en": "Discarding 4s or 4m gives maximum immediate acceptance. Compare favorable shape changes: 4m leaves two improving types in Bamboo, while 4s leaves three in Characters. Prefer 4s."
+      "en": "Discarding 4s or 4m gives maximum immediate acceptance. Compare favorable shape changes: 4m leaves two improving types in Bamboo, while 4s leaves three in Characters. Prefer 4s.",
+      "zh-Hant": "打4s或4m當下進張最多。比較能變成好形的進張：打4m後索子剩兩種，打4s後萬子剩三種。優先打4s。",
+      "ko": "4s나 4m을 버리면 당장의 유효패가 최대입니다. 좋은 형태로 바뀌는 유효패를 비교하면, 4m을 버리면 삭수에 2종류, 4s를 버리면 만수에 3종류가 남습니다. 4s를 우선합니다."
     },
     "d107d67e-1da3-49a0-8def-4d76f40200d0": {
       "source": "完全一向聴に受けたいので、打4mか打6sの2択だぱん。それぞれにテンパイを逃す『裏目』ができるぱんが、この裏目の対応で差が出るぱん。打4mとした場合に限り、本来裏目になるツモ6mを9mと入れ替えることでタンヤオ確定に取ることができるぱん。",
@@ -3464,7 +3760,9 @@
       "discards": [
         "m4"
       ],
-      "en": "Discarding 4m or 6s gives flexible one-shanten. Compare recovery after a missed draw. After discarding 4m, a later 6m can replace 9m to secure All Simples, making 4m the better choice."
+      "en": "Discarding 4m or 6s gives flexible one-shanten. Compare recovery after a missed draw. After discarding 4m, a later 6m can replace 9m to secure All Simples, making 4m the better choice.",
+      "zh-Hant": "打4m或6s都是完全一向聽。比較沒摸到好牌後的恢復力。打4m後，之後摸到6m可以換掉9m確定斷么九，所以打4m比較好。",
+      "ko": "4m이나 6s를 버리면 완전 일향청입니다. 좋은 패가 오지 않았을 때의 회복력을 비교하세요. 4m을 버리면 나중에 6m이 와서 9m과 바꿔 탕야오를 확정할 수 있으므로 4m이 낫습니다."
     },
     "d1678fce-e48e-4221-bd16-f4580372ef11": {
       "source": "三色が見えるのがポイントだぱん。4sか5sを引いたときに456三色になるので、好形率だけでなく打点アップの面でも6s7s7sの形を残す価値が高いぱん。",
@@ -3487,7 +3785,9 @@
       "discards": [
         "p3"
       ],
-      "en": "Mixed Sequences potential matters here. Drawing 4s or 5s can lead toward 4–5–6 Mixed Sequences, so retain 6s7s7s for both wait quality and value. Discard 3p."
+      "en": "Mixed Sequences potential matters here. Drawing 4s or 5s can lead toward 4–5–6 Mixed Sequences, so retain 6s7s7s for both wait quality and value. Discard 3p.",
+      "zh-Hant": "這裡三色同順的可能很重要。摸到4s或5s能朝4–5–6的三色同順前進，所以為了聽牌品質與打點保留6s7s7s。打3p。",
+      "ko": "여기서는 삼색동순 가능성이 중요합니다. 4s나 5s 쯔모로 4–5–6 삼색동순에 다가갈 수 있으니, 대기의 질과 타점을 위해 6s7s7s를 남깁니다. 3p를 버립니다."
     },
     "d1db6765-498f-414a-82a7-e526fbbc5f25": {
       "source": "打4p,8p,9sの受け入れ枚数は同じだぱん。ソーズは、3s-6s,8s受けのリャンメンカンチャン。ピンズは4p6p8pのリャンカン。最終形がリャンメン待ちになる可能性を高めるために、愚形部分(4p,6p,8p)を崩さない打9sが期待値最大となるぱん。",
@@ -3510,7 +3810,9 @@
       "discards": [
         "s9"
       ],
-      "en": "Discarding 4p, 8p, or 9s has equal acceptance. Keep the weaker 4p6p8p block supported and preserve the Bamboo two-sided portion. Discard 9s to favor a two-sided final wait."
+      "en": "Discarding 4p, 8p, or 9s has equal acceptance. Keep the weaker 4p6p8p block supported and preserve the Bamboo two-sided portion. Discard 9s to favor a two-sided final wait.",
+      "zh-Hant": "打4p、8p或9s的進張相同。讓較弱的4p6p8p搭子有支援，並保留索子的兩面部分。打9s，以兩面的最終聽牌為目標。",
+      "ko": "4p, 8p, 9s는 유효패 수가 같습니다. 약한 4p6p8p 블록에 받침을 남기고 삭수 양면 부분을 지키세요. 9s를 버려 양면 최종 대기를 노립니다."
     },
     "d6d63949-a782-4db1-b101-4b5bad4a3bc6": {
       "source": "1mと8pはどちらも不要だぱんが、1mは有っても無くてもツモ2mでテンパイとなるため、一手でリャンメンが作れる8p残しが正解だぱん。🐼",
@@ -3533,7 +3835,9 @@
       "discards": [
         "m1"
       ],
-      "en": "Both 1m and 8p look expendable, but drawing 2m still brings the hand to ready without 1m. Keep 8p as a tile that can form a two-sided block in one draw, and discard 1m."
+      "en": "Both 1m and 8p look expendable, but drawing 2m still brings the hand to ready without 1m. Keep 8p as a tile that can form a two-sided block in one draw, and discard 1m.",
+      "zh-Hant": "1m和8p看起來都可以打，但沒有1m時摸到2m仍能聽牌。留8p作為摸一張就能形成兩面的牌，打1m。",
+      "ko": "1m과 8p 모두 버려도 될 것 같지만, 1m이 없어도 2m 쯔모로 텐파이할 수 있습니다. 한 번의 쯔모로 양면 블록이 되는 8p를 남기고 1m을 버립니다."
     },
     "da331d58-a07e-4ba3-823d-a97251a1c1bd": {
       "source": "3メンツと雀頭が確保された形なので、欲しいのはリャンメンターツだぱん。1s3s4s5sの形はツモ2sで1s2s3s4s5sとつながり、1s2s3s+4s5sの1メンツとリャンメンターツに変化するぱん。",
@@ -3556,7 +3860,9 @@
       "discards": [
         "m9"
       ],
-      "en": "Three sets and a pair are already secured, so look for a two-sided incomplete sequence. Keep 1s: drawing 2s turns 1s3s4s5s into a sequence plus the two-sided 4s5s block. Discard 9m."
+      "en": "Three sets and a pair are already secured, so look for a two-sided incomplete sequence. Keep 1s: drawing 2s turns 1s3s4s5s into a sequence plus the two-sided 4s5s block. Discard 9m.",
+      "zh-Hant": "三組面子與雀頭已經確定，要找的是一個兩面搭子。留1s：摸到2s會讓1s3s4s5s變成順子加4s5s兩面搭子。打9m。",
+      "ko": "몸통 3개와 머리는 이미 갖췄으니 양면 블록을 찾습니다. 1s를 남기세요. 2s를 쯔모하면 1s3s4s5s가 슌쯔+4s5s 양면 블록이 됩니다. 9m을 버립니다."
     },
     "daf7f2ed-8b0b-4a4b-93dc-589fedf5e7f1": {
       "source": "9pを落としてもツモ1mでタンヤオはなくなっちゃうぱん。",
@@ -3579,7 +3885,9 @@
       "discards": [
         "s5"
       ],
-      "en": "Discard 5s. Dropping 9p does not secure All Simples anyway, because drawing 1m would also break that yaku."
+      "en": "Discard 5s. Dropping 9p does not secure All Simples anyway, because drawing 1m would also break that yaku.",
+      "zh-Hant": "打5s。打9p也無法確定斷么九，因為摸到1m同樣會破壞這個役。",
+      "ko": "5s를 버립니다. 9p를 버려도 탕야오가 확정되지는 않습니다. 1m을 쯔모해도 그 역이 깨지기 때문입니다."
     },
     "dcdb78eb-0b92-40b8-a0e0-df74290c6616": {
       "source": "タンヤオが見える6ブロックぱん。8m9mを落としてタンヤオに向かうぱん。打5pだと3p5pの縦受けがなくなっちゃうぱん。",
@@ -3603,7 +3911,9 @@
         "m8",
         "m9"
       ],
-      "en": "There are six blocks and an All Simples possibility. Drop 8m9m. Discarding 5p instead would lose the chance of building around additional 3p or 5p copies."
+      "en": "There are six blocks and an All Simples possibility. Drop 8m9m. Discarding 5p instead would lose the chance of building around additional 3p or 5p copies.",
+      "zh-Hant": "有六塊，也有斷么九的可能。拆8m9m。改打5p的話，會失去靠更多3p或5p來發展的機會。",
+      "ko": "블록이 6개이고 탕야오 가능성도 있습니다. 8m9m을 정리하세요. 대신 5p를 버리면 3p나 5p를 더 받아 발전시킬 기회를 잃습니다."
     },
     "df8d8c56-675c-4c68-87ba-15550a6fc593": {
       "source": "打7pか打7sで完全一向聴だぱん。7sを残せばタンヤオとイーペーコーで2ハンアップの可能性はあるぱんが、9sでタンヤオとイーペーコーの両方が崩れるのが痛いぱん。確実にタンヤオの1ハンをつける打7sが期待値最大となるぱん。",
@@ -3626,7 +3936,9 @@
       "discards": [
         "s7"
       ],
-      "en": "Discarding 7p or 7s gives flexible one-shanten. Keeping 7s could add both All Simples and Twin Sequences, but a 9s draw loses both. Prefer 7s to secure the more reliable All Simples han."
+      "en": "Discarding 7p or 7s gives flexible one-shanten. Keeping 7s could add both All Simples and Twin Sequences, but a 9s draw loses both. Prefer 7s to secure the more reliable All Simples han.",
+      "zh-Hant": "打7p或7s都是完全一向聽。留7s可能同時加上斷么九與一盃口，但摸到9s兩者都會失去。優先打7s，確保比較可靠的斷么九。",
+      "ko": "7p나 7s를 버리면 완전 일향청입니다. 7s를 남기면 탕야오와 이페코가 함께 붙을 수 있지만, 9s를 쯔모하면 둘 다 잃습니다. 더 확실한 탕야오 1판을 위해 7s를 버리는 쪽을 우선합니다."
     },
     "e51820f9-75d0-40e7-9256-5106011bb127": {
       "source": "役牌を活かしたい手だぱん。最終形を中待ちにできるように打8mか打8sとしたいぱん。最終形が変則3面待ちになる打8sが有利だぱん。🐼",
@@ -3649,7 +3961,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Keep the value of the Red Dragon pair and the possibility of waiting on it. Discarding 8s rather than 8m preserves a potential irregular three-sided final wait."
+      "en": "Keep the value of the Red Dragon pair and the possibility of waiting on it. Discarding 8s rather than 8m preserves a potential irregular three-sided final wait.",
+      "zh-Hant": "保留中對子的價值，以及聽中的可能。打8s而不是8m，能保留形成變則三面聽的可能。",
+      "ko": "중 또이츠의 가치와 중 대기 가능성을 남기세요. 8m 대신 8s를 버리면 변칙 삼면 대기가 될 가능성이 남습니다."
     },
     "e9abb622-ee74-49d5-a6b2-c7f1d4651490": {
       "source": "6ブロックでメンツオーバーだぱん。6s6s7s7sから6sを1枚切って、3枚構成にしておきたいぱんね〜🐼",
@@ -3672,7 +3986,9 @@
       "discards": [
         "s6"
       ],
-      "en": "There are six blocks. Discard one 6s from 6s6s7s7s, leaving a flexible three-tile shape."
+      "en": "There are six blocks. Discard one 6s from 6s6s7s7s, leaving a flexible three-tile shape.",
+      "zh-Hant": "有六塊。從6s6s7s7s打掉一張6s，留下有彈性的三張形。",
+      "ko": "블록이 6개입니다. 6s6s7s7s에서 6s 한 장을 버려 유연한 3장 형태를 남깁니다."
     },
     "ecccce45-bbfa-4b4e-b841-02fbba68daab": {
       "source": "ドラポンを逃さず、ドラポンができたときに良い待ちを残したいぱん。6m8mと7s9sのカンチャンの比較だぱんが、最終形や変化など7s9sを残した方が有利になるぱんよ！🐼",
@@ -3695,7 +4011,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Keep the option of calling Pon on the dora and ending with a good wait. Compare the 6m8m and 7s9s closed blocks; retaining 7s9s gives better final-shape and improvement possibilities here. Discard 8m."
+      "en": "Keep the option of calling Pon on the dora and ending with a good wait. Compare the 6m8m and 7s9s closed blocks; retaining 7s9s gives better final-shape and improvement possibilities here. Discard 8m.",
+      "zh-Hant": "保留碰寶牌並以好聽牌收尾的選項。比較6m8m與7s9s兩個嵌張；這裡留7s9s的最終形狀與改良可能比較好。打8m。",
+      "ko": "도라를 퐁하고 좋은 대기로 마무리할 선택지를 남깁니다. 6m8m과 7s9s 간짱을 비교하면, 여기서는 7s9s를 남기는 쪽이 최종 형태와 개선 가능성이 좋습니다. 8m을 버립니다."
     },
     "eeb40e90-94ca-4e49-a2d7-7c6d3af81dad": {
       "source": "アガリ確率と期待値において最大だぱん。これは7s8s8sという、リャンメンでも雀頭でも使える便利な形があるため。1p2p3p4pの4連形とセットで残すことで、多くのツモでリャンメン待ちテンパイが取れるぱん。",
@@ -3718,7 +4036,9 @@
       "discards": [
         "m4"
       ],
-      "en": "Discard 4m. Keep the flexible 7s8s8s block together with four consecutive Circles tiles. This combination allows many draws to produce two-sided ready and is favored for win probability and expected value in the original analysis."
+      "en": "Discard 4m. Keep the flexible 7s8s8s block together with four consecutive Circles tiles. This combination allows many draws to produce two-sided ready and is favored for win probability and expected value in the original analysis.",
+      "zh-Hant": "打4m。保留有彈性的7s8s8s與四張連續的筒子。這個組合讓許多進張都能形成兩面聽牌，原始分析認為它的和牌率與期望值最高。",
+      "ko": "4m을 버립니다. 유연한 7s8s8s와 4장 연속 통수를 함께 남깁니다. 이 조합은 많은 쯔모가 양면 텐파이로 이어져, 원래 분석에서 화료율과 기대값이 가장 높습니다."
     },
     "efed644a-6c82-439d-bb2d-db0c17a6472a": {
       "source": "打7pか打3sで完全一向聴だぱん。ソーズはリャンメン受けだけに限定すると1s-4sと4s-7sの2つの受けがある『二度受け』だぱんが、「一通」と「3面待ち」の可能性がある形を優先するのがオススメだぱん。",
@@ -3741,7 +4061,9 @@
       "discards": [
         "p7"
       ],
-      "en": "Discarding 7p or 3s gives flexible one-shanten. The Bamboo shapes overlap on 4s, but they offer Full Straight and three-sided-wait possibilities. Keep those possibilities and discard 7p."
+      "en": "Discarding 7p or 3s gives flexible one-shanten. The Bamboo shapes overlap on 4s, but they offer Full Straight and three-sided-wait possibilities. Keep those possibilities and discard 7p.",
+      "zh-Hant": "打7p或3s都是完全一向聽。索子的形狀在4s上有重疊，但有一氣通貫與三面聽的可能。保留這些可能，打7p。",
+      "ko": "7p나 3s를 버리면 완전 일향청입니다. 삭수 형태는 4s에서 겹치지만 일기통관과 삼면 대기 가능성이 있습니다. 그 가능성을 남기고 7p를 버립니다."
     },
     "f37ef0af-0a82-4544-a267-1c04acc999d3": {
       "source": "打8pが受け入れ最大だぱん。4m-7mを先に引いた場合は、4s-7sリャンメン待ちと2s-5s,6pの変則3面待ちが選択できるぱん",
@@ -3764,7 +4086,9 @@
       "discards": [
         "p8"
       ],
-      "en": "Discard 8p for maximum acceptance. If 4m or 7m arrives first, you can choose between the two-sided 4s/7s wait and an irregular wait on 2s, 5s, or 6p."
+      "en": "Discard 8p for maximum acceptance. If 4m or 7m arrives first, you can choose between the two-sided 4s/7s wait and an irregular wait on 2s, 5s, or 6p.",
+      "zh-Hant": "打8p讓進張最多。如果先摸到4m或7m，可以在4s/7s兩面聽與2s、5s或6p的變則聽之間選擇。",
+      "ko": "8p를 버려 유효패를 최대로 합니다. 4m이나 7m이 먼저 오면 4s/7s 양면 대기와 2s, 5s, 6p의 변칙 대기 중에서 고를 수 있습니다."
     },
     "f50f53dc-4965-458e-b59b-7762fbdb7d5b": {
       "source": "役牌を活かしたい手だぱん。何を引いて手が進んでも最終形を中待ちにできるように8mか8pを切っておきたいぱん。その上で、ピンズはツモ2p-5p,4pの3種でリャンメンが作れる強い形なので、弱いマンズにフォロー牌を残す打8pがオススメだぱん！🐼",
@@ -3787,7 +4111,9 @@
       "discards": [
         "s8"
       ],
-      "en": "Discard 8s. Retain the Red Dragon pair as a possible yaku and keep 6p6p8p supported while the stronger Bamboo shape remains flexible. Compare the final waits rather than breaking the value pair."
+      "en": "Discard 8s. Retain the Red Dragon pair as a possible yaku and keep 6p6p8p supported while the stronger Bamboo shape remains flexible. Compare the final waits rather than breaking the value pair.",
+      "zh-Hant": "打8s。保留中對子作為可能的役，並在較強的索子形狀保持彈性時，讓6p6p8p有支援。與其拆有價值的對子，不如比較最終聽牌。",
+      "ko": "8s를 버립니다. 중 또이츠는 역 후보로 남기고, 강한 삭수 형태가 유연한 동안 6p6p8p에 받침을 남깁니다. 가치 있는 또이츠를 깨기보다 최종 대기를 비교하세요."
     },
     "f6a0462e-a9ed-49c4-b0ef-7014360f71c9": {
       "source": "打8mが受け入れ最大だぱん。3p4p4p5p6p8pは『リャンメンカンチャン』と呼ばれる形で、リャンメンとカンチャンの受けがあるぱん。🐼",
@@ -3810,7 +4136,9 @@
       "discards": [
         "m8"
       ],
-      "en": "Discard 8m for maximum acceptance. The 3p4p4p5p6p8p shape combines two-sided and closed-wait acceptance, so preserve it."
+      "en": "Discard 8m for maximum acceptance. The 3p4p4p5p6p8p shape combines two-sided and closed-wait acceptance, so preserve it.",
+      "zh-Hant": "打8m讓進張最多。3p4p4p5p6p8p結合了兩面與嵌張的進張，要保留。",
+      "ko": "8m을 버려 유효패를 최대로 합니다. 3p4p4p5p6p8p는 양면과 간짱 유효패를 함께 가지고 있으니 지키세요."
     },
     "f6c1945e-1a95-4d05-adde-f09a0fb94aa6": {
       "source": "リャンメンテンパイになったときの形で考えると良いぱんよ！3p4p5p7pはツモ6pで3面待ちテンパイ、5s6s7s8sはツモ4sで3面待ちテンパイになるぱん！🐼",
@@ -3833,7 +4161,9 @@
       "discards": [
         "m7"
       ],
-      "en": "Think about the eventual two-sided waits. Drawing 6p into 3p4p5p7p can create a three-sided wait, as can drawing 4s into 5s6s7s8s. Keep both shapes and discard 7m."
+      "en": "Think about the eventual two-sided waits. Drawing 6p into 3p4p5p7p can create a three-sided wait, as can drawing 4s into 5s6s7s8s. Keep both shapes and discard 7m.",
+      "zh-Hant": "想想最後的兩面聽。3p4p5p7p摸到6p能形成三面聽，5s6s7s8s摸到4s也一樣。兩個形狀都保留，打7m。",
+      "ko": "최종 양면 대기를 생각하세요. 3p4p5p7p는 6p 쯔모로, 5s6s7s8s는 4s 쯔모로 삼면 대기가 될 수 있습니다. 두 형태를 모두 남기고 7m을 버립니다."
     },
     "f6e32d1a-ab11-4f48-90bc-840372c2a083": {
       "source": "一番受け入れを広くするぱん。打5sはピンフになりづらく損になるぱん。",
@@ -3856,7 +4186,9 @@
       "discards": [
         "s2"
       ],
-      "en": "Discard 2s for the widest acceptance. Discarding 5s makes Pinfu harder to achieve."
+      "en": "Discard 2s for the widest acceptance. Discarding 5s makes Pinfu harder to achieve.",
+      "zh-Hant": "打2s，進張最廣。打5s會讓平和比較難成立。",
+      "ko": "2s를 버려 유효패를 가장 넓게 가져갑니다. 5s를 버리면 핑후가 되기 어려워집니다."
     },
     "fb3e7477-5950-4648-8f77-bdc44d1fcd20": {
       "source": "2p3p3p4pのような中ぶくれは、リャンメンは作りやすいものの雀頭を作るのが難しいだぱん。これは中ぶくれで雀頭が作れるケースが、真ん中の2枚（3p) しかないためだぱん。中ぶくれで雀頭作りが期待できないなら、8sを雀頭固定して4mのくっつき目を残したいぱん。",
@@ -3879,7 +4211,9 @@
       "discards": [
         "s7"
       ],
-      "en": "The middle-heavy 2p3p3p4p shape makes two-sided blocks easily but forms a pair only by drawing another 3p. Fix 8s as the pair and keep isolated 4m for connections. Discard 7s."
+      "en": "The middle-heavy 2p3p3p4p shape makes two-sided blocks easily but forms a pair only by drawing another 3p. Fix 8s as the pair and keep isolated 4m for connections. Discard 7s.",
+      "zh-Hant": "中張集中的2p3p3p4p容易做出兩面，但只有再摸到3p才能成對。把8s定為雀頭，保留孤張4m找連接。打7s。",
+      "ko": "가운데에 몰린 2p3p3p4p는 양면을 만들기 쉽지만, 또이츠는 3p를 하나 더 쯔모해야만 됩니다. 8s를 머리로 정하고 고립된 4m을 연결용으로 남깁니다. 7s를 버립니다."
     },
     "fb786095-1915-4ab0-b03b-97da6876283f": {
       "source": "ドラポンを逃さず、ドラポンができたときに良い待ちを残したいぱんね🐼",
@@ -3902,7 +4236,9 @@
       "discards": [
         "s5"
       ],
-      "en": "Discard 5s. Preserve the chance to call Pon on the dora and retain a good final wait after that call."
+      "en": "Discard 5s. Preserve the chance to call Pon on the dora and retain a good final wait after that call.",
+      "zh-Hant": "打5s。保留碰寶牌的機會，並在碰之後保有好的最終聽牌。",
+      "ko": "5s를 버립니다. 도라를 퐁할 기회를 남기고, 퐁한 뒤에도 좋은 최종 대기를 지킵니다."
     },
     "fe3de4be-b54f-469d-bf83-87abea5fda6a": {
       "source": "6ブロックでメンツオーバーだぱん...トイツ4つはチートイツ2シャンテンなので、トイツを崩さないことが大事ぱん。トイツに絡まない2pのカンチャンを落とすが、赤5pに備え2pからぱん。",
@@ -3925,7 +4261,9 @@
       "discards": [
         "m4"
       ],
-      "en": "Discard one 4m, retaining the 4m5m two-sided block and the other pair candidates. This hand has more blocks than a standard hand needs, so compare which shape can lose a tile while preserving useful connections."
+      "en": "Discard one 4m, retaining the 4m5m two-sided block and the other pair candidates. This hand has more blocks than a standard hand needs, so compare which shape can lose a tile while preserving useful connections.",
+      "zh-Hant": "打掉一張4m，保留4m5m兩面與其他雀頭候補。這手牌的塊數比一般需要的多，比較哪個形狀少一張後仍能保留有用的連接。",
+      "ko": "4m 한 장을 버려 4m5m 양면과 다른 머리 후보를 남깁니다. 이 손패는 일반적으로 필요한 것보다 블록이 많으니, 어느 형태가 한 장을 잃어도 쓸모 있는 연결을 지킬 수 있는지 비교하세요."
     },
     "ff71a9b5-8ba1-4cf9-9c5b-e9deae4a49f5": {
       "source": "3メンツと番頭がほぼ確保された形ぱんなので、欲しいのはリャンメンターツだぱん。1p-4p待ちと3p-6p待ち、どちらの形も逃さないように2pと5pの両方を残しておきたいぱん。🐼",
@@ -3948,7 +4286,9 @@
       "discards": [
         "z7"
       ],
-      "en": "Three sets and the pair are nearly secured, so the hand needs a two-sided incomplete sequence. Keep both 2p and 5p to retain routes to 1p/4p and 3p/6p waits. Discard Red Dragon."
+      "en": "Three sets and the pair are nearly secured, so the hand needs a two-sided incomplete sequence. Keep both 2p and 5p to retain routes to 1p/4p and 3p/6p waits. Discard Red Dragon.",
+      "zh-Hant": "三組面子與雀頭幾乎確定，需要的是一個兩面搭子。2p和5p都留著，保留通往1p/4p與3p/6p聽的路線。打中。",
+      "ko": "몸통 3개와 머리는 거의 갖춰졌으니 양면 블록이 필요합니다. 2p와 5p를 모두 남겨 1p/4p와 3p/6p 대기로 가는 길을 지킵니다. 중을 버립니다."
     }
   }
 }
