@@ -8,8 +8,8 @@
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",
-    // /admin 以外は Worker を起動せずに静的ファイルを返す（従来どおり）
-    "run_worker_first": ["/admin", "/admin/*"],
+    // /admin（運営ダッシュボード）と /api（アカウント削除）以外は Worker を起動せずに静的ファイルを返す
+    "run_worker_first": ["/admin", "/admin/*", "/api/*"],
     // next.config.ts の trailingSlash: true に合わせる。
     // out/game/index.html を /game/ で配信し、/game へのアクセスはリダイレクトする。
     "html_handling": "force-trailing-slash",

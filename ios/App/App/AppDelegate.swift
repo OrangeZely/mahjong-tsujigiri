@@ -1,5 +1,6 @@
 import UIKit
 import Capacitor
+import GoogleSignIn
 
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate {
@@ -97,6 +98,12 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     func scene(_ scene: UIScene, openURLContexts URLContexts: Set<UIOpenURLContext>) {
+        // @capgo/capacitor-social-login はGoogleSignIn SDKの戻りURLを自分では受け取らない。
+        // ここで渡さないとGoogleログインの結果がアプリに戻ってこない（TransLoopで確認済み）。
+        // 対象外のURLには false を返すだけなので、ほかのURL処理には影響しない。
+        for context in URLContexts {
+            _ = GIDSignIn.sharedInstance.handle(context.url)
+        }
         SceneDelegateProxy.shared.scene(scene, openURLContexts: URLContexts)
     }
 
