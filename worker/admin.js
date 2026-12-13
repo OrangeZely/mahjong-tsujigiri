@@ -153,12 +153,21 @@ export async function adminRoute(req, env, url) {
 /* ---------------- 集計の取得 ---------------- */
 
 async function fetchStats(env) {
+  return callRpc(env, 'admin_play_stats');
+}
+
+// 20261031_play_retention.sql が未適用でも、ダッシュボードの他の部分は表示する
+async function fetchRetention(env) {
+  try { return await callRpc(env, 'admin_play_retention'); } catch { return null; }
+}
+
+async function callRpc(env, name) {
   const key = env.SUPABASE_SERVICE_ROLE_KEY;
   if (!env.SUPABASE_URL || !key) throw new Error('SUPABASE_URL または SUPABASE_SERVICE_ROLE_KEY が未設定です');
   // 新形式の secret キー（sb_secret_...）は JWT ではないので Authorization に入れない
   const headers = { apikey: key, 'Content-Type': 'application/json' };
   if (!key.startsWith('sb_')) headers.Authorization = `Bearer ${key}`;
-  const res = await fetch(`${env.SUPABASE_URL.replace(/\/+$/, '')}/rest/v1/rpc/admin_play_stats`, {
+  const res = await fetch(`${env.SUPABASE_URL.replace(/\/+$/, '')}/rest/v1/rpc/${name}`, {
     method: 'POST', headers, body: '{}',
   });
   if (!res.ok) throw new Error(`Supabase ${res.status}: ${(await res.text()).slice(0, 300)}`);
@@ -179,6 +188,7 @@ function errorPage(message) {
 async function dashboard(env) {
   let s;
   try { s = await fetchStats(env); } catch (e) { return errorPage(e.message); }
+  const retention = await fetchRetention(env);
 
   const byMode = new Map((s.by_mode || []).map(r => [r.mode, r]));
   const sum = (k) => MODES.reduce((a, m) => a + (byMode.get(m.id)?.[k] || 0), 0);
@@ -293,6 +303,16 @@ async function dashboard(env) {
     ${card('プレミアムの人', n(pl.premium_d30) + '人', '直近30日にプレイした人のうち')}
   </div>
 
+  ${retention ? `<h2>熱中度の推移（週ごと）</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>週（月曜から）</th><th class="num">再挑戦率</th><th class="num">1セッションのプレイ数</th><th class="num">翌日も遊んだ率</th><th class="num">プレイ数</th></tr></thead>
+    <tbody>${retention.map(w => `<tr><td>${esc(w.week)}</td>
+      <td class="num">${pct(w.retries, w.finishes)}</td>
+      <td class="num">${w.sessions ? (w.plays / w.sessions).toFixed(1) : '—'}</td>
+      <td class="num">${pct(w.returned, w.active_days)}</td>
+      <td class="num">${n(w.plays)}</td></tr>`).join('')}</tbody></table></div>
+  <p class="dim">再挑戦率＝最後まで遊んだ後、10分以内に次を始めた割合。セッションは30分以上あくと区切ります。</p>` : ''}
+
   <h2>モード別のプレイ数</h2>
   <div class="panel">
     <h3>直近30日の割合</h3>
@@ -330,7 +350,7 @@ async function dashboard(env) {
       <tbody>${splitRows(s.platform_d30, { ios: 'iOS', android: 'Android', web: 'Web' })}</tbody></table></div>
     <div class="scroll"><table>
       <thead><tr><th>言語（30日のプレイ）</th><th class="num">回数</th><th class="num">割合</th></tr></thead>
-      <tbody>${splitRows(s.locale_d30, { ja: '日本語', en: '英語' })}</tbody></table></div>
+      <tbody>${splitRows(s.locale_d30, { ja: '日本語', en: '英語', 'zh-Hant': '繁体字中国語', ko: '韓国語' })}</tbody></table></div>
   </div>
 
   <h2>ランキング登録数（参考）</h2>
